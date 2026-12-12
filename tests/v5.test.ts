@@ -21,7 +21,7 @@ test('diagnostics rotate between dedicated questions from eight units per level'
     for(const form of forms)assert.equal(new Set(form.map(q=>q.source)).size,8);
     assert.equal(new Set(forms.flat().map(q=>q.id)).size,16);
     const ids=new Set(forms.flat().map(q=>q.id));
-    for(const mode of ['comprehensive','step','ielts','promotion'] as const)
+    for(const mode of ['comprehensive','promotion'] as const)
       for(let variant=0;variant<16;variant++)assert.ok(chooseExam(mode,level,variant).every(q=>!ids.has(q.id)));
   }
 });

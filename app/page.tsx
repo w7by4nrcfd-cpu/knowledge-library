@@ -6,7 +6,7 @@ import {lessons,unitById} from '../content/curriculum';
 import type {Level,Question} from '../content/types';
 import {knowledgeById} from '../content/knowledge/catalog';
 import {storyById} from '../content/stories';
-import {adaptive,derive,type ExamMode} from '../lib/learning';
+import {adaptive,derive,type ActiveExamMode} from '../lib/learning';
 import {isPathStage,pathStages,type PathStage} from '../lib/path';
 import {useHistory} from '../lib/use-history';
 import {Analytics,Dashboard} from '../components/dashboard';
@@ -59,7 +59,7 @@ export default function Academy() {
   const [selected,setSelected]=useState<string>();
   const [stage,setStage]=useState<PathStage>('read');
   const [quiz,setQuiz]=useState<QuizState>();
-  const [exam,setExam]=useState<{mode:ExamMode;level:Level;variant:number}>();
+  const [exam,setExam]=useState<{mode:ActiveExamMode;level:Level;variant:number}>();
   const [reading,setReading]=useState<ReadingTab>('library');
   const [cards,setCards]=useState<'all'|'due'>('all');
   const [clock,setClock]=useState(Date.now);
@@ -128,7 +128,7 @@ export default function Academy() {
   function startQuiz(items:Question[],lessonId?:string) {
     setQuiz({items,lesson:lessonId});jump();
   }
-  function startExam(mode:ExamMode,level:Level) {
+  function startExam(mode:ActiveExamMode,level:Level) {
     const variant=progress.exams.filter(event=>event.result.mode===mode&&event.result.level===level).length;
     setExam({mode,level,variant});jump();
   }

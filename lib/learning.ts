@@ -4,7 +4,9 @@ import {levels, type Level, type Question, type Skill} from '../content/types';
 import {schedule,updateMistake,reviewStatus,relatedQuestions,type Spacing,type Mistake} from './review';
 import type {PathStage} from './path';
 
+// 'step' و'ielts' أُزيلا من الواجهة، ويبقيان في النوع لقراءة نتائج قديمة محفوظة فقط.
 export type ExamMode = 'placement'|'step'|'ielts'|'promotion'|'comprehensive';
+export type ActiveExamMode = Exclude<ExamMode,'step'|'ielts'>;
 export type Result = {mode:ExamMode; level:Level; ids:string[]; picks:number[]; productive:boolean; minutes:number};
 export type Entry = {id:string; at:number} & (
   {kind:'answer'; q:string; pick:number} |
@@ -196,7 +198,7 @@ export function nextLesson(progress:Progress) {
   return lessons.find(lesson=>lesson.level===progress.ceFR&&!progress.completed.has(lesson.id));
 }
 
-export function chooseExam(mode:ExamMode,level:Level,variant=0) {
+export function chooseExam(mode:ActiveExamMode,level:Level,variant=0) {
   if(mode==='placement')return diagnosticQuestions[level][variant%diagnosticQuestions[level].length];
   const available=practiceQuestions.filter(q=>q.level===level);
   const perSkill=(skill:Skill,total:number)=>{
@@ -204,8 +206,6 @@ export function chooseExam(mode:ExamMode,level:Level,variant=0) {
     const offset=variant*total%pool.length;
     return [...pool.slice(offset),...pool.slice(0,offset)].slice(0,total);
   };
-  if(mode==='step') return [...perSkill('reading',12),...perSkill('listening',6),...perSkill('grammar',9),...perSkill('vocabulary',3)];
-  if(mode==='ielts') return [...perSkill('listening',8),...perSkill('reading',8)];
   if(mode==='promotion') return skills.flatMap(skill=>perSkill(skill,5));
   return skills.flatMap(skill=>perSkill(skill,6));
 }
