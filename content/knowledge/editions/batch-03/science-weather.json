@@ -1,0 +1,254 @@
+{
+  "id": "kl-the-weather-between-readings",
+  "category": "science",
+  "title": "The Weather Between Readings",
+  "titleAr": "الطقس بين قراءة وأخرى",
+  "description": "A walk through town reveals how scientists measure rain, wind and temperature, and why place and time change what a number means.",
+  "descriptionAr": "تكشف جولة في المدينة كيف تُقاس الحرارة والرياح والأمطار، ولماذا يغيّر المكان والتوقيت معنى الرقم.",
+  "level": "B1",
+  "kind": "article",
+  "sources": [
+    {
+      "label": "Met Office — Weather stations and their placement",
+      "url": "https://weather.metoffice.gov.uk/learn-about/how-forecasts-are-made/observations/weather-stations"
+    },
+    {
+      "label": "Met Office — Weather and climate observations",
+      "url": "https://weather.metoffice.gov.uk/learn-about/how-forecasts-are-made/observations/obs-critical-for-weather--climate"
+    },
+    {
+      "label": "Met Office — Rain gauges and rainfall",
+      "url": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-rainfall"
+    },
+    {
+      "label": "Australian Bureau of Meteorology — Weather radars and limits",
+      "url": "https://www.bom.gov.au/resources/learn-and-explore/radar-and-equipment-knowledge-centre/weather-radars"
+    },
+    {
+      "label": "US National Weather Service — Pressure definitions",
+      "url": "https://www.weather.gov/bou/pressure_definitions"
+    },
+    {
+      "label": "Met Office — How instruments measure wind and temperature",
+      "url": "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Two reports on the same morning",
+      "titleAr": "تقريران عن الصباح نفسه",
+      "paragraphs": [
+        "At eight on a Saturday morning, Salma stepped out of her flat and felt a strong wind. By the time her brother reached the park, only a few streets away, the trees there were barely moving. His phone said there was a light wind. Her phone showed the same report. Salma wondered which one of them should believe it. What she had noticed at her door was real, and so was what her brother saw at the park. The problem was that they had compared weather in three places as though it had been measured at one. The family is imaginary, but the problem is common.",
+        "An observation describes what someone or something measures, usually at a named place and time. A forecast describes what people expect to happen later. A phone screen may show both. It may also show a temperature for a broad area without naming the nearest instrument. To find out where a figure came from, it helps to check the source, the location and the time. An early morning report might be accurate for eight o'clock and tell you very little about a brief shower at half past eight. The same number has a different meaning once its time is known.",
+        "A weather station brings several kinds of observation together. A thermometer measures air temperature. A rain gauge measures water collected at one point. Equipment on a mast measures wind. Some stations report pressure, humidity, visibility or other conditions too. A broad network matters because a single station cannot see what is happening everywhere. The position of each station is chosen for a reason. A large open site may be good for comparing conditions between towns. A station at an airport may provide observations for people making decisions at that airport.",
+        "Salma could now ask a better question about her phone. Instead of asking whether the wind figure was right, she could ask what it described. Did it describe the airport, the park or a forecast for the district? Did it describe what was happening at that moment or an average over several minutes? Measurements are easier to use when you know which question they answer. The rest of her morning gave her a chance to put that idea to work."
+      ],
+      "summaryAr": "قد تصف قراءة الطقس مكانًا أو وقتًا مختلفًا عن تجربة الشخص المباشرة. يوضّح الفصل الفرق بين الرصد والتنبؤ وأهمية التحقق من المصدر والموقع والتوقيت."
+    },
+    {
+      "title": "The thermometer in the white box",
+      "titleAr": "مقياس الحرارة داخل الصندوق الأبيض",
+      "paragraphs": [
+        "Near the far end of the park, Salma and her brother noticed a small white box on legs. Its sides had narrow openings, but the instruments inside were out of the sun. A weather observer might use a shelter like this, called a Stevenson screen, to record the air temperature. The openings let outside air move through the box. The white surface helps it avoid heating up in the sun. If the thermometer were left in direct sunlight, the sun could warm the instrument itself. Its reading would then be a poor guide to the temperature of the air.",
+        "The shelter matters, and so does its position. In the United Kingdom, the Met Office describes standard screens placed about 1.25 metres above the ground. That is an example of a shared method, not the height of every weather sensor in the world. A thermometer left close to a dark wall that has been warming in the sun can give a different reading from one over open grass. If a station moves, it is useful to know where the old and new instruments stood. A change in the site might change the numbers even if the wider weather did not change.",
+        "Outside a café, a wall thermometer showed a higher temperature than the latest weather report. Salma did not have to throw either number away. The café reading might tell someone a little about that sunny wall, while the station reading described air measured with a standard shelter. If both instruments were working, the difference might be a clue about the places where they were set up. The best measurement depends on the question. A gardener interested in frost near the ground may need a different measurement from someone reporting the air temperature for the whole district.",
+        "Suppose the park station reported 18 degrees Celsius at eight and 21 degrees at ten. That comparison is useful because those readings were made by the same equipment in the same place. Comparing the park at eight with a café wall at ten is harder. Both the time and the place have changed. It is difficult to say which change explains the difference. The lesson does not belong to thermometers alone. A single number gives you a start, but a fair comparison needs more information."
+      ],
+      "summaryAr": "تهدف تهوية صندوق ستيفنسون وحمايته من الشمس إلى قياس حرارة الهواء. يعتمد تفسير الفروق بين القراءات أيضًا على موضع الجهاز وارتفاعه وتوقيت القياس."
+    },
+    {
+      "title": "Six small tips",
+      "titleAr": "ست قلبات صغيرة",
+      "paragraphs": [
+        "A shower began while Salma was under the café roof. The rain reached the park, but a friend in another part of town said the pavement there was dry. Later, Salma compared a map showing a band of rain with the rain gauge at the park. The map helped her see how wide the band was and where it had moved. The gauge told her how much water had fallen at its own site. It was possible for the map to show rain in the district while a particular street stayed dry. The two tools were answering related but different questions.",
+        "A common automatic rain gauge has a funnel above a small container with two sides. Rainwater runs from the funnel into one side. When it has collected enough water, it tips, empties and brings the other side into position. The station records the time of every tip. In one design used by the Met Office, each tip represents 0.2 millimetres of rainfall. Six tips would represent 1.2 millimetres. The figure describes a depth of water spread over the area, not the depth in the narrow container. A short group of closely spaced tips suggests faster rainfall than the same number of tips spread over a much longer period.",
+        "Two short showers could produce the same total rainfall, even if one was much heavier. In a practice example, a gauge records six tips in five minutes during one shower and six tips in forty minutes during another. The collected amount is the same. The rate is much greater in the first shower. Suppose Salma wanted to know which shower was more likely to surprise her while she was crossing the park. She would want to know when the rain began and how its rate changed. A daily total would hide those details.",
+        "The gauge has limits. Wind can affect how much rain a collector catches. A blocked opening can keep water from reaching the container. Weather radar has a different limit: it observes particles above the ground instead of collecting water at the ground. It can sometimes show rain that evaporates before it reaches the surface. Where a gauge and a radar estimate agree, the agreement can increase confidence. Where they disagree, an observer can check other gauges, the time of the report and what the radar was able to see."
+      ],
+      "summaryAr": "يسجّل مقياس المطر ذو الوعاء القلّاب زيادات صغيرة مع توقيتها. وقد تتساوى كمية زخّتين ويختلف معدّل سقوط المطر فيهما. كما أن الرادار يرصد الهطول فوق سطح الأرض ولا يجمع الماء عنده."
+    },
+    {
+      "title": "A wind report with a place attached",
+      "titleAr": "تقرير رياح مرتبط بمكان",
+      "paragraphs": [
+        "By midday, Salma and her brother had decided to walk home through the park. The wind felt quite steady there, but around the corner of a building it came as a short burst. Neither of them was measuring it under the same conditions as the official station. They could still use their experience to ask a better question. Did the wind speed in the report describe a steady average or the strongest brief gust? The answer mattered because a gust could feel much stronger than the reported average. A weather report may show both figures.",
+        "Wind direction has a convention that is easy to miss. A north wind comes from the north and moves towards the south. The direction is named for its starting side. Speed is a separate measurement. An anemometer may have cups that turn faster as the wind becomes stronger; another type uses sound to measure the movement of air. A standard observation site tries to limit the effect of nearby objects on the instruments. A wall or a line of trees can shape the local wind in ways that are important to someone standing nearby but less useful for a report intended to represent a broad area.",
+        "Pressure offers another example of why the name of a measurement matters. The air pressure measured at the height of a station is called station pressure. A high station and a low station can read differently in part because of their heights, so weather reports can use a calculated pressure at sea level to make comparison easier. This does not mean that an instrument has been moved down the mountain. The calculation gives a shared level for comparing the values. Temperature in a shelter, rain collected over a period and pressure adjusted to sea level each tell a particular part of the story.",
+        "Back at her door, Salma noticed that the wind felt stronger again. She could use a station report to understand the broader conditions and still pay attention to what was happening where she stood. Neither her experience nor a number on her phone was a complete report by itself. The useful habit was to read the number with its address, its time and its method attached. Knowing that much would not make the weather less changeable, but it would make a weather report easier to trust and to use."
+      ],
+      "summaryAr": "توضح قراءة الرياح اتجاه هبوبها وسرعتها، وقد تفصل بين المتوسط والهبة. ويمثّل الضغط المعدّل إلى مستوى البحر مثالًا آخر على استخدام طريقة مشتركة للمقارنة."
+    }
+  ],
+  "glosses": [
+    {
+      "term": "only a few streets away",
+      "meaning": "على بُعد بضعة شوارع فقط من المكان الأول",
+      "chapter": 0
+    },
+    {
+      "term": "an observation describes",
+      "meaning": "يصف الرصد شيئًا جرى قياسه بالفعل",
+      "chapter": 0
+    },
+    {
+      "term": "a broad area",
+      "meaning": "منطقة واسعة تتجاوز موقعًا واحدًا",
+      "chapter": 0
+    },
+    {
+      "term": "out of the sun",
+      "meaning": "بعيدًا عن أشعة الشمس المباشرة",
+      "chapter": 1
+    },
+    {
+      "term": "shared method",
+      "meaning": "طريقة قياس موحّدة بين المحطات",
+      "chapter": 1
+    },
+    {
+      "term": "wider weather",
+      "meaning": "حالة الطقس في المنطقة الأوسع خارج موضع القياس",
+      "chapter": 1
+    },
+    {
+      "term": "near the ground",
+      "meaning": "على مقربة من سطح الأرض",
+      "chapter": 1
+    },
+    {
+      "term": "a fair comparison",
+      "meaning": "مقارنة تراعي الظروف المتشابهة للقياس",
+      "chapter": 1
+    },
+    {
+      "term": "the rain gauge",
+      "meaning": "مقياس كمية المطر المتساقط في نقطة معينة",
+      "chapter": 2
+    },
+    {
+      "term": "empties",
+      "meaning": "يفرغ الماء الذي جمعه",
+      "chapter": 2
+    },
+    {
+      "term": "closely spaced tips",
+      "meaning": "قلبات متقاربة زمنيًا من وعاء المقياس",
+      "chapter": 2
+    },
+    {
+      "term": "daily total",
+      "meaning": "مجموع كمية المطر خلال يوم",
+      "chapter": 2
+    },
+    {
+      "term": "a blocked opening",
+      "meaning": "فتحة دخول الماء وقد انسدّت",
+      "chapter": 2
+    },
+    {
+      "term": "before it reaches the surface",
+      "meaning": "قبل وصول المطر إلى سطح الأرض",
+      "chapter": 2
+    },
+    {
+      "term": "the strongest brief gust",
+      "meaning": "أقوى هبّة رياح قصيرة",
+      "chapter": 3
+    },
+    {
+      "term": "named for its starting side",
+      "meaning": "يُسمّى بحسب الجهة التي يهب منها",
+      "chapter": 3
+    },
+    {
+      "term": "shape the local wind",
+      "meaning": "تغيّر حركة الرياح في المكان القريب",
+      "chapter": 3
+    },
+    {
+      "term": "station pressure",
+      "meaning": "ضغط الهواء المقاس على ارتفاع المحطة نفسها",
+      "chapter": 3
+    },
+    {
+      "term": "adjusted to sea level",
+      "meaning": "معدّل حسابيًا إلى مستوى البحر للمقارنة",
+      "chapter": 3
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Why can Salma and her brother both be right about what they felt?",
+      "answer": "Wind can differ between nearby places and a report can describe another location.",
+      "distractors": [
+        "Wind direction changes its name each time it reaches a new street.",
+        "A forecast measures the wind more accurately than a station does."
+      ],
+      "explanationAr": "موقع الملاحظة يغيّر تفسيرها، فقد يصف التقرير مكانًا مختلفًا عن الباب والحديقة."
+    },
+    {
+      "prompt": "What is the main purpose of the openings in the white instrument box?",
+      "answer": "They let outside air move past the shaded thermometer.",
+      "distractors": [
+        "They direct sunlight at the thermometer to warm it.",
+        "They keep air out so the temperature inside always stays fixed."
+      ],
+      "explanationAr": "تسمح الفتحات بحركة الهواء بينما يحد الصندوق من تأثير الإشعاع الشمسي المباشر في الجهاز."
+    },
+    {
+      "prompt": "Two showers produce six tips each. One takes five minutes and the other forty. Which claim follows?",
+      "answer": "The measured total is equal, but the average rate is greater in the shorter shower.",
+      "distractors": [
+        "The longer shower has a greater measured total because it lasts longer.",
+        "The showers have the same rate because the collector tips six times in each."
+      ],
+      "explanationAr": "عدد القلبات المتساوي يشير إلى كمية متساوية، أما معدل سقوط المطر فيعتمد على الوقت أيضًا."
+    },
+    {
+      "prompt": "A radar map shows rain, but a gauge on the ground collects none. Which explanation fits the text?",
+      "answer": "Some of the rain seen above the ground may have evaporated before reaching it.",
+      "distractors": [
+        "The radar measures water already in the gauge, so the gauge cannot be empty.",
+        "All radar rain reports are forecasts, not observations."
+      ],
+      "explanationAr": "يمكن للرادار أن يرصد قطرات فوق الأرض تتبخّر قبل وصولها إلى سطحها."
+    },
+    {
+      "prompt": "What does a north wind tell you about the direction of the air?",
+      "answer": "It comes from the north.",
+      "distractors": [
+        "It is blowing towards the north.",
+        "It is stronger on the north side of the city."
+      ],
+      "explanationAr": "يُسمّى اتجاه الرياح بحسب الجهة التي تأتي منها."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "Your weather app says 19 degrees, but a thermometer on a sunny wall says 23 degrees. Give two details you would check before deciding what the difference means.",
+      "model": "I would check whether the temperatures were taken at the same time. I would check where each thermometer was placed and whether it was shielded from direct sunlight."
+    },
+    {
+      "prompt": "How could two places report the same amount of rain but have a different experience of the shower?",
+      "model": "They may receive the same amount in different lengths of time. If one place gets all its rain quickly, the rain is heavier there on average during the shower."
+    }
+  ],
+  "listening": {
+    "chapter": 2,
+    "prompt": "Listen for the number of tips and the two lengths of time in the practice example. Is the total rainfall different? Which shower has a higher average rate, and why?",
+    "promptAr": "استمع إلى عدد القلبات والمدتين الزمنيتين في المثال التدريبي. هل تختلف كمية المطر الإجمالية؟ وأي زخّة كان معدلها المتوسط أعلى، ولماذا؟",
+    "model": "Both examples have six tips, or 1.2 millimetres in this example. Six tips in five minutes gives a higher average rate than six tips in forty minutes."
+  },
+  "speaking": [
+    "Tell a friend why a sunny wall and a sheltered station can report different temperatures. Explain which report you would use to compare two towns.",
+    "Imagine you are choosing when to walk home. Explain which parts of the rain and wind reports you would check, and why."
+  ],
+  "summary": {
+    "prompt": "Write 100–130 words explaining why a weather reading needs its place, time and method. Use one example of a temperature, rain or wind report.",
+    "checklist": [
+      "Distinguish an observation from a forecast.",
+      "Use one clear example that shows how the method affects a reading.",
+      "Name one detail you would check before comparing two readings."
+    ]
+  }
+}

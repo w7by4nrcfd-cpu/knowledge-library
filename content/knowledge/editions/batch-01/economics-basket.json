@@ -1,0 +1,223 @@
+{
+  "id": "kl-basket-without-a-handle",
+  "category": "economics",
+  "level": "B1",
+  "kind": "article",
+  "title": "The Basket Without a Handle",
+  "titleAr": "السلة التي بلا مقبض",
+  "description": "A more expensive loaf and a cheaper bus ticket send Reem looking for what an inflation rate really tells us.",
+  "descriptionAr": "رغيف أغلى وتذكرة حافلة أرخص يدفعان ريما إلى البحث عما يقوله معدل التضخم فعلًا.",
+  "sources": [
+    {
+      "label": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    {
+      "label": "U.S. Bureau of Labor Statistics — Consumer Price Index FAQs",
+      "url": "https://www.bls.gov/cpi/questions-and-answers.htm"
+    },
+    {
+      "label": "Saudi General Authority for Statistics — Consumer Price Index FAQs",
+      "url": "https://www.stats.gov.sa/documents/20117/2435133/Frequently%2BAsked%2BQuestions%2Band%2BAnswers%2BConsumer%2BPrice%2BIndex%2BEN.pdf/594c1656-4c87-1d74-80f7-fec0a43b3e9f?t=1758084020758"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "The price on the shelf",
+      "titleAr": "السعر على الرف",
+      "paragraphs": [
+        "On the first Thursday of the month, Reem stopped at a small shop on her way home. She put a loaf of bread on the counter and waited for the usual sound of the cash register. The number on the screen was higher than she expected. She took an old receipt out of her bag and looked at the same line. The loaf had cost five riyals before. Now it cost six. The shopkeeper said the new price had started that morning. Reem paid, left the shop and sent her brother a message: “Everything is getting more expensive.” He replied with a photo of a cheaper bus ticket. His reply did not make the bread cheaper, but it gave her a better question. If two prices move in different directions, how do we describe what happened to prices as a whole?",
+        "At dinner, their father put a notebook between them. He wrote “five” and “six” in large letters, then pointed to the difference. The loaf cost one riyal more, but the percentage change came from comparing that extra riyal with the old price. One is one fifth of five, so the price had risen by twenty percent. A rise from ten to eleven would also be one riyal, but it would be a ten percent rise. The increase in riyals tells us how much more to pay for this item. The percentage change tells us how large the increase is compared with where the price began. Reem understood why her brother had asked her for both receipts. Without the earlier price, she could say what she paid today, but she could say very little about what had changed.",
+        "The story of the loaf gives us a price change for one product. Inflation is about a broad rise in prices across a collection of goods and services. The collection matters because real life involves far more than a visit to a bakery. People also pay for a place to live, transport, clothes, and services such as haircuts or phone plans. Some of those prices can fall while the general price level rises. Imagine a staircase where a few people are moving down as many others move up. There is a general direction even though people do not all move together. Reem crossed out the word “everything” in her message. She could prove that the bread cost more. To make a claim about inflation, she needed evidence from a wider range of purchases."
+      ],
+      "summaryAr": "تلاحظ ريما ارتفاع سعر الخبز، ثم تفرق بين تغير سعر منتج واحد والتضخم الذي يقيس حركة مجموعة واسعة من الأسعار."
+    },
+    {
+      "title": "A basket without a handle",
+      "titleAr": "سلة بلا مقبض",
+      "paragraphs": [
+        "On Saturday, the brother and sister made a shopping basket that would never fit in a supermarket trolley. They listed two loaves of bread, ten bus trips, and a small share of monthly housing costs. In their example, these cost ten, thirty, and sixty riyals at the old prices. The total was one hundred riyals. At the new prices, the same bread cost twelve, the same trips cost twenty-seven, and the same share of housing cost sixty-six. The new total was one hundred and five. The two siblings had made up the example and chosen easy numbers. Their list was not an estimate for Saudi Arabia. It let them answer a much smaller question: how much extra would the same set of purchases cost after those three price changes?",
+        "The example explained why a rise in bread prices had a smaller effect than Reem first imagined. Bread took up one tenth of their old budget. Housing took up more than half. A spending weight tells us how much importance a category gets in the average. The bus price drop mattered too. It saved three riyals on the same trips and offset part of the extra cost of bread and housing. In the notebook, Reem drew three short lines beside the changes: plus two, minus three, plus six. The total change was plus five. The pair could have added twenty percent, minus ten percent, and ten percent, then divided by three. Their answer would have ignored the fact that they spent very different amounts on the three categories at the start.",
+        "A statistical office builds a market basket to represent the things bought by the group it wants to study. It needs many price observations and a picture of how households spend their money. It also needs rules for changes that a kitchen notebook does not handle well. A usual pack may shrink, a product may disappear, and a newer phone may cost more while offering different features. A team has to decide how to compare prices fairly when a product changes. A basic basket offers a useful way into the idea, but official measures have more complex methods and can update their spending weights as buying habits change. That is why even two official indexes may give different results if they are designed for different groups, places, or sets of purchases."
+      ],
+      "summaryAr": "تستخدم ريما سلة افتراضية ثابتة لفهم فكرة الأوزان وحساب ارتفاع التكلفة من 100 إلى 105 ريالات."
+    },
+    {
+      "title": "One country, many receipts",
+      "titleAr": "بلد واحد وإيصالات كثيرة",
+      "paragraphs": [
+        "On Sunday, their cousin Lamia joined the conversation. She shared a home with relatives and paid a much smaller share of her weekly budget toward housing than Reem usually did. She travelled to class almost every day, which made the lower bus fares more useful to her. To see the effect, they tried one more pretend budget. This time, the old amounts were twenty riyals for bread, fifty for trips, and thirty for housing. If bread rose by twenty percent, trips fell by ten percent, and housing rose by ten percent, the same purchases would cost twenty-four, forty-five, and thirty-three riyals. That makes one hundred and two, a rise of two percent. Both baskets used the same percentage changes. They still gave different results because they started with different spending patterns.",
+        "Even Lamia's pile of receipts could not automatically tell her how much prices had changed. One week she bought a single bag of rice; the next she bought two because her aunt was visiting. Her total spending on rice rose even though each bag cost the same. On another date, she bought a smaller pack. A smaller total bill did not mean the price of rice had gone down. She would need to compare the prices for equal amounts, or work out the price of a kilo, to get closer to a fair comparison. If she wanted to compare a year of spending with another year, she would need to keep track of those changes in what she bought. The inflation question starts by separating the cost of buying from the choice of how much to buy.",
+        "Reem could now make sense of two sentences that once sounded as if they could not both be true: “The published rate was five percent,” and “My own basket went up by much more.” One describes a broad measure. The other may describe a specific person's spending pattern, with different weights and perhaps different local prices. A comparison can make both accounts easier to understand, but each speaker needs to be clear about their evidence. Reem decided to show her old and new lists to a friend. Rather than saying that the national figure was wrong, she could ask him which cost mattered most in his budget. If both of them bought more or less than usual, they would have to sort out those changes before calling the difference inflation."
+      ],
+      "summaryAr": "تختلف تجربة الأسرة عن المؤشر العام عندما تختلف عادات الشراء، أو حين يتغير عدد السلع التي تشتريها."
+    },
+    {
+      "title": "When a rising number slows down",
+      "titleAr": "حين يتباطأ صعود الرقم",
+      "paragraphs": [
+        "A year later in the same classroom example, their first basket cost just over one hundred and eight riyals. Reem saw a note saying inflation had slowed from five percent to three percent. She expected the bread and housing on her list to return to older prices. Then she looked at the order of the actual numbers in the notebook. The basket had gone from one hundred to one hundred and five, then to one hundred and eight riyals and fifteen halalas. Three percent of one hundred and five is three riyals and fifteen halalas. The second rise was smaller than the first, but there was still a rise. A slower positive rate tells us how fast the basket cost is rising. It does not erase the rise that has already happened.",
+        "The dates matter when people compare these rates. In many inflation releases, the annual rate for a month compares the price level with the same month a year earlier. A report may also show a change from the previous month. Those are different questions. A fare could fall from April to May but still be higher than it was the previous May. A speaker must name the period or the figures can sound more surprising than they are. Reem's brother wrote two phrases at the top of the whiteboard: “since last month” and “since the same month last year.” Under each one he left room for an old value and a new one. The habit of writing both dates first helped the class avoid giving an answer to the wrong question.",
+        "After class, Reem noticed a little more money in her account. She asked whether her purchasing power had improved. That phrase means what a given amount of money can buy. Imagine that a person has one hundred riyals and the chosen basket costs one hundred. Later, the person has one hundred and two riyals, but that same basket costs one hundred and five. There is more money in the account and it still buys less of the basket. Reem turned to her first receipt again. It had started with one true fact about one loaf. She had learned to ask what else was in the basket, how important each price was, and which dates the numbers compared. The next time a price surprised her, she would still notice the surprise. She would also know what she had yet to find out."
+      ],
+      "summaryAr": "انخفاض معدل التضخم الموجب لا يعني انخفاض الأسعار، كما أن ارتفاع الدخل لا يضمن تحسن القدرة الشرائية."
+    }
+  ],
+  "glosses": [
+    {
+      "term": "on her way home",
+      "meaning": "وهي في طريق عودتها إلى المنزل",
+      "chapter": 0
+    },
+    {
+      "term": "cash register",
+      "meaning": "آلة تسجيل المبيعات عند صندوق الدفع",
+      "chapter": 0
+    },
+    {
+      "term": "percentage change",
+      "meaning": "التغيّر كنسبة مئوية من السعر السابق",
+      "chapter": 0
+    },
+    {
+      "term": "cost more",
+      "meaning": "أصبح سعره أعلى",
+      "chapter": 0
+    },
+    {
+      "term": "a broad rise in prices",
+      "meaning": "ارتفاع واسع في الأسعار",
+      "chapter": 0
+    },
+    {
+      "term": "a shopping basket",
+      "meaning": "سلة مشتريات افتراضية تمثل ما يتم شراؤه",
+      "chapter": 1
+    },
+    {
+      "term": "took up",
+      "meaning": "شكّل جزءًا من الميزانية",
+      "chapter": 1
+    },
+    {
+      "term": "spending weight",
+      "meaning": "وزن الفئة بحسب نصيبها من الإنفاق",
+      "chapter": 1
+    },
+    {
+      "term": "offset part",
+      "meaning": "عوّض جزءًا من الزيادة",
+      "chapter": 1
+    },
+    {
+      "term": "market basket",
+      "meaning": "مجموعة ممثِّلة من السلع والخدمات",
+      "chapter": 1
+    },
+    {
+      "term": "price observations",
+      "meaning": "أسعار تُجمع عن طريق الرصد",
+      "chapter": 1
+    },
+    {
+      "term": "housing costs",
+      "meaning": "نفقات السكن",
+      "chapter": 1
+    },
+    {
+      "term": "spending patterns",
+      "meaning": "أنماط توزيع الإنفاق على البنود المختلفة",
+      "chapter": 2
+    },
+    {
+      "term": "prices for equal amounts",
+      "meaning": "أسعار كميات متساوية من السلعة",
+      "chapter": 2
+    },
+    {
+      "term": "pile of receipts",
+      "meaning": "مجموعة كبيرة من إيصالات الشراء",
+      "chapter": 2
+    },
+    {
+      "term": "annual rate",
+      "meaning": "معدل التغيّر مقارنةً بالفترة نفسها قبل سنة",
+      "chapter": 3
+    },
+    {
+      "term": "purchasing power",
+      "meaning": "القدرة الشرائية؛ ما يمكن للمبلغ أن يشتريه",
+      "chapter": 3
+    },
+    {
+      "term": "a slower positive rate",
+      "meaning": "معدل موجب أقل من المعدل السابق",
+      "chapter": 3
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "What first led Reem to question the message she had sent?",
+      "answer": "Her brother paid less for a bus ticket while her bread cost more.",
+      "distractors": [
+        "Her father found a new receipt for a larger loaf.",
+        "The shopkeeper offered to return the extra riyal."
+      ],
+      "explanationAr": "أرسل أخوها ما يبيّن أن تذكرة الحافلة أرخص، مع أن رغيفها صار أغلى."
+    },
+    {
+      "prompt": "In the first practice basket, why were the three percentage changes not averaged equally?",
+      "answer": "The categories made up different shares of the old budget.",
+      "distractors": [
+        "The old total was expressed in riyals instead of percentages.",
+        "The two baskets included a different number of products each time."
+      ],
+      "explanationAr": "بلغت حصة السكن ستين من أصل مئة، بينما بلغت حصة الخبز عشرة فقط. المتوسط البسيط يتجاهل هذه الأوزان."
+    },
+    {
+      "prompt": "Which piece of evidence would best help Lamia tell whether the price of rice fell?",
+      "answer": "The price per kilo before and after.",
+      "distractors": [
+        "The total number of bags she bought in each week.",
+        "The total value of each shopping receipt for the whole trip."
+      ],
+      "explanationAr": "مقارنة السعر للكيلوغرام نفسه تفصل أثر السعر عن اختلاف حجم العبوة أو عدد العبوات."
+    },
+    {
+      "prompt": "After the inflation rate in the example fell from five to three percent, what happened to the total basket cost?",
+      "answer": "It kept rising, by a smaller percentage than before.",
+      "distractors": [
+        "It returned to its first level of 100 riyals.",
+        "It fell by three percent from its previous level."
+      ],
+      "explanationAr": "ظل معدل التضخم موجبًا وتباطأ فقط؛ فقد صعدت التكلفة من 105 إلى 108.15 ريالات."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "Imagine a basket costs 100 riyals. Next year it costs 104. A year later it costs 106. What happened to the price level and to the annual rate in the second year? Explain in two sentences.",
+      "model": "The basket cost rose again, from 104 to 106 riyals. Its annual rate fell from 4% to about 1.9% because the second rise was 2 riyals against a starting cost of 104."
+    },
+    {
+      "prompt": "Name one reason two households can experience different increases even when they face the same price changes. Give your own short example.",
+      "model": "They can spend different shares on the same items. A family that spends more of its budget on transport will notice a bus price rise more than a family that rarely takes the bus."
+    }
+  ],
+  "listening": {
+    "chapter": 1,
+    "prompt": "Listen for the old and new costs of the three items. After one listen, explain which item helped hold the total rise down.",
+    "promptAr": "استمع إلى التكلفة القديمة والجديدة لكل بند. بعد الاستماع مرة واحدة، حدّد البند الذي حدّ من ارتفاع التكلفة الإجمالية واشرح كيف."
+  },
+  "speaking": [
+    "A friend says a single expensive restaurant meal proves inflation is very high. What details would you ask for before you agree?",
+    "Describe two costs that take up different shares of a student’s and a family’s budgets. How could a change in one price affect them differently?"
+  ],
+  "summary": {
+    "prompt": "Write 100–130 words for a classmate who thinks falling inflation means lower prices. Use the basket example and one reason households may see different results.",
+    "checklist": [
+      "Explain what an inflation rate compares.",
+      "Show why a smaller positive rate still means a higher basket cost.",
+      "Use a spending example to explain a personal difference."
+    ]
+  }
+}

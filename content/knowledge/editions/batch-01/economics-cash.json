@@ -1,0 +1,237 @@
+{
+  "id": "kl-two-calendars-of-a-print-shop",
+  "category": "economics",
+  "level": "B2",
+  "kind": "article",
+  "title": "Two Calendars at a Printing Shop",
+  "titleAr": "تقويمان في مطبعة واحدة",
+  "description": "A profitable order leaves a printer short of cash. Follow the dates to find out why the business needs two different records.",
+  "descriptionAr": "تربح مطبعة طلبية جيدة، لكنها تواجه نقصًا نقديًا. تتبّع التواريخ لتفهم لماذا تحتاج إلى سجلين مختلفين.",
+  "sources": [
+    {
+      "label": "U.S. Securities and Exchange Commission — Beginners’ Guide to Financial Statements",
+      "url": "https://www.sec.gov/reportspubs/investor-publications/investorpubsbegfinstmtguidehtm.html"
+    },
+    {
+      "label": "IFRS Foundation — IAS 7 Statement of Cash Flows",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows.html/"
+    },
+    {
+      "label": "IFRS Foundation — IFRS 15 Revenue from Contracts with Customers",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"
+    },
+    {
+      "label": "British Business Bank — Reforecasting in uncertain times",
+      "url": "https://www.british-business-bank.co.uk/business-guidance/guidance-articles/finance/reforecasting-in-uncertain-times"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "A full order book",
+      "titleAr": "جدول طلبات ممتلئ",
+      "paragraphs": [
+        "Behind the counter of a small printing shop, Maya found a note that seemed to be good news. A training centre had accepted her quotation for a set of workbooks, and it wanted the entire order before the end of May. The machines were quiet that morning. Maya could hear her colleague Omar counting packs on a shelf and tapping each label with a pencil. The order would bring in twelve thousand riyals. Once Maya opened the calendar, however, she stopped celebrating. Their customer expected to pay in June, while the paper supplier wanted payment in May. Some of the work was going to people who needed to be paid before the customer even saw a finished workbook. The order had filled a gap in the production schedule and opened a gap in their cash schedule.",
+        "The shop and numbers are fictional. Imagine that Maya starts May with five thousand riyals available in the bank. She will buy four thousand riyals of paper on the fifth and pay three thousand for production work on the fifteenth. In this simplified example, the full paper cost is used on this order. The customer accepts the workbooks on the twentieth, and payment of twelve thousand is due on June twentieth. Ignore tax and other costs so the dates are clear. After the paper bill, she would have one thousand left. If no other cash came in by the fifteenth, she could not make the full three-thousand-riyal payment. Her forecast would show a funding gap of two thousand riyals. On paper the order would bring more in than it cost, but the problem would arrive before the books were delivered.",
+        "Omar drew a timeline on the back of the quotation. At one point he wrote “cash received”, at another “work delivered”, and beneath both he drew separate boxes for costs and payments. This was the distinction that had been missing from the first conversation. A cash inflow is money that actually enters the business. A cash outflow is money that actually leaves it. Sending an invoice asks for payment and records an amount owed; it does not bring cash into the bank on its own. Maya underlined the name of the organisation that would approve the invoice. She had been thinking mainly about the teacher who needed the books. Someone else had to check the delivery, approve the bill, and then arrange the transfer. Relevant facts were spread across several desks."
+      ],
+      "summaryAr": "تفوز المطبعة بطلبية تبدو رابحة، لكن المال المستحق يأتي بعد موعد نفقات الورق والعاملين."
+    },
+    {
+      "title": "Two accounts of the same sale",
+      "titleAr": "روايتان للعملية نفسها",
+      "paragraphs": [
+        "To see how the sale could appear in two records, Maya opened a new sheet. Under accrual accounting, revenue and expenses can be recognised in a different period from the movement of cash. In this example, all workbooks are accepted on May twentieth and the customer gains control of them on that date. With these simplified conditions, the shop recognises twelve thousand riyals of revenue in May. It also recognises the seven thousand of costs used on this particular order. The result is a five-thousand-riyal profit on the order before considering any other expenses. The figure is useful. It tells her what the order contributed under the assumptions she has made. It does not tell her whether she can pay someone on May fifteenth, or how much cash she will have on the day of delivery.",
+        "Somewhere else in the records there is an amount the customer owes. The term accounts receivable refers to amounts owed by customers that the business has the right to collect. In this example, by the end of May, the full twelve thousand would still be outstanding if the shop had received nothing. If the customer paid it in June, the receipt would reduce the amount owed and increase cash. Under the assumptions of their example, it would not create another twelve thousand riyals of revenue in June. To record it again as a sale would count a single delivery twice. A business can have many customers receiving goods at different times, which is why Maya needed both records. One showed how much had been earned. The other showed what had actually reached the bank and when.",
+        "Omar thought the two accounts seemed to disagree. Maya pointed to the pencil boxes. An income statement takes a period and asks what revenue and expenses belong to it. A cash flow statement looks at how cash and cash equivalents changed during that period. Both can be true even when they appear to describe different kinds of success. A company might earn a profit and still have a difficult month for cash. Equally, it might receive a loan and have more cash at the end of the month without having sold anything. A formal cash flow statement groups movements broadly into operating, investing and financing activities. Customer receipts and payments to suppliers belong to ordinary operations. Buying a long-lived printing machine would generally be an investing cash outflow. Taking out a business loan provides cash through financing. The source of the money matters as much as the direction in which it moved."
+      ],
+      "summaryAr": "يسجل محاسب المطبعة الإيراد عند تسليم الكتب في المثال، بينما يسجل التغير النقدي عند دخول المال فعليًا."
+    },
+    {
+      "title": "Moving the dates",
+      "titleAr": "تعديل مواعيد السداد",
+      "paragraphs": [
+        "Maya did not want to promise a delivery date she might miss or ask her workers to wait for money already due. Before work started she offered her customer a precise change: pay three thousand riyals up front and pay the remaining nine thousand on June twentieth. The customer accepted, partly because the invoice would describe exactly what the advance covered. In the changed example, the advance reaches the bank on May second. The shop's balance rises to eight thousand. It then falls to four thousand after buying the paper, and to one thousand after paying for production. The amount on the bank statement is now enough to keep the timeline intact. Notice what changed: the amount of the sale and the cost of fulfilling it stayed the same. The dates on which the shop could use the customer's money changed.",
+        "Until the shop transfers the promised workbooks, the advance is cash received before the work required under the contract is complete. It is not yet the entire May sale, or a profit of three thousand on its own. Under the assumptions of their example, when the workbooks are accepted on the twentieth, the twelve thousand of total revenue includes the amount already paid and the nine thousand still due. If the remaining cash arrives as planned in June and we continue to ignore every other movement, the shop's balance rises from one thousand to ten thousand. Maya checked the figures another way. Five thousand of starting cash, plus twelve thousand of receipts, minus seven thousand of total outflows, gives ten thousand at the end. The forecast shows not only that final total but also the lowest point their balance reached on the way there.",
+        "They had considered other arrangements. The paper supplier could have agreed to a payment date after delivery. That would leave Maya with more cash in early May but create a later obligation. Printing fewer workbooks in the first group could have reduced the initial purchase of paper, if the supplier and customer accepted a split delivery. Each option changed a different part of the picture. A change in price affects what the order earns; a change in payment terms may affect the timing even if the price is identical. The pair wrote down what the agreements really said, instead of treating every possible solution as an event that had already happened. There was nothing unusual about their puzzle: more sales can require more cash before they bring in more cash, especially when production happens in advance."
+      ],
+      "summaryAr": "يغيّر مبلغ مقدم صغير موعد دخول النقد، فيسد فجوة السيولة مع بقاء الإيراد وإجمالي ربح الطلبية كما هما في المثال."
+    },
+    {
+      "title": "An honest forecast",
+      "titleAr": "توقّع نقدي واقعي",
+      "paragraphs": [
+        "On May twentieth, the customer checked the workbooks and signed for them. Maya put the signed delivery note beside the invoice. She also rang the customer to confirm who would approve the transfer. Omar wondered why they needed a fresh forecast now that the work was done. Maya drew a line through the expected June receipt and moved it to July in a copy of the sheet. In that delayed-payment scenario, the shop would still have only its remaining thousand from the order through June, under their assumptions. Suppose a separate bill of two thousand had to be paid by June twenty-fifth. If the nine thousand arrived on the twentieth as planned, the balance after that bill would be eight thousand. If the receipt moved to July, there would be a cash shortfall of one thousand. One shifted date had changed the answer to a practical question.",
+        "The cash flow forecast was a forward-looking plan. Maya could revise it when new information arrived and mark which items were confirmed. A formal statement of cash flows, by contrast, tells readers about a period that has already happened. In the forecast, it made sense to show the expected payment in June with a separate delayed scenario. In the June statement, only a payment that actually arrived would be a cash receipt for June. To prepare a useful forecast the shop had to know its starting cash, planned receipts, and due payments. It also had to ask how good the assumptions were. A signed contract, a customer's approval email, and a guess about a possible order do not all carry the same weight. Writing each date as a fact would make a tidy calendar and a poor forecast.",
+        "At the end of the month, Maya pinned the calendar next to the printed workbooks. A visitor would have seen two ordinary documents: one showing a job that made money, the other showing exactly when the shop needed money in hand. Omar now knew why the two belonged together. If he looked only at profit, he could miss the days when wages or bills fell due before a customer paid. If he looked only at cash, he could mistake a loan or an advance for evidence of a successful sale. The better question was never just “How much?” It was also “When, and from where?” The next quotation they prepared included both a price and proposed payment dates. They could judge the order as a piece of work and as a sequence of promises the shop had to keep."
+      ],
+      "summaryAr": "التوقع النقدي خطة للمستقبل يمكن تحديثها عند تأخر السداد، بينما تعكس القوائم الماضية ما حدث بالفعل."
+    }
+  ],
+  "glosses": [
+    {
+      "term": "quotation",
+      "meaning": "عرض سعر قبل قبول الطلب",
+      "chapter": 0
+    },
+    {
+      "term": "filled a gap",
+      "meaning": "سدّت فراغًا في جدول العمل",
+      "chapter": 0
+    },
+    {
+      "term": "funding gap",
+      "meaning": "عجز في النقد اللازم للسداد في الموعد",
+      "chapter": 0
+    },
+    {
+      "term": "cash inflow",
+      "meaning": "تدفّق نقدي داخل المنشأة",
+      "chapter": 0
+    },
+    {
+      "term": "cash outflow",
+      "meaning": "تدفّق نقدي خارج المنشأة",
+      "chapter": 0
+    },
+    {
+      "term": "sending an invoice",
+      "meaning": "إرسال فاتورة تطلب السداد وتسجل المبلغ المستحق",
+      "chapter": 0
+    },
+    {
+      "term": "accrual accounting",
+      "meaning": "المحاسبة على أساس الاستحقاق",
+      "chapter": 1
+    },
+    {
+      "term": "recognises",
+      "meaning": "يُثبت المبلغ محاسبيًا وفق توقيت تحقق المعاملة",
+      "chapter": 1
+    },
+    {
+      "term": "accounts receivable",
+      "meaning": "ذمم العملاء المدينة؛ مبالغ عليهم للمنشأة",
+      "chapter": 1
+    },
+    {
+      "term": "outstanding",
+      "meaning": "ما زال مستحقًا ولم يُسدَّد",
+      "chapter": 1
+    },
+    {
+      "term": "income statement",
+      "meaning": "قائمة الدخل التي تعرض الإيرادات والمصروفات لفترة",
+      "chapter": 1
+    },
+    {
+      "term": "cash equivalents",
+      "meaning": "معادلات النقد؛ أصول قصيرة الأجل يمكن تحويلها سريعًا إلى مبلغ نقدي معلوم",
+      "chapter": 1
+    },
+    {
+      "term": "long-lived printing machine",
+      "meaning": "آلة طباعة يُتوقّع أن تُستخدم لسنوات",
+      "chapter": 1
+    },
+    {
+      "term": "up front",
+      "meaning": "مقدّمًا قبل تسليم الطلب",
+      "chapter": 2
+    },
+    {
+      "term": "cash received before the work",
+      "meaning": "نقد مقبوض قبل أداء العمل المتفق عليه",
+      "chapter": 2
+    },
+    {
+      "term": "split delivery",
+      "meaning": "تسليم الطلب على دفعات",
+      "chapter": 2
+    },
+    {
+      "term": "payment terms",
+      "meaning": "شروط ومواعيد السداد",
+      "chapter": 2
+    },
+    {
+      "term": "signed delivery note",
+      "meaning": "إشعار تسليم موقَّع من المستلم",
+      "chapter": 3
+    },
+    {
+      "term": "a cash shortfall",
+      "meaning": "نقص نقدي عن مبلغ الالتزامات المستحقة",
+      "chapter": 3
+    },
+    {
+      "term": "forward-looking plan",
+      "meaning": "خطة تقديرية للفترة المقبلة",
+      "chapter": 3
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "When does the first forecast show Maya would run short of cash?",
+      "answer": "When she has to pay for production work on May fifteenth.",
+      "distractors": [
+        "When the customer accepts the workbooks on May twentieth.",
+        "When the customer is expected to transfer payment on June twentieth."
+      ],
+      "explanationAr": "بعد شراء الورق يبقى ألف ريال فقط، ومصاريف العمل البالغة ثلاثة آلاف تستحق في 15 مايو."
+    },
+    {
+      "prompt": "What changes in the revised plan with a three-thousand-riyal advance?",
+      "answer": "The business can meet its May payments, while total order revenue remains twelve thousand.",
+      "distractors": [
+        "The order earns fifteen thousand riyals of revenue because the advance is an extra sale.",
+        "The order still lacks two thousand riyals in May because the advance is not yet revenue."
+      ],
+      "explanationAr": "يزداد رصيد البنك قبل مواعيد الصرف، ويبقى مجموع الدفعتين 12 ألف ريال. الاعتراف بالإيراد مسألة مختلفة عن وجود النقد في الحساب."
+    },
+    {
+      "prompt": "Why does collecting the remaining invoice in June not add another sale to June revenue in this example?",
+      "answer": "The shop recognised the full sale when the workbooks were accepted in May.",
+      "distractors": [
+        "An invoice paid in June must always be treated as a loan.",
+        "The shop may record a sale only after it receives cash at the counter."
+      ],
+      "explanationAr": "تحقق إيراد الطلبية عند التسليم والقبول وفق فرض المثال؛ تحصيل الباقي في يونيو يغيّر النقد والذمم المدينة."
+    },
+    {
+      "prompt": "What can Maya learn by moving a possible receipt from June to July in her forecast?",
+      "answer": "Whether the business could cover bills that fall due during the delay.",
+      "distractors": [
+        "Whether she must record the delivery as a sale again in July.",
+        "Whether the paper used in May was an expense or an asset."
+      ],
+      "explanationAr": "المحاكاة تغيّر موعد دخول النقد مع بقاء مواعيد الفواتير، فتُظهر مدى قدرة المطبعة على تحمّل التأخير."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "Explain why a bank loan could make a company’s bank balance rise without increasing its sales revenue. Name the cash flow category.",
+      "model": "A loan gives the business cash that it must repay. It does not transfer a product or service to a customer and therefore is not sales revenue; the receipt belongs to financing cash flow."
+    },
+    {
+      "prompt": "A shop has 2,000 riyals on Monday, a bill for 3,000 due Tuesday, and a customer payment of 5,000 expected Wednesday. What is the immediate problem? Suggest one change to the payment schedule that could solve it.",
+      "model": "The shop is 1,000 riyals short on Tuesday even though the expected payment is larger than the bill. It could seek agreement to pay the bill on Wednesday instead."
+    }
+  ],
+  "listening": {
+    "chapter": 0,
+    "prompt": "Listen to the four dates in the original May–June forecast. Reconstruct the order of the paper payment, labour payment, acceptance and customer payment, then explain why that order matters.",
+    "promptAr": "استمع إلى التواريخ الأربعة في التوقع الأول لمايو ويونيو. رتّب دفع تكلفة الورق وأجور العمل وقبول البضاعة ودفع العميل، ثم اشرح أثر هذا الترتيب."
+  },
+  "speaking": [
+    "You are Maya and the client does not normally pay in advance. How would you explain why you are proposing a deposit without changing the price?",
+    "You are Omar and a supplier offers more time to pay. What questions would you ask before putting a later date in the forecast?"
+  ],
+  "summary": {
+    "prompt": "Write 120–160 words explaining how a profitable order can create a cash shortage. Use at least two dates from Maya’s example and explain how one change improves the timing.",
+    "checklist": [
+      "Keep profit and cash distinct.",
+      "Describe the role of the advance or another timing change.",
+      "Explain how the forecast differs from a statement of movements that already occurred."
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "id": "kl-the-bay-that-became-a-map",
+  "category": "history",
+  "title": "The Bay That Became a Map",
+  "titleAr": "الخليج الذي صار خريطة",
+  "description": "Learn to read a medieval sea chart and discover why a useful map sometimes leaves familiar things out.",
+  "descriptionAr": "تعلّم قراءة خريطة بحرية من العصور الوسطى، واكتشف لماذا قد تزيد فائدة الخريطة عندما تستبعد أشياء مألوفة.",
+  "level": "B2",
+  "kind": "article",
+  "sources": [
+    {
+      "label": "Library of Congress — Portolan charts and atlases",
+      "url": "https://guides.loc.gov/nautical-charts/portolan-charts"
+    },
+    {
+      "label": "Bibliothèque nationale de France — The Carte Pisane",
+      "url": "https://www.bnf.fr/fr/mediatheque/la-carte-pisane-1290"
+    },
+    {
+      "label": "Bibliothèque nationale de France — Early maps and nautical terminology",
+      "url": "https://www.bnf.fr/fr/les-cartes-anciennes-et-leurs-definitions"
+    },
+    {
+      "label": "Library of Congress — Anonymous portolan chart, circa 1550",
+      "url": "https://www.loc.gov/resource/g5672m.ct003136/"
+    },
+    {
+      "label": "University of Minnesota Libraries — The Portolan Chart and its origins",
+      "url": "https://apps.lib.umn.edu/bell/map/PORTO/INTRO/intro3.html"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "What the Shore Looks Like from the Water",
+      "titleAr": "كيف يبدو الساحل من الماء؟",
+      "paragraphs": [
+        "Imagine being asked to draw the town where you were born. You might begin with the square, the road leading to your school, or the river that cuts through the middle. Now imagine being asked to draw that same town for someone who will approach it from the sea. The square can wait. What that person needs to recognize is the broad shape of the bay, where the land breaks into points, and which opening offers a way into the harbor.",
+        "This imagined instruction helps explain a real family of nautical charts. In the late thirteenth century, records of the Mediterranean coastline were already being drawn on charts that put coastal shapes and ports first. Later examples can look astonishingly busy. Fine lines cross open water, and so many names hug the shore that the letters almost seem to hold the land in place. Step inland, though, and the details may suddenly thin out.",
+        "These sea maps are often called portolan charts. The word has a history of its own. It is related to a name used for written sailing directions, the kinds of instructions that describe coasts and ports in words. A written instruction and a chart can tell you different things about the same waters. A chart can make the direction from one coast to another easier to compare. A written description can give you a sequence of landmarks to look for.",
+        "Consider a fictional arrival to see how the difference matters. A captain expects to see a long headland before the mouth of a bay appears. The chart helps locate the bay in relation to neighboring parts of the coast. A written note might help the captain recognize the order in which the headland and the bay will come into view. The details of this example are invented. The two ways of presenting information belong to historical navigation.",
+        "A map can look incomplete because it has a clear purpose. To people approaching by water, the edge of a place is often more important than its center. The blank space where you would expect the market or the fields tells you what the chart was made to emphasize."
+      ],
+      "summaryAr": "تضع الخرائط البورتولانية الموانئ وتعاريج الساحل في الصدارة. وتتيح مقارنة المواقع والاتجاهات بصريًا، فيما تستطيع التعليمات المكتوبة تقديم ترتيب العلامات التي يراها البحّار."
+    },
+    {
+      "title": "A Chart with a Worn Edge",
+      "titleAr": "خريطة بحافة بالية",
+      "paragraphs": [
+        "One of the earliest surviving examples is known as the Carte Pisane. Its present home is the national library of France, and it is generally assigned to the late thirteenth century. Treat that date as a date for an object we can study today. It tells us that charts with many developed features existed by then. It does not put a name or a birthday on the whole practice.",
+        "The chart is drawn on parchment, a prepared animal skin. The surviving shape of the material gives the object a physical presence that is easy to lose when we look at it on a screen. In a digital image you can zoom in until a short part of the coast fills your display. In an actual workshop, the maker had to fit lines, letters, and useful space around the size and shape of the material available.",
+        "Look at the distribution of the lettering. Place names sit along the edges of the land, often at an angle to the coastline. A name points your eye back toward its place while leaving space for other names to run beside it. In a crowded area, writing the names in the direction of the coast would make it difficult to tell where one label stopped and the next began. The arrangement is foreign to many readers today, but it reflects a familiar problem of graphic design.",
+        "The Carte Pisane shows much of the Mediterranean and also extends beyond it. Inspect the areas where the coastline is drawn in the greatest detail. Some coastal sections and major islands are easier to recognize than other parts of the chart. You can admire the precision of a stretch without granting the same precision to the whole sheet. For historians, the uneven detail is itself evidence. It invites questions about which information was available, which places mattered to chart users, and where a maker may have depended on less reliable descriptions.",
+        "Comparing the chart with a modern map first involves deciding what to compare. The outline of an island might be familiar even when the gap between that island and the next port looks wider than expected. It is worth checking how several places fit together before judging the size of any one gap. A ship approaches a sequence of shores and passages. The order of those places can be useful even when a drawn distance is imperfect. A chart can therefore give a strong sense of the shape of a coast and still require care when you read it as a set of measurements.",
+        "We would need more evidence to decide among those possibilities in a specific place. A detailed section might benefit from good local knowledge, repeated voyages, or older charts that had already improved the outline. The presence of a recognizable coastline tells us the result of some of that work. The exact chain of observations and copies that led to it is much harder to recover."
+      ],
+      "summaryAr": "تُظهر الخريطة البيزانية خصائص متطوّرة في أواخر القرن الثالث عشر، دون إثبات تاريخ اختراع هذا الأسلوب. كما يكشف تفاوت التفاصيل حدود ما يمكن استنتاجه عن معلومات رسّامها."
+    },
+    {
+      "title": "A Network of Bearings",
+      "titleAr": "شبكة الاتجاهات الملاحية",
+      "paragraphs": [
+        "The easiest feature to misunderstand is the network of straight lines over the water. They can look like passenger routes on a railway map. On a portolan chart, however, the lines show directions. They may radiate from points arranged across the sheet in repeated patterns. In some examples the maker has drawn a marked compass rose over one or more of those points. A well-placed line helps the user compare bearings between locations.",
+        "Try an exercise on paper. Mark one dot for a harbor and one dot for an island. Draw a line joining them. Now compare the direction of your line with one of the printed directions on a chart. A parallel line somewhere else on the page might tell you just as much about the orientation of your journey as a line through the harbor. What interests you is the angle of travel, as opposed to the names of the places already joined by a line.",
+        "It is also worth taking your eyes off the network for a moment. Find the large island of Sicily on a portolan that shows the central Mediterranean. Now look at the narrow gap between it and the Italian mainland. For someone moving through that area, the broad bearing toward Sicily is only part of an approach. The shape of the passage and the conditions at that moment matter as well. A chart gives a view from above, with several places visible together. A person at sea sees a lower, narrower slice of the same scene. Reading one view in terms of the other involves practice.",
+        "A distance scale answers a different question. It offers a way to relate a measured length on the chart to a distance on the water, within the limits of the chart. Knowing a direction and estimating a distance are both useful. A vessel may still be pushed sideways by wind or current. A course that looks brief on a chart may also be less useful in conditions that keep a sailing vessel from taking that course directly.",
+        "A much later anonymous portolan chart in the Library of Congress offers another good puzzle. In the photographed view, the indication of north points to the right. If you begin with the modern habit of treating the top of every map as north, the chart may give you the wrong first impression. Turn your attention to the compass roses and find the mark that tells you which way the chart is oriented. Then try identifying a coast again.",
+        "These exercises make no claim about exactly how a captain used every surviving chart. They help you separate two jobs a chart can do. It can show the relationship between locations, and it can give a shared visual language for discussing directions. Neither job removes the need to look up from the parchment at the real sea."
+      ],
+      "summaryAr": "تمثّل الشبكة اتجاهات مرجعية يستعين بها القارئ، بينما يعطي مقياس المسافة طريقة لتقدير البعد. وقد يشير الشمال إلى يمين الصورة، لذلك يبدأ توجيه الخريطة بقراءة أدلتها."
+    },
+    {
+      "title": "The Map and the Evidence It Leaves Behind",
+      "titleAr": "الخريطة وما تخلّفه من أدلة",
+      "paragraphs": [
+        "Put two portolan charts beside one another and you may find that they suit rather different settings. One has a spare interior and tightly spaced coastal names. Another has bright compass roses and pictures or signs across areas of land. Skilled makers could produce handsome work for wealthy buyers. Practical information and decoration can share the same surface, and a careful historian leaves space for more than one kind of use.",
+        "Physical survival complicates the picture further. A well-kept chart that reaches a library can now be studied by people all over the world. A chart that disappeared at sea or was worn out in repeated use rarely gets a second life. We cannot tell from the surviving objects alone how often every kind of chart was carried, borrowed, copied, displayed, or ignored. What survives is a collection of clues that is uneven in ways we may never fully know.",
+        "For example, suppose a museum acquires a chart with a fine compass rose and hundreds of coastal names. It is reasonable to say that it contains information useful for navigation. To prove that it guided a particular voyage, a researcher would need information connecting that object with the voyage. A reliable ownership note, a ship’s record, or a clear link between a set of written remarks and a known journey might help. Wear on its own can have several causes.",
+        "There is a similar limit in the question of origins. Early surviving charts already show conventions that a maker knew how to use. Historians can compare charts and consider how directions, place names, and distances were gathered and passed along. A date for one survivor, however welcome, represents the existence of a finished object. It leaves much of the earlier work in the dark.",
+        "Think back to the town seen from the water. The market seems to vanish when you change the audience. Yet another feature emerges in its place: the order of the coast. A portolan chart has preserved a way of choosing what matters. Reading it today means understanding both the information the maker wanted the eye to find and the limits of what that information can tell us."
+      ],
+      "summaryAr": "قد تجمع الخريطة بين الملاحة والزخرفة، ولا يثبت ذلك استخدامها في رحلة بعينها. والسجل الباقي من الخرائط غير مكتمل، فلا يكشف وحده عادات الاستخدام أو مراحل نشأة الأسلوب."
+    }
+  ],
+  "glosses": [
+    {
+      "term": "approach it from the sea",
+      "meaning": "يقترب منها من جهة البحر",
+      "chapter": 0
+    },
+    {
+      "term": "put coastal shapes and ports first",
+      "meaning": "أعطت الأولوية لأشكال السواحل والموانئ",
+      "chapter": 0
+    },
+    {
+      "term": "hug the shore",
+      "meaning": "تمتد بمحاذاة الشاطئ عن قرب",
+      "chapter": 0
+    },
+    {
+      "term": "thin out",
+      "meaning": "تقلّ كثافتها شيئًا فشيئًا",
+      "chapter": 0
+    },
+    {
+      "term": "come into view",
+      "meaning": "تظهر أمام الناظر",
+      "chapter": 0
+    },
+    {
+      "term": "earliest surviving examples",
+      "meaning": "أقدم النماذج التي بقيت إلى اليوم",
+      "chapter": 1
+    },
+    {
+      "term": "prepared animal skin",
+      "meaning": "جلد حيوان مُعالَج للكتابة عليه",
+      "chapter": 1
+    },
+    {
+      "term": "uneven detail",
+      "meaning": "تفاوت مستوى التفاصيل بين أجزاء الخريطة",
+      "chapter": 1
+    },
+    {
+      "term": "passed along",
+      "meaning": "تُنقَل من شخص أو جيل إلى آخر",
+      "chapter": 3
+    },
+    {
+      "term": "radiate from points",
+      "meaning": "تمتد من نقاط في اتجاهات متعددة",
+      "chapter": 2
+    },
+    {
+      "term": "compare bearings",
+      "meaning": "يقارن اتجاهات الملاحة بالنسبة إلى مرجع",
+      "chapter": 2
+    },
+    {
+      "term": "pushed sideways",
+      "meaning": "ينحرف بها الريح أو التيار إلى الجانب",
+      "chapter": 2
+    },
+    {
+      "term": "a spare interior",
+      "meaning": "يابسة داخلية قليلة التفاصيل على الخريطة",
+      "chapter": 3
+    },
+    {
+      "term": "worn out",
+      "meaning": "تلف من كثرة الاستعمال",
+      "chapter": 3
+    },
+    {
+      "term": "Wear on its own",
+      "meaning": "آثار البلى وحدها",
+      "chapter": 3
+    },
+    {
+      "term": "leaves much of the earlier work in the dark",
+      "meaning": "يُبقي قدرًا كبيرًا من العمل السابق مجهولًا",
+      "chapter": 3
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Why could a chart’s inland blank spaces signal a design choice?",
+      "answer": "The maker was prioritizing coastal information for people approaching places by water.",
+      "distractors": [
+        "The blank areas indicate land the chartmaker knew lay outside the Mediterranean.",
+        "The maker used empty areas to mark places with unmeasured distances offshore."
+      ],
+      "explanationAr": "تلبي الأولوية الممنوحة للسواحل حاجة الملاحة. قد يعكس الفراغ في الداخل غرض الخريطة حتى مع توفّر بعض المعلومات عن اليابسة."
+    },
+    {
+      "prompt": "What does the Carte Pisane’s approximate date establish on its own?",
+      "answer": "At least one chart with developed portolan features existed by that period.",
+      "distractors": [
+        "The chart marks the period in which portolan conventions were first invented.",
+        "Its date establishes when the coastline observations that went into it were recorded."
+      ],
+      "explanationAr": "يثبت تأريخ الأثر وجود خريطة بتلك الخصائص في الفترة المعنية. لا يحدّد أصل كل خاصية ولا ورش رسم الخرائط الأخرى."
+    },
+    {
+      "prompt": "A straight line crosses a port and an island on a portolan chart. What can you infer from the line itself?",
+      "answer": "It can serve as a reference for the direction between places on the chart.",
+      "distractors": [
+        "It identifies a recommended route between the two places.",
+        "It shows the course a vessel should expect to make in local currents."
+      ],
+      "explanationAr": "الخط مرجع للاتجاه في الخريطة. ولا يكفي لإثبات رحلة سابقة أو صلاحية المسار مهما تغيّرت أحوال البحر."
+    },
+    {
+      "prompt": "Which evidence would best connect one chart to one specific voyage?",
+      "answer": "A ship record identifying that chart in connection with the voyage.",
+      "distractors": [
+        "Physical wear along the folds of the chart.",
+        "A harbor label matching the route described in a print history of the voyage."
+      ],
+      "explanationAr": "سجل السفينة الذي يربط الخريطة بالرحلة دليل مباشر نسبيًا. السمات المشتركة والزخرفة لا تعيّنان رحلة بعينها."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "In two sentences, explain how a written description and a chart could help the same captain in different ways.",
+      "model": "A chart can show the position of a bay relative to nearby coasts and offer a bearing. A written description can set out the order of landmarks that a captain should recognize on approach."
+    },
+    {
+      "prompt": "A chart shows one coast in much more detail than another. Give two plausible reasons and explain why neither is certain.",
+      "model": "The maker may have had better local information or drawn on a more detailed earlier chart. The difference on the page does not tell us which path the information took."
+    }
+  ],
+  "listening": {
+    "chapter": 2,
+    "prompt": "Listen for the two kinds of information offered by the chart and one condition that can complicate a voyage. Explain the difference in your own words.",
+    "promptAr": "استمع لتحديد نوعين من المعلومات تقدّمهما الخريطة وظرف واحد يعقّد الإبحار، ثم اشرح الفرق بأسلوبك.",
+    "model": "The lines help compare bearings, and a scale helps estimate distance. Wind or current may push a vessel sideways even when the intended direction and distance are known."
+  },
+  "speaking": [
+    "Describe how you would draw your hometown for two audiences: a tourist arriving by train and a traveler arriving by water. Explain what you would omit for each.",
+    "Imagine a curator says an attractive sea chart was used on a famous voyage. Ask two questions about the evidence, and explain what would make the claim stronger."
+  ],
+  "summary": {
+    "prompt": "Write 130–160 English words explaining how the design of portolan charts served navigation and what historians can infer from a surviving example.",
+    "checklist": [
+      "Describe coastal labels and the reference lines.",
+      "Explain the difference between a bearing and an estimated distance.",
+      "Include one reason why a surviving chart cannot by itself establish its use on a particular voyage."
+    ]
+  }
+}

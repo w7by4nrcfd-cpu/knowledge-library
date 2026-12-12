@@ -1,0 +1,232 @@
+{
+  "id": "kl-the-desk-inside-the-computer",
+  "category": "technology",
+  "level": "B1",
+  "kind": "article",
+  "title": "The Desk Inside the Computer",
+  "titleAr": "مكتب العمل داخل الحاسوب",
+  "description": "Mariam has room for hundreds of files, yet her laptop slows down as she studies. A desk, a shelf and one unfinished letter explain why.",
+  "descriptionAr": "لدى مريم مساحة تتسع لمئات الملفات، لكن حاسوبها يتباطأ أثناء الدراسة. يوضح مكتب ورفّ ورسالة لم تكتمل لماذا يحدث ذلك.",
+  "sources": [
+    {
+      "label": "IBM — What is primary storage?",
+      "url": "https://www.ibm.com/think/topics/primary-storage"
+    },
+    {
+      "label": "IBM — Primary storage vs. secondary storage",
+      "url": "https://www.ibm.com/think/topics/primary-vs-secondary-storage"
+    },
+    {
+      "label": "Apple Support — View memory usage in Activity Monitor on Mac",
+      "url": "https://support.apple.com/en-euro/guide/activity-monitor/-actmntr1004/mac"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Plenty of space and a slow evening",
+      "titleAr": "مساحة وفيرة ومساء بطيء",
+      "summaryAr": "يحتوي الحاسوب على مساحة تخزين كافية، لكن البرامج المفتوحة تحتاج مساحة عمل سريعة. يوضح مثال المكتب والرف الفرق بين الذاكرة والتخزين.",
+      "paragraphs": [
+        "In an imaginary evening class, Mariam is editing a short report while talking to her group on a video call. She has a school website open and several photographs ready to add to the report. After she starts a new window for the photographs, the laptop takes longer to switch between apps. She opens the settings. The computer says that more than half its storage space is free. Mariam expected that much free room to make the computer feel quick. Her group partner Samir asks her to picture the desk where she studied in school. There was a shelf nearby that could hold many books. The desk itself could hold a much smaller number of open books, papers and pens.",
+        "The shelf works as a picture of storage. A drive keeps files so a person can open them again later. An SSD is a common kind of drive in a laptop. It holds data when the laptop is turned off, much as closed books remain on a shelf at night. RAM is more like the room on the desk. This memory gives the running computer quick access to data and instructions it needs at the moment. There may be a page the browser is drawing, information from a spreadsheet, or part of a video waiting to be shown. Computers use both kinds of space. The drive carries the things a person wants to keep. RAM gives the computer a place to work on the parts it needs now.",
+        "The size of the shelf places a limit on the number of books the student can keep nearby. The area of the desk places a different limit on what she can spread out at once. If a desk is covered with work, adding another shelf on the wall is helpful when she needs to put things away. It does little to make the desk itself wider. Likewise, deleting an old film may free enough storage to download a new file. The amount of RAM built into the computer stays the same. Samir reminds Mariam that the desk is an example for understanding capacity. The laptop moves through its work much faster than a person picking up a book or turning a page."
+      ]
+    },
+    {
+      "title": "Opening a report",
+      "titleAr": "فتح التقرير",
+      "summaryAr": "عند فتح الملف تُنقل البيانات المطلوبة إلى ذاكرة العمل. ويُحتفظ بنسخة الملف على وحدة التخزين حين يحفظ المستخدم تغييره.",
+      "paragraphs": [
+        "Mariam closes the video call after the group agrees on the final changes. She chooses her report from a folder. The program reads what it needs to show the report. It may load parts of the document while it goes, making a copy of some data available in fast memory for editing. When she types a new sentence, the app has to keep track of the change and update what she sees. At that moment it is working with the current version of the document. When she saves, the app does the work of writing the changed file to storage. If it saves to an online workspace, the program may also have to send the updated data and receive a sign that it has reached the service.",
+        "Before leaving for class, Mariam takes a moment to check that the new sentence is saved. She closes the report and opens it again. The sentence is still there. A minute later she starts a second document and tries an exercise. She types a title and waits. The program saves updates automatically every so often. At first it says the file is being saved. Then the message changes to tell her the operation has finished. This makes her think about what would happen if the laptop lost power halfway through the exercise. Ordinary main memory needs power to keep its working contents. A saved update can survive a shutdown, and a change that exists only in the working copy can be lost. Some apps offer recovery features, so the exact result depends on when and where the app saved data.",
+        "There is a useful detail about the desk example when Mariam opens a second file. In the room where she studies, moving a book from the shelf to the desk leaves a gap. A computer can read the data from a file into working memory while the file remains on the drive. It can also keep parts of a file ready to use if it thinks they may be needed again soon. Closing the application can release memory for other jobs. The saved file stays where it is. Mariam can see this after putting the first report away. The folder still has exactly one finished report under its normal name, and she can continue editing the second one without opening the first."
+      ]
+    },
+    {
+      "title": "When the desk gets crowded",
+      "titleAr": "حين يزدحم مكتب العمل",
+      "summaryAr": "قد يستخدم النظام مساحة مؤقتة على القرص لنقل بعض بيانات الذاكرة الأقل استعمالًا، ومع كثرة التبديل بين الذاكرة والقرص قد يتباطأ العمل.",
+      "paragraphs": [
+        "On the next evening, Mariam opens the same set of apps while the laptop is starting a call. It soon starts pausing again. The operating system is in charge of sharing memory between programs. It can keep useful data ready while there is room. When active tasks need more room, one option is to move some data that is less urgent out of RAM for a while. Many systems can use part of the drive for this temporary work, in an area often called swap. The moved data can be brought back if a program needs it. A drive usually takes longer to access than RAM. If the computer has to shift data between the two areas very often, opening or switching a window can start to feel slow.",
+        "Samir uses index cards to explain this on the desk. He lays out six cards that show the work for the call, the report and the photographs. There is only space for four. Mariam puts two cards into a drawer and gets on with the report. When she needs a card in that drawer, she takes one out and may have to put another away. If she only needs a card from the drawer once in a while, she can stay productive. If the tasks keep asking for a new card every few seconds, she spends much of her time moving cards. A similar kind of extra work can happen when there is continued pressure on memory. A small amount of swap use on its own tells a limited part of the story.",
+        "Mariam opens a system tool that shows what is using memory. Different computer systems give the tool different names and show different measurements. A Mac can show a memory pressure graph and the amount of storage currently used for swap. Mariam watches the tool both during a pause and after closing two windows she no longer needs. The computer switches apps more smoothly with fewer tasks. That is useful evidence about her situation. A laptop may also pause while the drive is busy, a program is doing a difficult calculation, or a website is slow to answer. Looking at what changes during the problem gives her a better way to decide which of those explanations fits."
+      ]
+    },
+    {
+      "title": "Make room for the right job",
+      "titleAr": "أفسح المجال للمهمة المناسبة",
+      "summaryAr": "تختلف معالجة امتلاء القرص عن معالجة ضغط الذاكرة. يختبر المستخدم المشكلة بإجراء صغير ومقارنته بما يحدث قبل التغيير وبعده.",
+      "paragraphs": [
+        "At the end of the week, another student tells Mariam that an update will not install because the drive is almost full. The student is running only one app. Mariam now has a way to explain why this problem needs a different check. An update can need free storage to prepare new files and keep a record of what it has done. Moving a large set of files to another drive can make space, and she suggests confirming a safe copy before removing the original files. In her own earlier problem, storage already had plenty of room and the laptop was working with several large things at once. She improved the session by closing work she had finished. Both examples use the same word space, but the answer depends on which job needs room.",
+        "Her group needs to send the report as a PDF before the weekend. One student keeps two copies of the report open to compare them, and Mariam points out that the files already on the drive will still be there after they close the program. They decide which pages need checking and leave only the current document open. When they export the finished PDF, the folder grows because the new file has its own place on the drive. Later they close all their windows. At that point the new file still takes up storage, though the computer has much less work from the group to keep in memory. The size of a file, the space on a drive and the amount of memory a program needs describe three different things.",
+        "Mariam repeats her test with only the apps needed for one task. First she opens the report and looks at the photographs. She makes the changes and saves the result. Next she starts the video call and compares what happens with her earlier session. She can now tell the other students what she changed. Her simple test has made the desk example useful. A faster laptop or a change in settings might be worth considering for someone who regularly combines large tasks. Mariam starts with the amount of work she has open and what the computer shows her. Later she returns to the report by selecting its saved file. She has finished the work on the desk, and the result is ready on the shelf."
+      ]
+    }
+  ],
+  "glosses": [
+    {
+      "term": "storage space",
+      "meaning": "مساحة على وحدة التخزين لحفظ الملفات",
+      "chapter": 0
+    },
+    {
+      "term": "to picture the desk",
+      "meaning": "أن يتخيّل مساحة العمل على سطح المكتب",
+      "chapter": 0
+    },
+    {
+      "term": "running computer",
+      "meaning": "الحاسوب أثناء تشغيله ومعالجته للمهام",
+      "chapter": 0
+    },
+    {
+      "term": "quick access",
+      "meaning": "وصول سريع للبيانات والتعليمات قيد الاستخدام",
+      "chapter": 0
+    },
+    {
+      "term": "spread out at once",
+      "meaning": "يفرد أدوات العمل جميعها في الوقت نفسه",
+      "chapter": 0
+    },
+    {
+      "term": "while it goes",
+      "meaning": "تدريجيًا أثناء عمل البرنامج على المستند",
+      "chapter": 1
+    },
+    {
+      "term": "keep track of the change",
+      "meaning": "يتابع التعديل الذي طرأ على نسخة المستند المفتوحة",
+      "chapter": 1
+    },
+    {
+      "term": "online workspace",
+      "meaning": "مساحة عمل عبر الإنترنت يمكن حفظ الملفات فيها",
+      "chapter": 1
+    },
+    {
+      "term": "lost power",
+      "meaning": "انقطعت عنه الكهرباء وهو يعمل",
+      "chapter": 1
+    },
+    {
+      "term": "release memory",
+      "meaning": "يتيح جزءًا من ذاكرة العمل لتستخدمه مهام أخرى",
+      "chapter": 1
+    },
+    {
+      "term": "out of RAM",
+      "meaning": "خارج ذاكرة الوصول العشوائي",
+      "chapter": 2
+    },
+    {
+      "term": "swap",
+      "meaning": "مساحة تبديل مؤقتة على القرص تستخدم لإخراج بعض بيانات RAM مؤقتًا",
+      "chapter": 2
+    },
+    {
+      "term": "less urgent",
+      "meaning": "أقل حاجة للاستخدام الفوري في ذلك الوقت",
+      "chapter": 2
+    },
+    {
+      "term": "pressure on memory",
+      "meaning": "ضغط ناتج من تنافس المهام الجارية على ذاكرة RAM المتاحة",
+      "chapter": 2
+    },
+    {
+      "term": "memory pressure graph",
+      "meaning": "رسم يوضح مدى الضغط على ذاكرة العمل",
+      "chapter": 2
+    },
+    {
+      "term": "prepare new files",
+      "meaning": "يهيّئ ملفات التحديث الجديدة قبل إتمام التثبيت",
+      "chapter": 3
+    },
+    {
+      "term": "a safe copy",
+      "meaning": "نسخة سليمة يمكن الرجوع إليها قبل إزالة الملفات الأصلية",
+      "chapter": 3
+    },
+    {
+      "term": "with her earlier session",
+      "meaning": "بتجربتها السابقة على الحاسوب",
+      "chapter": 3
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Why can Mariam's laptop feel slow even with plenty of storage space?",
+      "answer": "The tasks that are running can need more working memory than is readily available.",
+      "distractors": [
+        "Free storage automatically reduces the drive's reading speed.",
+        "A report takes up the same space in the folder as every photograph together."
+      ],
+      "explanationAr": "مساحة تخزين الملفات المتاحة لا تضمن سعة ذاكرة عمل تكفي البرامج النشطة في الوقت نفسه."
+    },
+    {
+      "prompt": "Why does Mariam open the first report again after saving it?",
+      "answer": "To confirm that the changed version is available as a saved file.",
+      "distractors": [
+        "To move the only remaining copy back from memory to the folder.",
+        "To make the laptop increase the amount of RAM."
+      ],
+      "explanationAr": "إعادة فتح الملف بعد حفظه تثبت بقاء السطر في النسخة المحفوظة التي استدعاها البرنامج من جديد."
+    },
+    {
+      "prompt": "What causes the delay in the example with cards and the drawer?",
+      "answer": "The student repeatedly stops her task to move cards back and forth.",
+      "distractors": [
+        "The cards in the drawer lose their writing as soon as the drawer closes.",
+        "The desk can hold every card once she puts a new label on the drawer."
+      ],
+      "explanationAr": "التنقل المتكرر بين سطح المكتب والدرج يمثّل العمل الإضافي الناتج من التنقل المتكرر بين RAM والقرص."
+    },
+    {
+      "prompt": "What is a useful first check when an update says the drive is full?",
+      "answer": "Look for safe ways to make free space on the drive.",
+      "distractors": [
+        "Open additional apps and compare their colours.",
+        "Add more open browser pages so the update can use their memory."
+      ],
+      "explanationAr": "رسالة امتلاء القرص تخص مساحة التخزين اللازمة لتحضير ملفات التحديث."
+    },
+    {
+      "prompt": "Why does Mariam compare the laptop before and after closing unused windows?",
+      "answer": "It gives her evidence about how the number of active tasks affects the pause.",
+      "distractors": [
+        "It proves the web service has already deleted the unused windows.",
+        "It measures the full storage capacity of the physical drive."
+      ],
+      "explanationAr": "تغيير عدد النوافذ المفتوحة وملاحظة أثره بعدها يساعد في تقييم فرضية ضغط ذاكرة العمل."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "Use the desk and shelf example to explain where a computer works on a file and where it can keep the saved result.",
+      "model": "RAM works like desk space for data used now. Storage works like a shelf for keeping saved files after a computer is turned off."
+    },
+    {
+      "prompt": "Explain why using swap can help a computer continue working, and when it might make switching apps feel slow.",
+      "model": "Less urgent data can be held temporarily on the drive so current work has room in RAM. Moving data back and forth very often takes time because the drive is slower to access."
+    }
+  ],
+  "listening": {
+    "chapter": 2,
+    "prompt": "Listen for what goes into the drawer and why. Explain how the example changes when the student needs a new card every few seconds.",
+    "promptAr": "استمع إلى ما تضعه مريم في الدرج وسبب ذلك. ثم وضّح كيف يتغير الموقف عندما تحتاج بطاقة جديدة كل بضع ثوانٍ."
+  },
+  "speaking": [
+    "A friend says a laptop has hundreds of gigabytes free, so its memory must be large. Use an example to explain the two kinds of space.",
+    "Your laptop pauses while a video call, slides and a web page are open. Tell a partner which small check you would try first and what change you would look for."
+  ],
+  "summary": {
+    "prompt": "Write 110–150 words explaining what Mariam learns about a computer that feels slow. Use the desk, the shelf and the drawer to connect each part of the example to a computer task.",
+    "checklist": [
+      "Explain the difference between working memory and storage.",
+      "Describe what happens to work when it is saved.",
+      "Describe swap and one check Mariam uses to test what is slowing her down."
+    ]
+  }
+}

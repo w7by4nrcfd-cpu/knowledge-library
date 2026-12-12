@@ -1,0 +1,222 @@
+{
+  "id": "kl-three-scripts-one-decree",
+  "category": "history",
+  "title": "Three Scripts, One Decree",
+  "titleAr": "ثلاث كتابات لمرسوم واحد",
+  "description": "Follow the Rosetta Stone from a fort in Egypt to a scholar’s desk and see how an incomplete message helped people read Egyptian writing again.",
+  "descriptionAr": "تتبّع رحلة حجر رشيد من حصن مصري إلى مكاتب الباحثين، واكتشف كيف ساعد نقش ناقص في استعادة قراءة الكتابة المصرية القديمة.",
+  "level": "B1",
+  "kind": "article",
+  "sources": [
+    {
+      "label": "British Museum — Hieroglyphs: Unlocking Ancient Egypt, exhibition guide",
+      "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf"
+    },
+    {
+      "label": "Bibliothèque nationale de France — Jean-François Champollion",
+      "url": "https://heritage.bnf.fr/bibliothequesorient/en/jean-francois-champollion-1790-1832-0"
+    },
+    {
+      "label": "Bibliothèque nationale de France — Champollion’s published 1822 letter",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb30219327z"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "A Notice with a Broken Corner",
+      "titleAr": "إعلان فقد إحدى زواياه",
+      "paragraphs": [
+        "Imagine that you are standing outside a train station. There is a notice on the door, but the top of it is gone. One part uses letters you can read. Another seems to be written in a language you have never studied. Both parts mention something about the same train, or at least you think they do. Would knowing the first message help you read the second? It might, but you would still have to show where the two messages match.",
+        "That small problem is a way into the story of a real object from Egypt. The Rosetta Stone is a broken piece of a larger stone monument. It takes its name from Rosetta, another name for the Egyptian port city of Rashid. Look at a picture of the stone and the first thing you may notice is the missing part at the top. Then you see the writing. The marks do not all look alike. There is a clear change in the shapes from one part to the next.",
+        "French soldiers found the stone in 1799 while working on a fort in Rashid. It was already broken, and it had been used again as building material. A stone that once carried a public message had become part of a building with a quite different purpose. That is one reason an object can be found a long way from the place or the time where its first story began.",
+        "The writing itself was far older than the fort. It recorded a public order, called a decree, from 196 BCE. A group of Egyptian priests drew it up in the time of King Ptolemy V. They honored the king and set out ways in which he was to be honored in temples. We can treat the text as a record of what the priests wanted to announce. Their praise is also part of what historians have to explain. A public message from people close to power tells us what those people chose to put on display.",
+        "The decree asked for copies to be placed in temples. The stone from Rashid is one example of a text that was meant to be seen in more than one place. The chance survival of one broken copy is what gave later readers such an unusual opportunity."
+      ],
+      "summaryAr": "عُثر على حجر رشيد عام 1799 بعد إعادة استخدامه مادةً للبناء. ويحمل الحجر جزءًا من مرسوم أصدره كهنة مصريون عام 196 قبل الميلاد لتكريم بطليموس الخامس."
+    },
+    {
+      "title": "Count the Scripts, Then the Languages",
+      "titleAr": "عدد الكتابات وعدد اللغات",
+      "paragraphs": [
+        "Here is the detail that makes the stone special. There are three kinds of writing on it but two languages. The top has Egyptian hieroglyphs. The middle has another Egyptian script, called demotic. The bottom has Greek. The signs in the first two parts look very different, yet both parts record a form of Egyptian. Greek is a separate language as well as a different set of written letters.",
+        "A script is a system for writing. A language is what people use to express ideas when they speak, sign, or write. A message in the same language can be written in more than one system. The two Egyptian parts provide an old example. Hieroglyphs had their own place in religious and formal writing. Demotic, with shapes that flow more easily from one mark to the next, was used for many ordinary documents. Greek was widely used by the government under the kings of Ptolemy’s family.",
+        "Putting the decree in these different forms allowed it to fit more than one setting. Think of people who kept temple records, people who handled written business, and people who worked in government. Their work took place in the same country. Their written documents could use very different styles. The fact that a script was used for one kind of work also does not mean everyone who did that job knew only that script.",
+        "For later scholars, the Greek section gave them a way to begin. They could already read ancient Greek. They could learn whose name mattered in the decree and what sort of text they were looking at. They could then search for signs in the other sections and ask what those signs might stand for.",
+        "There was a catch. The stone did not present the three sections as three neat columns with each sentence on the same line. Part of the hieroglyphic writing was gone. Even where the text was complete, the same message could be expressed in different words or in a different order. If the Greek words for king and temple were next to each other, that was no guarantee that the same two words would sit next to each other in another section. A reader needed a more careful way to test a guess."
+      ],
+      "summaryAr": "يضم النقش لغتين وثلاث كتابات. الجزءان الهيروغليفي والديموطيقي بالمصرية، والجزء الثالث باليونانية. أمكن قراءة اليونانية أولًا، لكن غياب أسطر واختلاف الصياغة أعاقا المطابقة السريعة."
+    },
+    {
+      "title": "How to Test a Name",
+      "titleAr": "كيف نختبر قراءة اسم؟",
+      "paragraphs": [
+        "Try the work on a much smaller scale. Imagine that you see a group of signs inside a long oval on an Egyptian monument. The oval in this kind of writing is called a cartouche. In the right setting it is a useful clue that the signs form part of a royal name. Suppose the known part of the text gives you the name Ptolemy. Could the unknown signs in an oval be a way of writing that name?",
+        "For a first guess, pay attention to where the group appears and whether it turns up again. Yet even if the same group comes back three times, that alone tells you only that a writer used it three times. It does not tell you what the signs sound like. You would need a new place to look. A second name, known from another source, might contain some of the same sounds. Do signs from the first name appear in a position that makes sense in the second one?",
+        "Thomas Young, a British scholar studying the stone in the early nineteenth century, compared the Greek text with the Egyptian writing. He looked for repeated groups and studied the connection between demotic and hieroglyphs. He made progress with the name Ptolemy and with the idea that some signs could stand for sounds. His work helped move the problem forward. One idea he explored would still leave a large part of the writing unexplained. He thought the use of sound signs might be limited to names from other languages.",
+        "There is an important difference between explaining a foreign king’s name and reading a whole Egyptian sentence. A royal name might give a scholar a few sounds to test. A sentence also needs ways to write familiar Egyptian words. It has a subject and an action and sometimes details about place, time, or number. Any proposed method has to work with far more than an oval around a name.",
+        "Copies of the inscriptions helped more than one scholar work on the problem. That meant the investigation could be carried out at desks far from the stone itself. It also made it possible to compare a sign on a copy of the decree with a similar sign copied from another monument. The important question was whether the proposed way of reading those signs worked again, on material the reader had not started with."
+      ],
+      "summaryAr": "ساعدت أسماء الملوك داخل الخراطيش الباحثين على اختبار القيم الصوتية للعلامات. أحرز توماس يونغ تقدمًا، لكن نجاح قراءة اسم ملك لا يكفي لشرح جملة مصرية كاملة."
+    },
+    {
+      "title": "Read the Next Line",
+      "titleAr": "جرّب قراءة السطر التالي",
+      "paragraphs": [
+        "The French scholar Jean-François Champollion took the comparison further. He had studied Coptic, a later form of the Egyptian language. Coptic offered him real Egyptian words and sounds to think about as he worked on much older writing. The connection mattered because he was trying to understand a language with a long history, not just to change a row of pictures into French words.",
+        "Champollion compared royal names across monuments and worked out more signs that could represent sounds. He published a letter about his results in 1822 and a fuller account in 1824. His broader explanation made sense of a system that combined several kinds of signs. Some stood for sounds. Others could represent a word or help show what kind of idea was meant. An outline that looks like a picture to us might therefore do a job quite different from what we expect.",
+        "Imagine writing the name of a town with a sign for the first sound, another for the next sound, and a final mark to show that the whole group means a place. A reader could learn from that final mark without saying it aloud. This is a modern example to show the idea. The ancient system had its own rules, and a learner still had to find those rules by looking at real texts.",
+        "The value of the stone can be measured by what happened away from it. Scholars could try their growing knowledge on other inscriptions and ask whether it gave them a reading that made sense. A method that could handle a new text was more useful than a list of guesses about a single stone. Reading Egyptian writing became a way to study many voices, documents, and kinds of life from the past.",
+        "Return now to the broken station notice. The part you can read offers a place to start. The missing corner sets a limit on what you know. To move further, you might find another notice, test your guess about a station name, or discover how the other writing works. The broken stone from Rashid stands out because many of those steps can be followed. A message to Egyptian temples became evidence for a much larger story about how people learn to read the past."
+      ],
+      "summaryAr": "استعان شامبليون بالقبطية وبنقوش من آثار مختلفة، ونشر نتائج أساسية عام 1822 ثم شرحًا أوسع عام 1824. وأصبح نجاح الطريقة في قراءة نصوص أخرى معيارًا على فائدتها."
+    }
+  ],
+  "glosses": [
+    {
+      "term": "train station",
+      "meaning": "محطّة القطار",
+      "chapter": 0
+    },
+    {
+      "term": "larger stone monument",
+      "meaning": "أثر حجري أكبر كان الحجر جزءًا منه",
+      "chapter": 0
+    },
+    {
+      "term": "building material",
+      "meaning": "مادة للبناء",
+      "chapter": 0
+    },
+    {
+      "term": "drew it up",
+      "meaning": "صاغوا المرسوم",
+      "chapter": 0
+    },
+    {
+      "term": "put on display",
+      "meaning": "يعرضوه للناس",
+      "chapter": 0
+    },
+    {
+      "term": "a system for writing",
+      "meaning": "نظام يُستعمل لتدوين اللغة",
+      "chapter": 1
+    },
+    {
+      "term": "gave them a way to begin",
+      "meaning": "وفّر لهم نقطة بداية",
+      "chapter": 1
+    },
+    {
+      "term": "stand for",
+      "meaning": "تدلّ عليه العلامات",
+      "chapter": 1
+    },
+    {
+      "term": "There was a catch",
+      "meaning": "لكنّ هناك عقبة",
+      "chapter": 1
+    },
+    {
+      "term": "a long oval",
+      "meaning": "إطار بيضاوي ممدود",
+      "chapter": 2
+    },
+    {
+      "term": "turns up again",
+      "meaning": "يظهر مجددًا",
+      "chapter": 2
+    },
+    {
+      "term": "leave a large part",
+      "meaning": "ترك جزءًا كبيرًا",
+      "chapter": 2
+    },
+    {
+      "term": "carried out",
+      "meaning": "أُجري أو نُفّذ",
+      "chapter": 2
+    },
+    {
+      "term": "took the comparison further",
+      "meaning": "وسّع المقارنة وطوّرها",
+      "chapter": 3
+    },
+    {
+      "term": "a fuller account",
+      "meaning": "شرح أشمل",
+      "chapter": 3
+    },
+    {
+      "term": "stood for sounds",
+      "meaning": "مثّلت أصواتًا",
+      "chapter": 3
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Why is Greek a useful starting point for reading the stone?",
+      "answer": "Scholars could read it already and use it to find likely names and topics in the other texts.",
+      "distractors": [
+        "Greek word order was preserved wherever the decree appeared in Egyptian.",
+        "The Greek part explained how to pronounce the two Egyptian scripts."
+      ],
+      "explanationAr": "كان النص اليوناني مفهومًا للباحثين فقدّم أسماءً وموضوعات تصلح للمقارنة. أما الكتابتان المصريتان فلهما علامات أخرى، ولم تُصف النصوص كلمةً مقابل كلمة."
+    },
+    {
+      "prompt": "Why does finding the same group of signs three times fail to prove its sound?",
+      "answer": "Repetition shows that the group was used again but does not identify what it represents.",
+      "distractors": [
+        "The group could represent a royal title only if it appeared once.",
+        "The language used a different sound system each time the king was named."
+      ],
+      "explanationAr": "يبيّن التكرار أن الكاتب أعاد استعمال المجموعة، لكنه لا يكشف قيمتها الصوتية بمفرده. يفيد اختبار المجموعة في اسم معروف آخر."
+    },
+    {
+      "prompt": "What did the comparison with Coptic give Champollion?",
+      "answer": "Knowledge of a later form of Egyptian that helped him think about earlier Egyptian words and sounds.",
+      "distractors": [
+        "A version of the priests’ full decree recorded in a language he could read.",
+        "The exact sound of each early Egyptian sign without help from other texts."
+      ],
+      "explanationAr": "القبطية مرحلة متأخرة من المصرية، ومعرفتها ساعدته في التفكير بأصوات اللغة وكلماتها. لا يوجد على الحجر نص قبطي."
+    },
+    {
+      "prompt": "What would give the strongest support to a new reading of an Egyptian sign?",
+      "answer": "The same reading also makes sense in independent inscriptions.",
+      "distractors": [
+        "It fits the known royal name on the stone where the guess began.",
+        "It explains why the sign resembles a thing often mentioned in Egyptian texts."
+      ],
+      "explanationAr": "اختبار القراءة في نقوش مستقلة أقوى من نجاحها في المثال الذي ساعد على وضعها، لأن النص الجديد يمنح الفكرة اختبارًا مستقلًا."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "Name the three writing systems on the stone and explain why there are only two languages.",
+      "model": "Hieroglyphic and demotic are two writing systems used for Egyptian. The third writing system and the second language are Greek."
+    },
+    {
+      "prompt": "Explain in two sentences what a royal name could and could not teach a scholar.",
+      "model": "A known name could suggest how some written signs represent sounds. Reading one royal name could not explain how those signs behave in ordinary Egyptian sentences."
+    }
+  ],
+  "listening": {
+    "chapter": 0,
+    "prompt": "Listen for two different jobs the stone performed. Explain the jobs in the order they happened.",
+    "promptAr": "استمع لتحديد وظيفتين مختلفتين أدّاهما الحجر، ثم اذكرهما بترتيب حدوثهما.",
+    "model": "It first carried a public decree. Long afterwards, after it had broken, it was used as building material in a fort."
+  },
+  "speaking": [
+    "Explain the difference between a language and a script to a friend. Include an example from the stone.",
+    "Role-play a museum guide. A visitor asks why reading one part of the stone did not make the rest easy. Answer with two reasons."
+  ],
+  "summary": {
+    "prompt": "In 90–120 English words, explain how a broken Egyptian decree helped scholars learn to read other inscriptions.",
+    "checklist": [
+      "Identify the decree and the two languages.",
+      "Explain why names and independent inscriptions were useful tests.",
+      "Include one limit of the stone as evidence."
+    ]
+  }
+}

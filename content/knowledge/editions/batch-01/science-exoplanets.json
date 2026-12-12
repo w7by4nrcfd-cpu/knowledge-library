@@ -1,0 +1,101 @@
+{
+  "id": "kl-the-world-in-the-missing-light",
+  "category": "science",
+  "title": "The World in the Missing Light",
+  "titleAr": "العالم المختبئ في الضوء المفقود",
+  "description": "A faint dip, a drifting pattern in a star's spectrum, and a chemical signature show how astronomers learn about planets they cannot see directly.",
+  "descriptionAr": "انخفاض خافت في السطوع وتحرك في طيف نجم وبصمة كيميائية تكشف كيف يتعرّف الفلكيون إلى كواكب لا يرونها مباشرة.",
+  "level": "B2",
+  "kind": "article",
+  "sources": [
+    {"label": "NASA Science — What’s a transit?", "url": "https://science.nasa.gov/exoplanets/whats-a-transit/"},
+    {"label": "NASA Science — How do we discover worlds around other stars?", "url": "https://science.nasa.gov/astrobiology/learning-resources/alp/discover-worlds-around-other-stars/"},
+    {"label": "NASA Science — Planet Patrollers Turn In 144 Imposter Planets", "url": "https://science.nasa.gov/science-research/planetary-science/planet-patrollers-turn-in-144-imposter-planets/"},
+    {"label": "NASA — NASA Planet Hunter Finds its 1st Earth-size Habitable-zone World", "url": "https://www.nasa.gov/universe/nasa-planet-hunter-finds-its-1st-earth-size-habitable-zone-world/"},
+    {"label": "NASA Science — Exoplanet WASP-39 b transmission spectrum", "url": "https://science.nasa.gov/asset/webb/exoplanet-wasp-39-b-nirspec-transmission-spectrum/"}
+  ],
+  "chapters": [
+    {
+      "title": "The line that moved",
+      "titleAr": "الخط الذي تحرّك",
+      "summaryAr": "يبدأ المقال بتمرين تخيّلي في قراءة منحنى الضوء. يشرح العبور، والفرق بين ما يستطيع الفلكيون استنتاجه من تكرار الانخفاض وبين ما يحتاجون إلى معرفته عن النجم نفسه لحساب حجم الكوكب.",
+      "paragraphs": [
+        "In an imaginary exercise, a group of students receives a graph with no picture attached. It shows a star's brightness over several weeks. Most marks sit close to a horizontal line, though they are never perfectly still. On three dates the line sinks for a short time and then returns to its usual level. The dips are similar in depth and arrive at regular intervals. There is no small blue world hiding in the image because there is no image of a world at all. The question is whether an object might explain the missing light. This is how some discoveries of planets around other stars begin. Astronomers work from measurements taken at different times, not from a detailed view of the object. Their task is to reconstruct a plausible event and then test whether another explanation fits the measurements just as well.",
+        "A planet can cross between a star and an observer when the viewing angle is right. This crossing is called a transit. Imagine a lamp with a tiny disc moving between it and your eyes. During the crossing, the disc blocks a small part of the lamp's light. With a star, astronomers record brightness in a graph called a light curve. A single dip gives them an approximate time and depth for that event. A series of similar dips allows them to estimate the orbital period, the time the planet takes to complete one trip around the star, assuming each dip belongs to the same planet and no crossings were missed. A planet with a short period can cross repeatedly during one observing run. A planet with a long period may cross once or remain out of sight the whole time. A patient observer therefore cares about the gaps between observations as much as the gaps between dips.",
+        "The depth of a transit contains information about size, but the measurement is relative. In a simple estimate, imagine a planet passing fully in front of a star whose visible surface appears equally bright everywhere. If the dip is one percent, the planet blocks about one percent of the star's apparent surface area. The corresponding ratio of radii is about one tenth, because area scales with the square of radius. So estimating the planet's actual radius requires an estimate of the star's radius. The same measured dip across a larger star would imply a larger planet. Real stars do not appear equally bright all the way from the center to the edge, so careful models refine this simple calculation. Nothing in the depth alone tells you whether the planet is rocky or made mostly of gas. Two worlds can have the same size and very different masses."
+      ]
+    },
+    {
+      "title": "An explanation has to survive",
+      "titleAr": "على التفسير أن يصمد أمام الاختبار",
+      "summaryAr": "قد يحاكي كسوفٌ بين نجمين انخفاضَ سطوع كوكب عابر. يقيس الفلكيون أيضًا حركة النجم من تغيّر أطوال موجات خطوط طيفه، ويجمعون أدلة مستقلة للتمييز بين الاحتمالات.",
+      "paragraphs": [
+        "When the dips look convincing, astronomers consider what else could imitate them. A pair of stars can orbit one another and regularly pass one in front of the other. This is an eclipsing binary. If its light is mixed with that of another star in the same small area of an image, a relatively deep eclipse can appear to be shallow. The two stars may be too closely separated in the original measurement for the telescope to distinguish them. The numbers now look temptingly like a planet's transit across the intended target, even though the cause is somewhere else. A follow-up observation with sharper images can separate stars that were measured together. Two dips of different depths that alternate may also prompt investigators to check if they are seeing both eclipses in a system of two stars. Such clues can change a promising initial interpretation.",
+        "Another route to a planet starts with the star's motion. A planet and its star both move around their shared center of mass. Usually the star moves much less because it is far heavier, but its motion may still leave marks in the starlight. When part of that motion carries the star toward us, known features in its spectrum shift to slightly shorter wavelengths. When the star moves away, those features shift to slightly longer ones. Astronomers call this approach the radial velocity method. Radial here refers to motion along our line of sight. The shifts are measured against familiar patterns of wavelengths, often using many observations. They can show whether a star regularly approaches and recedes from us, even though it looks like a fixed point to the eye. The pace of the cycle tells researchers when to expect the motion to repeat.",
+        "A repeated change in radial velocity can help constrain a planet's mass, but it depends on how the orbit is tilted and on how well the star is understood. Stellar activity can introduce changes of its own. Astronomers test whether the motion and the light curve tell a consistent story. If a precise set of measurements shows a star wobbling with the same period as a credible transit, there are two different kinds of evidence to compare. If both methods work, the estimate of mass can be combined with the estimate of size to give the planet's average density. This can help researchers distinguish a compact, dense world from a much lighter one of similar size. The density still leaves questions open. Several combinations of rock, metal, ice and gas might produce similar values. Detection opens a set of questions rather than giving us an immediate description of the planet."
+      ]
+    },
+    {
+      "title": "One real signal and its limits",
+      "titleAr": "إشارة حقيقية وما يمكن الاستدلال به منها",
+      "summaryAr": "اكتشف تلسكوب تيس الكوكب TOI 700 d وأكّد سبيتزر توقيت عبوره المتوقع. ويشرح الفصل لماذا توصَف منطقة بأنها قابلة للسكن دون ادّعاء وجود ماء أو حياة على كوكب بعينه، وكيف تتأثر مجموعة المكتشفات بطريقة الرصد.",
+      "paragraphs": [
+        "In January 2020 NASA announced a real example of the difference between an initial detection and confirmation. The TESS satellite had spotted repeat changes in the light of TOI 700, a relatively small, cool star in our galaxy roughly one hundred light-years away. One of the worlds going around it, TOI 700 d, has a year of around thirty-seven Earth days. Astronomers asked the Spitzer Space Telescope to watch at a predicted moment. Spitzer recorded a transit when expected. Its observation helped rule out other explanations, including a dimmer companion star as the source of the signal. A time predicted in advance was useful because the team could compare the expected event with another set of measurements. TESS found the pattern, while Spitzer provided a check with a different telescope. Here the star and the observations are real. The classroom graph at the start of the article was an illustration.",
+        "TOI 700 d is often described as an Earth-size planet in its star's habitable zone. The term refers to a range of distances where a world with suitable conditions might support liquid water on its surface. A planet at the right distance could still lack an atmosphere, have an atmosphere that changes its surface temperature greatly, or have no surface water. The brightness changes from the discovery do not show which of these conditions hold. A headline calling a world habitable can easily make the term sound stronger than the evidence. A careful reader can ask whether the writer is describing a distance, an actual measurement of water, or a sign of life. These are three different claims. A newly discovered world in that zone is a useful target for further study even when we know little about its surface.",
+        "The planets we find also reflect the strengths of our tools. For a transit, Earth has to be in the right direction to see a planet cross the apparent face of its star. A large planet usually blocks a greater fraction of light than a small one around the same star. A close orbit typically gives observers more transits within a limited time. The method therefore tends to pick out some kinds of planets more easily than others. This is a selection effect. Imagine trying to count all the boats in a wide bay through one narrow window. Boats that often come past your window appear again and again. Others could be in the bay without ever crossing the part you see. Astronomers try to estimate which planets their instruments and schedules are most likely to detect before using a catalog to draw conclusions about the whole galaxy."
+      ]
+    },
+    {
+      "title": "What goes through the atmosphere",
+      "titleAr": "ما يمرّ عبر الغلاف الجوي",
+      "summaryAr": "يمر جزء صغير من ضوء النجم عبر أطراف الغلاف الجوي أثناء العبور. استخدم تلسكوب جيمس ويب هذه الفكرة لرصد بصمة امتصاص ثاني أكسيد الكربون لدى العملاق الغازي WASP-39 b.",
+      "paragraphs": [
+        "After a planet is established, a transit can be used for a different measurement. Part of the stellar light is blocked by the main body of the planet. A much smaller part passes through the thin edge of its atmosphere before reaching the telescope. The atmosphere absorbs some wavelengths more strongly than others. To look for those changes, researchers compare the light measured during a transit with the light measured when the planet is out of the way. The differences across wavelengths form a transmission spectrum. Different molecules absorb over different groups of wavelengths, so an individual pattern can support the presence of a particular gas. The comparison is demanding because most of the light the telescope receives comes from the star. A planet with a large, extended atmosphere can be a better target than a smaller rocky world. Clouds can also hide patterns by blocking light from reaching deeper layers.",
+        "The James Webb Space Telescope offered a clear example in 2022 when it examined a giant planet called WASP-39 b. This world was already known, so the team planned the observation around a transit. It is a hot gas giant that takes just over four Earth days to go around its star, far less than one year on Earth. Webb used an instrument called NIRSpec to compare measurements across a range of infrared wavelengths. The result showed a feature near 4.3 micrometers consistent with absorption by carbon dioxide. This was clear evidence for the gas in the atmosphere, from the pattern of transmitted light. A graphic of WASP-39 b and its star can help people picture the system. Such an illustration does not come from a direct photographic view of the atmosphere. The spectrum, with its measured points and uncertainties, is the evidence behind the claim.",
+        "Notice the difference between three pieces of reasoning. A repeating fall in the brightness of a star gives us a possible crossing and a period. A matching shift in the star's spectrum may tell us how its motion changes and help us estimate a mass. A spectrum measured through the edge of a planet's atmosphere gives information about gases, if the observation is precise enough. Each result depends on a comparison: before and during an event, approaching and receding motion, or light at one wavelength compared with light at another. None of those comparisons sets out to answer every question about a world. That separation is the strength of the method. It shows exactly why a particular claim is persuasive and where a new observation might change it. Looking back at the classroom graph, the true achievement is the chain of questions a few missing points of light can start."
+      ]
+    }
+  ],
+  "glosses": [
+    {"term": "at regular intervals", "meaning": "على فواصل زمنية منتظمة بين انخفاضات السطوع", "chapter": 0},
+    {"term": "viewing angle", "meaning": "زاوية الرصد التي يرى منها المراقب مدار الكوكب", "chapter": 0},
+    {"term": "light curve", "meaning": "منحنى الضوء؛ رسم يبيّن تغير السطوع مع الزمن", "chapter": 0},
+    {"term": "orbital period", "meaning": "الفترة المدارية؛ زمن إكمال دورة واحدة حول النجم", "chapter": 0},
+    {"term": "ratio of radii", "meaning": "نسبة نصف قطر الكوكب إلى نصف قطر النجم", "chapter": 0},
+    {"term": "eclipsing binary", "meaning": "نجم ثنائي كسوفي؛ نجمان يحجب أحدهما بعض ضوء الآخر دورياً من جهة الراصد", "chapter": 1},
+    {"term": "follow-up observation", "meaning": "رصد لاحق لاختبار الإشارة الأولى", "chapter": 1},
+    {"term": "center of mass", "meaning": "مركز الكتلة المشترك الذي يدور حوله النجم والكوكب", "chapter": 1},
+    {"term": "radial velocity method", "meaning": "طريقة السرعة الشعاعية؛ قياس حركة النجم على امتداد خط النظر", "chapter": 1},
+    {"term": "rule out", "meaning": "يستبعد تفسيرًا بديلًا بالاستناد إلى الرصد", "chapter": 2},
+    {"term": "habitable zone", "meaning": "النطاق الصالح للسكن من حيث المسافة المناسبة لاحتمال وجود ماء سائل على السطح", "chapter": 2},
+    {"term": "selection effect", "meaning": "أثر انتقائي في الرصد؛ تمثيل بعض أنواع الكواكب بقدر أكبر لأن اكتشافها أسهل", "chapter": 2},
+    {"term": "absorbs some wavelengths", "meaning": "يمتص الضوء عند أطوال موجية معيّنة", "chapter": 3},
+    {"term": "transmission spectrum", "meaning": "طيف النفاذية المقاس من ضوء النجم بعد ترشيحه عبر حافة الغلاف الجوي", "chapter": 3},
+    {"term": "consistent with absorption", "meaning": "تتوافق سمة الطيف مع امتصاص الغاز للضوء", "chapter": 3},
+    {"term": "measured points and uncertainties", "meaning": "نقاط القياس وحدود عدم اليقين فيها", "chapter": 3}
+  ],
+  "questions": [
+    {"prompt": "Two transits produce the same fractional dip around stars of different sizes. Under the chapter's simple assumptions, what follows?", "answer": "The planet around the larger star is larger.", "distractors": ["Both planets have exactly the same radius.", "The planet around the larger star must have a shorter orbital period."], "explanationAr": "عمق العبور يقيس نسبة المساحة المحجوبة؛ إذا كانت النسبة نفسها والنجم أكبر، فيكون نصف قطر الكوكب المسبّب للعبور أكبر."},
+    {"prompt": "How can a pair of eclipsing stars appear to be a planet when measured together with another star?", "answer": "Light from the additional star dilutes a deep eclipse into an apparently shallow dip.", "distractors": ["The additional star always shortens their real orbital period.", "Its light is absorbed by a known gas in the pair's atmosphere."], "explanationAr": "ضوء النجم الإضافي يزيد الضوء الكلي المقاس، فيبدو انخفاض الضوء الناتج عن الكسوف أصغر نسبيًا."},
+    {"prompt": "Why did observing TOI 700 d at a predicted time strengthen the interpretation?", "answer": "A second telescope detected the event expected from the repeating TESS signal.", "distractors": ["Spitzer photographed liquid water on the surface in direct light.", "The prediction let the team avoid measuring the star a second time."], "explanationAr": "التقط سبيتزر عبورًا في التوقيت المتوقع من بيانات مستقلة، فصار بالإمكان اختبار اتساق التفسير واستبعاد أسباب أخرى."},
+    {"prompt": "Why might a transit survey find fewer planets on long orbits even if they are common?", "answer": "Fewer of those planets cross during the available time, and some never transit from our direction.", "distractors": ["All planets with long orbits are too small to block any light.", "The telescope records only stars that move toward Earth throughout an orbit."], "explanationAr": "مدّة الرصد المحدودة وهندسة العبور تؤثران في فرص اكتشاف الكواكب. أعداد المكتشفات تتأثر بطريقة الرصد نفسها."},
+    {"prompt": "Which evidence supported the carbon dioxide claim for WASP-39 b?", "answer": "A feature at particular infrared wavelengths in its transmission spectrum.", "distractors": ["An image showing a cloud made of carbon dioxide.", "The delay between the first and second observed transits alone."], "explanationAr": "ظهر نمط امتصاص عند أطوال موجية تحت حمراء يتوافق مع ثاني أكسيد الكربون. صورة الكوكب في المادة التوضيحية ليست القياس نفسه."}
+  ],
+  "recall": [
+    {"prompt": "A student says a deeper transit proves a denser planet. Explain the error and suggest a way to estimate density.", "model": "A deeper dip tells us about relative area and, with the stellar radius, helps estimate the planet's size. Estimating density also requires mass. Radial velocity measurements can help with mass when the orbit and star are sufficiently well understood."},
+    {"prompt": "A headline calls TOI 700 d a second Earth with oceans. Separate the observation from the claim that the article says remains open.", "model": "Astronomers observed repeating transits and confirmed an expected crossing with Spitzer. The planet's size and orbit make it a target in its star's habitable zone, but those observations do not tell us whether it has oceans or even a suitable atmosphere."}
+  ],
+  "listening": {
+    "chapter": 3,
+    "prompt": "Listen for the two observations compared in transmission spectroscopy. Which part of the resulting evidence shows the presence of carbon dioxide on WASP-39 b?",
+    "promptAr": "استمع إلى القياسين اللذين يقارن بينهما تحليل طيف النفاذية. أي جزء من الدليل الناتج يشير إلى وجود ثاني أكسيد الكربون في الغلاف الجوي للكوكب WASP-39 b؟"
+  },
+  "speaking": [
+    "Explain to a friend how astronomers can learn a planet's size when the telescope mainly receives light from the star. Include one assumption that limits your answer.",
+    "Imagine you lead a small observing team that has found two dips. What would you ask the next telescope to check, and how could the result challenge your original explanation?"
+  ],
+  "summary": {
+    "prompt": "Summarize in 120–160 words how astronomers move from an observed dip to a defensible claim about a world. Use one real example and explain one limit of the evidence.",
+    "checklist": ["Distinguish the light curve from the interpretation of an orbiting planet.", "Explain how a second method or observation can support or challenge a claim.", "State one thing the relevant observation cannot establish on its own."]
+  }
+}

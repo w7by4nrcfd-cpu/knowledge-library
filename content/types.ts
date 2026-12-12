@@ -1,0 +1,36 @@
+export const levels = ['B1','B2','C1'] as const;
+export type Level = typeof levels[number];
+export type Skill = 'grammar' | 'vocabulary' | 'reading' | 'listening';
+export type PromptSkill = 'writing' | 'speaking';
+export type Question = {
+  id: string;
+  level: Level;
+  skill: Skill;
+  topic: string;
+  prompt: string;
+  options: string[];
+  answer: number;
+  why: string;
+  source?: string;
+  concept?: string;
+  parallelTo?: string;
+};
+export type Item = [prompt: string, correct: string, distractor1: string, distractor2: string, arabicRationale: string];
+export type Unit = {
+  id: string;
+  level: Level;
+  title: string;
+  titleAr: string;
+  grammar: string;
+  rule: string;
+  ruleAr: string;
+  example: string;
+  reading: string;
+  listening: string;
+  writing: string;
+  speaking: string;
+  model: string;
+  grammarItems: Item[];
+  readingItems: Item[];
+  listeningItems: Item[];
+};

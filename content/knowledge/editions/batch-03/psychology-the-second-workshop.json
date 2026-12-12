@@ -1,0 +1,240 @@
+{
+  "id": "kl-the-second-workshop",
+  "category": "psychology",
+  "title": "The Second Workshop",
+  "titleAr": "الورشة الثانية",
+  "description": "A volunteer solves a queue problem in one workshop, then struggles to recognise the same structure in a different building.",
+  "descriptionAr": "يجد متطوّع حلًا لازدحام ورشة، ثم يعجز أول الأمر عن تمييز بنية المشكلة نفسها في مبنى مختلف.",
+  "level": "B2",
+  "kind": "article",
+  "sources": [
+    {
+      "label": "Gick and Holyoak (1980), Analogical problem solving, Cognitive Psychology",
+      "url": "https://doi.org/10.1016/0010-0285%2880%2990013-4"
+    },
+    {
+      "label": "Gick and Holyoak (1983), Schema induction and analogical transfer, Cognitive Psychology",
+      "url": "https://doi.org/10.1016/0010-0285%2883%2990002-6"
+    },
+    {
+      "label": "Gentner, Loewenstein and Thompson (2003), Learning and Transfer: A General Role for Analogical Encoding, Journal of Educational Psychology",
+      "url": "https://doi.org/10.1037/0022-0663.95.2.393"
+    },
+    {
+      "label": "National Research Council (2000), Learning and Transfer, How People Learn, Expanded Edition",
+      "url": "https://www.nationalacademies.org/read/9853/chapter/6"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "A line that would not move",
+      "titleAr": "طابور لا يتحرّك",
+      "summaryAr": "يحل فهد وزميلته ازدحام ورشة الطباعة بفصل العمل الذي يحتاج إلى المراجعة عن الطلبات الجاهزة.",
+      "paragraphs": [
+        "At the first workshop, Fahad waited behind three people at a long table. On his right, someone was sorting photographs for a small exhibition. On his left, two volunteers were trimming printouts. All the jobs had to pass through the same desk before anyone could use the printer. Some people needed twenty seconds to hand over a file. Others stayed for several minutes while a volunteer worked out which version of a picture they had brought. Everybody waited in the same line, even when the person at its front was trying to call someone who could confirm a file name.",
+        "Rima, who ran the workshop, did not ask her volunteers to move faster. She laid a blue folder on one end of the desk and a yellow one on the other. A person with a checked file could leave it in the blue folder and go. A person with something still to discuss was invited to the yellow end. The longest conversations still took time, but they no longer blocked everyone behind them. Fahad liked the neatness of the fix. In his own notebook, he wrote down, “Blue folder for ready files.” For the next week, that was the whole lesson he remembered.",
+        "The people and workshops in this article are fictional. Their story is about transfer: using what you have learned in another situation. If the second workshop has the same people, printer, and folders, using the idea again is fairly direct. Trouble begins when the appearance changes enough to hide a familiar kind of problem. In this case, remembering the folder colour is less useful than remembering why a short task and a long discussion had been competing for the same place. At the first workshop, Fahad had recorded the object he could see. He had not recorded the relationship that made it useful."
+      ]
+    },
+    {
+      "title": "A room without a printer",
+      "titleAr": "غرفة بلا طابعة",
+      "summaryAr": "في مركز إصلاح الدراجات، يتكرر الازدحام بأدوات مختلفة. يتعرّف فهد إلى التشابه عندما يصف تدفّق العمل بعيدًا عن أسماء الأشياء.",
+      "paragraphs": [
+        "A month later, Fahad helped in a building where people brought bicycles for simple repairs. Most visitors just needed to pick up a numbered ticket. A few needed to explain a problem before they could choose the right queue. Getting a ticket and discussing a repair both began at the same counter. When one detailed conversation continued for too long, people with simple questions began to gather in the corridor. There were no photographs, no yellow folder, and no printer. Fahad saw a new problem, and his first suggestion was to ask for a second counter.",
+        "Rima happened to be helping that day as well. She asked whether everybody needed the same kind of attention from the person behind the counter. Fahad thought about the ticket and the repair and began to draw arrows. Instead of making a second counter, he wrote three large numbers on cards next to the entrance and set out a simple instruction sheet. Visitors whose bikes were already registered could pick up the numbered tag linked to their registration. Anyone who needed to explain the repair could stay at the counter. The two routes shared a building but not every step.",
+        "The suggestion did not come from copying the first workshop. A blue folder could not hand a visitor the right bicycle tag, and the people in the corridor did not need to submit print files. Fahad borrowed a principle: separate an easy handover from a task that needs attention so one does not hold up the other. Even Rima’s question had changed from the question she faced at the printer. It was a hint that made the structure easier to notice. Fahad had known the old solution before the conversation, but he needed help bringing that example to mind.",
+        "There was a second difference that was easy to miss. Leaving a finished print file in a folder was enough to start the next job. A bicycle visitor still needed to put a tag on the correct bicycle and wait for a volunteer to call the number later. The short route therefore needed clear instructions even if it needed less conversation. Fahad asked one visitor to use it before changing the whole room. If the visitor had still needed help identifying a registered bike, the instructions would have sent more people back to the counter. Applying a useful principle meant checking where it met unfamiliar facts."
+      ]
+    },
+    {
+      "title": "Learning from two examples",
+      "titleAr": "التعلّم من مثالين",
+      "summaryAr": "تدرس الأبحاث أثر التلميح والمقارنة الصريحة. التعرّف إلى المبدأ المشترك واستدعاؤه في موقف جديد مهارتان يمكن أن تفشل إحداهما رغم نجاح الأخرى.",
+      "paragraphs": [
+        "Mary Gick and Keith Holyoak studied this difference in experiments designed around analogies. Participants first encountered a story in which a problem had been solved. They later tried a different problem that could be solved using a similar underlying idea. Giving a hint that the earlier story might be useful could help people apply its solution. Without that reminder, fewer people brought the relevant example to mind. This suggests that failure to use a method can reflect a problem with retrieval, even when a useful idea was available and could be understood once the connection was pointed out.",
+        "A related study by the same researchers examined ways of helping participants form a more general pattern from examples. Comparing more than one story could reveal the structure they shared. One case can leave a learner unsure whether a striking feature matters. Imagine someone sees only the print workshop. The bright folders, the file check, and the separate handover all appear together. A second case in which the same kind of delay is handled without folders gives the learner more to compare. Across the cases, the waiting arrangement changes while the principle can stay the same.",
+        "Dedre Gentner, Jeffrey Loewenstein, and Leigh Thompson looked at explicit comparison in studies where people learned from negotiation cases. In one experiment, people who compared two cases applied a relevant strategy better than people who studied the same two cases separately. In another, stronger support for comparison improved transfer to a negotiation exercise. This was evidence from defined tasks rather than a promise that comparing any pair of examples improves learning. The cases must share something worth finding. A useful exercise asks the learner to say what stays the same and what changes, instead of simply placing two pages beside each other."
+      ]
+    },
+    {
+      "title": "Where the comparison stops",
+      "titleAr": "أين يتوقّف التشابه؟",
+      "summaryAr": "يتحقق فهد من حدّ الفكرة المشتركة: لا يصلح فصل المسارين عندما يحتاج الطلب «الجاهز» نفسه إلى الفحص أحيانًا.",
+      "paragraphs": [
+        "After the bicycle workshop ended, Fahad found a third case. A community garden gave out seed packets at an open afternoon. At first it seemed obvious that visitors asking for a packet should have a quick route, while visitors asking how to grow something should speak to a volunteer. But the packet table had another duty. The volunteers had to check one label before handing seeds to visitors who shared the same garden bed. Some of those visitors thought they were ready to leave even though the label still needed checking. The brief handover had an important condition that the print file collection did not have.",
+        "The comparison still gave Fahad a place to start, but it did not tell him to remove the check. He suggested one question at the entrance: are you collecting for a shared bed? People who answered yes would keep the label check. Other visitors who were already registered could use the quick route. What mattered now was not simply whether an action sounded short. It was whether the visitor could take it without missing a necessary step. Looking for the difference helped Fahad decide what part of the older method could reasonably transfer.",
+        "This is why a convincing analogy often needs two statements. The first names a similarity connected to the problem. The second identifies a difference that could affect the decision. In a language class, a learner might notice that two complaint emails begin with a short explanation of the purpose. That pattern can carry across settings. The exact tone can change if the second message goes to a friend rather than a company. Transfer can involve adjusting a method, not always repeating it word for word."
+      ]
+    },
+    {
+      "title": "A better notebook entry",
+      "titleAr": "ملاحظة أفضل في الدفتر",
+      "summaryAr": "يستبدل فهد وصف الأداة بقاعدة قابلة للاختبار، ويختار حالة مختلفة ليتحقق مما يستطيع فعله دون تلميح مباشر.",
+      "paragraphs": [
+        "Fahad returned to the page that said “Blue folder for ready files.” Under it he wrote a sentence about one queue serving two jobs that took different amounts of time. He drew the photograph desk and the bicycle counter side by side and linked the roles that matched. The ready file was like a visitor who already knew their number, and the long file discussion was like describing a repair. When he added the garden case, he circled the extra check. It was the part he would have missed if he had believed every quick handover was safe to separate.",
+        "He wanted to see whether the new note helped him in the future. There was a difference between being able to repeat the method while looking at the three drawings and recognising it without the drawings. An instructor could first give him a new case without saying which method it required. They could later give a hint and see whether he understood the match once it was suggested. The two attempts would reveal different things. The first tests whether the example comes to mind unaided. The second tests whether he can connect it to the new case with a little help.",
+        "A teacher could also change how the cases are presented without changing the principle. If the next page has another photograph and a printer, it might remind Fahad of the correct case for a shallow reason. If it has a meal collection point, using the same idea takes a further comparison. The teacher could include one example with a desk and coloured folders where separate routes would be unhelpful, because every visitor still needs the same check. Explaining why one apparently similar case does not fit can show whether the learner is following the relationship or just picking a familiar object.",
+        "Teaching reports from the National Research Council emphasise that some initial learning is needed before transfer can be expected; practice in one setting does not automatically make knowledge flexible. Fahad’s three drawings were therefore a beginning, not an assurance that he would recognise every queue worth changing. They did give him a useful question to ask. He could look at a busy desk and say, “Which people are waiting for a different job?” It was a question about how the work was organised, not which folder somebody had bought. It travelled with him without needing to look the same wherever he went."
+      ]
+    }
+  ],
+  "glosses": [
+    {
+      "term": "pass through the same desk",
+      "meaning": "تمر عمليات متعددة عبر محطة خدمة واحدة",
+      "chapter": 0
+    },
+    {
+      "term": "hand over a file",
+      "meaning": "يسلّم الملف الجاهز",
+      "chapter": 0
+    },
+    {
+      "term": "worked out which version",
+      "meaning": "توصّل إلى تحديد النسخة الصحيحة",
+      "chapter": 0
+    },
+    {
+      "term": "had been competing for the same place",
+      "meaning": "كانا يتزاحمان على نقطة الخدمة نفسها",
+      "chapter": 0
+    },
+    {
+      "term": "gather in the corridor",
+      "meaning": "يتجمعون أثناء الانتظار في الممر",
+      "chapter": 1
+    },
+    {
+      "term": "borrowed a principle",
+      "meaning": "استعار المبدأ الذي يقوم عليه الحل",
+      "chapter": 1
+    },
+    {
+      "term": "hold up the other",
+      "meaning": "يؤخر سير المهمة الأخرى",
+      "chapter": 1
+    },
+    {
+      "term": "bringing that example to mind",
+      "meaning": "استحضار المثال السابق المناسب",
+      "chapter": 1
+    },
+    {
+      "term": "a similar underlying idea",
+      "meaning": "فكرة بنيوية متشابهة وراء ظواهر مختلفة",
+      "chapter": 2
+    },
+    {
+      "term": "failure to use a method",
+      "meaning": "عدم تطبيق أسلوب معلوم أمام مسألة جديدة",
+      "chapter": 2
+    },
+    {
+      "term": "reveal the structure they shared",
+      "meaning": "تُظهر البنية المشتركة بين الأمثلة",
+      "chapter": 2
+    },
+    {
+      "term": "a striking feature",
+      "meaning": "سمة بارزة تجذب الانتباه لكنها قد لا تكون مهمة للحل",
+      "chapter": 2
+    },
+    {
+      "term": "keep the label check",
+      "meaning": "أبقوا على خطوة التحقق من الملصق",
+      "chapter": 3
+    },
+    {
+      "term": "a necessary step",
+      "meaning": "خطوة لا يجوز تجاوزها في الحالة الجديدة",
+      "chapter": 3
+    },
+    {
+      "term": "reasonably transfer",
+      "meaning": "يمكن تطبيقه في السياق الجديد مع مراعاة الاختلافات",
+      "chapter": 3
+    },
+    {
+      "term": "the roles that matched",
+      "meaning": "الأدوار المتناظرة في المثالين",
+      "chapter": 4
+    },
+    {
+      "term": "comes to mind unaided",
+      "meaning": "يحضر المثال في الذهن دون تلميح",
+      "chapter": 4
+    },
+    {
+      "term": "make knowledge flexible",
+      "meaning": "يجعل المعرفة قابلة للاستخدام في سياقات متنوعة",
+      "chapter": 4
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "What did Fahad’s first note leave out?",
+      "answer": "The reason separating a handover from a long discussion helped the queue.",
+      "distractors": [
+        "The feature that distinguished a checked photograph from a missing file.",
+        "The colour of the folder that held ready files."
+      ],
+      "explanationAr": "سجّل لون الأداة المستخدمة، لكنه لم يسجّل العلاقة بين تأخّر خدمة طويلة وانتظار من يحتاجون إلى خدمة مختلفة."
+    },
+    {
+      "prompt": "What does Rima’s question in the bicycle workshop illustrate?",
+      "answer": "A hint can help someone retrieve an earlier example that is relevant.",
+      "distractors": [
+        "A hint can make the earlier case identical to the new one.",
+        "A hint works by giving out the exact later solution in advance."
+      ],
+      "explanationAr": "لم تعطِ ريما حلّ البطاقات، لكن سؤالها وجّه الانتباه إلى أن نوعَي الخدمة مختلفان."
+    },
+    {
+      "prompt": "Why was it not enough to separate every short task at the seed table?",
+      "answer": "Some apparently simple collections still needed a label check.",
+      "distractors": [
+        "Every person needed detailed gardening advice before receiving anything.",
+        "Adding a new route would always create a longer line at the counter."
+      ],
+      "explanationAr": "قد يبدو الطلب جاهزًا بينما لا يزال فحص الوسم لازمًا؛ نقل المبدأ لا يبرر حذف التحقق."
+    },
+    {
+      "prompt": "What was compared in one of the negotiation studies?",
+      "answer": "Comparing two cases directly versus studying those same cases separately.",
+      "distractors": [
+        "Studying a long textbook compared with reading only one brief story.",
+        "Knowing the exact later exercise compared with receiving no examples."
+      ],
+      "explanationAr": "دُرست فائدة المقارنة نفسها مع بقاء المثالين اللذين قرأهما المشاركون على حالهما."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "Describe one similarity and one difference between the printer queue and the bicycle counter. State which detail helped the method transfer.",
+      "model": "A short handover is delayed by a longer conversation in both places. The objects and the actual steps are different. The idea of giving ready cases a separate route transfers; the coloured folders themselves do not."
+    },
+    {
+      "prompt": "Think of a queue at a school event. Propose separate routes, and then name one condition you would check before putting someone in the quick route.",
+      "model": "People who already have assigned seats can use a quick ticket check. Those who need to ask about seats can speak to a volunteer. Before sending anyone through quickly, I would check whether their ticket is for this session."
+    }
+  ],
+  "listening": {
+    "chapter": 2,
+    "prompt": "Listen to the research chapter. Identify what the hint helped participants do and what direct comparison added in the negotiation studies.",
+    "promptAr": "استمع إلى فصل الأبحاث. بيّن ما الذي ساعد التلميح المشاركين على فعله، وما الفائدة التي أضافتها المقارنة المباشرة في دراسات التفاوض.",
+    "model": "ساعد التلميح بعض المشاركين على استدعاء المثال السابق المناسب وتطبيق فكرته. وبيّنت إحدى دراسات التفاوض أن المقارنة المباشرة بين مثالين حسّنت نقل أسلوب مناسب مقارنة بدراستهما كلًّا على حدة."
+  },
+  "speaking": [
+    "Describe an English phrase you can use in two settings with different levels of formality. What is the shared purpose, and what would need to change?",
+    "Your partner says all examples with different objects must involve different problems. Use the two workshops to respond."
+  ],
+  "summary": {
+    "prompt": "Write a 110–140 word summary. Explain how Fahad used a shared principle, why the garden required an adjustment, and how a teacher could check whether he recognised the next case without a hint.",
+    "checklist": [
+      "State both the worked example and the underlying relationship.",
+      "Give one reason the method could not be copied unchanged.",
+      "Distinguish recognising a relevant example with and without a hint."
+    ]
+  }
+}

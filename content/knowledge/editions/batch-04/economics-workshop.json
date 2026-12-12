@@ -1,0 +1,255 @@
+{
+  "id": "kl-the-morning-the-workshop-slowed-down",
+  "category": "economics",
+  "level": "B1",
+  "kind": "article",
+  "title": "The Morning the Workshop Slowed Down",
+  "titleAr": "صباح تباطأت فيه الورشة",
+  "description": "A bicycle workshop finishes more repairs but uses more hours. Its next experiment shows where productivity comes from.",
+  "descriptionAr": "تنجز ورشة دراجات إصلاحات أكثر وتستخدم ساعات عمل أكثر. وتكشف التجربة التالية من أين تأتي زيادة الإنتاجية.",
+  "sources": [
+    {
+      "label": "U.S. Bureau of Labor Statistics — Concepts of productivity measures",
+      "url": "https://www.bls.gov/opub/hom/opt/concepts.htm"
+    },
+    {
+      "label": "U.S. Bureau of Labor Statistics — Productivity calculation",
+      "url": "https://www.bls.gov/opub/hom/opt/calculation.htm"
+    },
+    {
+      "label": "OECD — GDP per hour worked",
+      "url": "https://www.oecd.org/en/data/indicators/gdp-per-hour-worked.html"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "The bell at one o’clock",
+      "titleAr": "جرس الساعة الواحدة",
+      "summaryAr": "أصلحت ورشة الدراجات عددًا أكبر من الدراجات، لكن ذلك تطلّب ساعات عمل إضافية أكثر. تطرح مريم سؤالًا عن طريقة عدّ الإنتاجية.",
+      "paragraphs": [
+        "At one o’clock on Saturday, Mariam rang a little bell at the bicycle workshop. It meant that the morning work was over and that people could collect their bicycles. Usually she counted the finished jobs and wrote the number on a board. This time the board showed thirty. The week before, the team had finished twenty-four. A young volunteer named Omar said the team had become more productive. Mariam was glad that six more people could ride home, but she had also asked two volunteers to stay longer. She wanted to understand which numbers had improved. Did the group do more useful work with the same time, or did it do more work because it used more time? The answer mattered. If the team could get the same result with fewer hours, the next group of volunteers would have a different problem to solve.",
+        "Mariam opened the book in which she recorded working time. The previous Saturday had used twenty-four person-hours. Four people working for six hours, for example, would together work twenty-four person-hours. This Saturday the team had used thirty-six person-hours. For the first morning, she divided twenty-four finished bicycles by twenty-four hours of work. The result was one finished bicycle per person-hour. For the second, she divided thirty by thirty-six and got about 0.83 bicycles per person-hour. The workshop had finished more bicycles in total, but the number finished for each hour of work had gone down. She wrote both numbers on the board. Neither measurement made the other less useful. The total told her how many customers the team had served. The ratio told her how much work it had completed for a given amount of labour in this simple example.",
+        "Their workshop was fictional, and the numbers were chosen to make the calculation easy to check. In the real economy, statisticians also compare output with hours worked when they measure labour productivity. They may have to use a measure of output adjusted for price changes. A business can earn more money by raising prices without making more goods, and measuring production by its cash value alone could confuse the two. The workshop could start with physical objects because nearly all its jobs that month fell into a narrow group of small repairs. Even there the count was imperfect. Fixing a loose basket and replacing several worn parts did not always take the same amount of work. Mariam decided to keep the tally as a question to investigate. She did not use a single afternoon to announce that the workers had got better or worse."
+      ]
+    },
+    {
+      "title": "The tray by the wheel",
+      "titleAr": "الصينية بجوار العجلة",
+      "summaryAr": "لاحظ الفريق أن الوقت يضيع في البحث عن القطع وتسجيلها أكثر من وقت إصلاحها. جرّبوا تجهيز القطع مسبقًا وسجلوا وقت هذا التجهيز.",
+      "paragraphs": [
+        "Omar had spent twenty minutes looking for a particular washer on the second Saturday. He could remember every step because two people had come to ask when a bicycle would be ready while he was looking. He had gone to one cupboard for the part, another table for the repair note, and back to the cupboard when he discovered the part was the wrong size. Mariam asked him to set the tools down and draw the route on a piece of paper. When he joined the pencil marks, the line crossed the workshop four times. Three of the other volunteers described something similar. Nothing about the walk had helped a bicycle become ready to use. But the team could not solve the problem simply by telling everyone to move more quickly. They would still make unnecessary trips until the information and the right parts were easier to find.",
+        "Before the next repair session, the volunteers chose one basket of common parts. They used a simple tray to keep the parts for a job together with its repair note. A person at the front table also wrote down which kind of work the customer had requested. This took time. The group included that preparation time when it counted the labour it had used. Otherwise the shop would give itself credit for moving some labour outside the morning rather than using it better. The volunteers tried the tray first on jobs they could already do without special training or new equipment. Omar noticed that he spent less time leaving a wheel half fixed on the stand because he knew where to find the piece he needed. It was an improvement in how the job had been organised. It did not depend on him carrying a box across the workshop faster.",
+        "At the bell that Saturday, they had completed twenty-eight jobs using twenty-six person-hours, including the time spent setting up the tray. That was about 1.08 completed jobs per person-hour. It was better than twenty-four in twenty-four hours on the first morning and 0.83 on the second. The team kept the new arrangement for another week instead of making a large change at once. They could try it on a similar set of jobs and check whether it helped again. One volunteer also pointed out that the repair bench had been free for most of the third morning. On another day they might wait to share the bench, even with the tray in place. A worker's result depends partly on what equipment, information and help are available. Making the room easier to work in gave the volunteers a chance to produce more with their time."
+      ]
+    },
+    {
+      "title": "What counts as finished?",
+      "titleAr": "متى تُحسب المهمة منجزة؟",
+      "summaryAr": "تختبر الورشة معنى «إصلاح منجز» بإضافة فحص الجودة ومتابعة المهام التي تعود. كما تميّز بين التغير الحقيقي في العمل وتغير نوع الطلبات.",
+      "paragraphs": [
+        "The improved number still needed a closer look. An older man returned on Monday because a small part had fallen off the basket of his bicycle. The work had been counted on Saturday, and someone had to do part of it again. Mariam added a second line to the record. One line showed how many jobs had passed the inspection that morning. The other showed how many came back because the original repair had failed. If a new process finished thirty jobs quickly while several failed soon afterwards, the first count alone could make the process look better than it was. The shop wanted useful repairs, not a large number on a board. Keeping a note of return visits also helped the team reconsider whether a problem was related to its process or to something new that had happened after a bicycle left the workshop.",
+        "The workshop had another surprise during the weeks when the weather changed. On one warm Saturday, many customers brought simple jobs that were ready in a few minutes. On a later morning after heavy rain, the team spent much of its time on more difficult jobs. A count of finished bicycles could fall even while the volunteers used the same method and worked just as carefully. In the record they started writing simple repairs in one column and jobs needing more time in another. It was not a complete measure of the difficulty of every task. It gave Mariam a fairer way to notice when the mix of work changed. She could compare simple jobs with simple jobs or read a few repair notes before drawing a conclusion. One figure can help people ask better questions. It can also hide the answers if it leaves out the kind of work that was done."
+      ]
+    },
+    {
+      "title": "A decision for the next Saturday",
+      "titleAr": "قرار السبت المقبل",
+      "summaryAr": "تقرأ مريم الأرقام والتحسينات معًا: الوقت المستغرق، ونوع الإصلاح، والجودة. ويظل قياس الإنتاجية وسيلة لفهم ظروف العمل لا حكمًا على جهد الأفراد.",
+      "paragraphs": [
+        "Mariam knew the team could raise the number of completed bicycles simply by opening longer. Sometimes that was exactly what the street needed. On a busy day, more hours meant fewer people waited until the following week. The second Saturday was useful even though it finished fewer bicycles in each hour of labour. Productivity and total service answered separate questions. There was also a difference between getting more value from the time of the same people and using more of other things. Buying another stand might help two people work at once and increase the number of finished bicycles per person-hour. The stand would still have a cost. If the team wanted to know whether the purchase was worth making, it would need to consider that cost as well as the change in the labour ratio. The productivity number made one part of the decision clearer.",
+        "On the fourth Saturday Mariam rang the bell at one. Omar put down his tools, recorded which repairs still needed inspection, and wheeled the finished bicycles out. Before leaving, he drew two lines on the old board. At the top he wrote the count people cared about that afternoon. Under it he wrote the hours used and the sort of jobs they had done. The volunteers discussed the new tray. They liked the walk they no longer had to make and agreed to record the preparation time again. One person made space in the drawer for larger parts so people would have to stop measuring washers on the edge of the bench. They were changing where the effort went, rather than asking everyone to do the same things faster. Mariam left the old numbers where they were. They told the story of a group that had found a better arrangement by first finding out where its time had gone."
+      ]
+    }
+  ],
+  "glosses": [
+    {
+      "term": "the finished jobs",
+      "meaning": "مهام الإصلاح التي اكتملت",
+      "chapter": 0
+    },
+    {
+      "term": "had become more productive",
+      "meaning": "أصبحت تنتج أكثر لكل مقدار من العمل",
+      "chapter": 0
+    },
+    {
+      "term": "person-hours",
+      "meaning": "مجموع ساعات العمل الفردية",
+      "chapter": 0
+    },
+    {
+      "term": "for a given amount of labour",
+      "meaning": "لمقدار معيّن من العمل",
+      "chapter": 0
+    },
+    {
+      "term": "adjusted for price changes",
+      "meaning": "معدّل لاستبعاد تأثير تغير الأسعار",
+      "chapter": 0
+    },
+    {
+      "term": "the count was imperfect",
+      "meaning": "لم يكن العد يعكس الفروق كلها",
+      "chapter": 0
+    },
+    {
+      "term": "tally",
+      "meaning": "الحصيلة المسجّلة بالعد",
+      "chapter": 0
+    },
+    {
+      "term": "the wrong size",
+      "meaning": "مقاس غير مناسب",
+      "chapter": 1
+    },
+    {
+      "term": "unnecessary trips",
+      "meaning": "مشاوير غير ضرورية",
+      "chapter": 1
+    },
+    {
+      "term": "preparation time",
+      "meaning": "الوقت المستغرق في التحضير",
+      "chapter": 1
+    },
+    {
+      "term": "give itself credit",
+      "meaning": "تنسبُ التحسن إلى نفسها في التقييم",
+      "chapter": 1
+    },
+    {
+      "term": "better than",
+      "meaning": "أعلى من في المقارنة العددية",
+      "chapter": 1
+    },
+    {
+      "term": "share the bench",
+      "meaning": "يتناوبون على استخدام منضدة العمل",
+      "chapter": 1
+    },
+    {
+      "term": "passed the inspection",
+      "meaning": "اجتازت الفحص",
+      "chapter": 2
+    },
+    {
+      "term": "came back",
+      "meaning": "أُعيدت إلى الورشة",
+      "chapter": 2
+    },
+    {
+      "term": "return visits",
+      "meaning": "زيارات العودة بعد التسليم",
+      "chapter": 2
+    },
+    {
+      "term": "a fairer way",
+      "meaning": "طريقة أكثر إنصافًا للمقارنة",
+      "chapter": 2
+    },
+    {
+      "term": "the mix of work",
+      "meaning": "توزيع أنواع المهام",
+      "chapter": 2
+    },
+    {
+      "term": "opening longer",
+      "meaning": "زيادة ساعات العمل",
+      "chapter": 3
+    },
+    {
+      "term": "raise the number",
+      "meaning": "يزيد العدد الإجمالي",
+      "chapter": 3
+    },
+    {
+      "term": "whether the purchase was worth making",
+      "meaning": "هل يستحق الشراء ما سيكلفه",
+      "chapter": 3
+    },
+    {
+      "term": "still needed inspection",
+      "meaning": "ما زالت تحتاج إلى فحص",
+      "chapter": 3
+    },
+    {
+      "term": "record the preparation time",
+      "meaning": "تسجيل وقت التجهيز",
+      "chapter": 3
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "How did the second Saturday compare with the first?",
+      "answer": "The workshop finished more bicycles in total, but fewer per person-hour.",
+      "distractors": [
+        "The total fell while bicycles per person-hour rose.",
+        "The team used the same hours and finished the same number."
+      ],
+      "explanationAr": "زادت الحصيلة من 24 إلى 30، لكن ساعات العمل زادت من 24 إلى 36؛ فانخفض المعدل لكل ساعة عمل فردية."
+    },
+    {
+      "prompt": "Why did Mariam include the time spent setting up the tray?",
+      "answer": "Setting up the tray used labour and therefore belonged in the comparison.",
+      "distractors": [
+        "The workshop added the tray to the number of finished bicycles.",
+        "The tray made every repair job exactly the same length."
+      ],
+      "explanationAr": "وقت تجهيز الصينية عمل مطلوب في العملية الجديدة ولا يصح استبعاده عند مقارنة الساعات."
+    },
+    {
+      "prompt": "Why did the older man’s return visit change the way the team kept records?",
+      "answer": "A job counted as complete might still have failed and needed more work.",
+      "distractors": [
+        "The team discovered that bicycle repairs could be priced only per hour.",
+        "His visit proved that every job on Saturday had passed inspection."
+      ],
+      "explanationAr": "عاد لأن إصلاحًا محسوبًا في الحصيلة لم يصمد؛ لذا أضيفت متابعة الإعادات إلى قياس الجودة."
+    },
+    {
+      "prompt": "What could make bicycle counts fall on a rainy weekend without a decline in effort?",
+      "answer": "A larger share of jobs might take longer than simple repairs.",
+      "distractors": [
+        "The team might be given more simple jobs than usual.",
+        "Using a shared repair note makes each tool work faster."
+      ],
+      "explanationAr": "بعد المطر تغيّر مزيج المهام، وقد تستغرق الأعمال الصعبة وقتًا أطول حتى إذا بقي الجهد ثابتًا."
+    },
+    {
+      "prompt": "Why would the cost of a second stand matter even if it raises repairs per hour?",
+      "answer": "The labour ratio can improve while the workshop pays for more equipment.",
+      "distractors": [
+        "A stand replaces all volunteer time with free labour.",
+        "Equipment always lowers the number of repairs completed per hour."
+      ],
+      "explanationAr": "تحسن إنتاجية العمل يقيس الناتج نسبة إلى ساعات العمل فقط، بينما تكلفة المعدات تؤثر في قرار الشراء."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "A team completes 18 repair jobs in 12 person-hours, then 24 jobs in 20 person-hours. Calculate both rates and explain which session produced more jobs in total.",
+      "model": "The first rate is 1.5 jobs per person-hour. The second is 1.2. The second session completed more jobs in total, while the first completed more jobs per hour."
+    },
+    {
+      "prompt": "Give one change in the workshop that could raise jobs per hour without asking workers to move faster. Explain how it saves time.",
+      "model": "Putting the repair note and the parts together could save repeated trips to the desk and cupboard, leaving more time for the repair."
+    }
+  ],
+  "listening": {
+    "chapter": 1,
+    "prompt": "Listen for three numbers: the jobs finished, the person-hours used, and the new rate. What part of the setup was included in the hours?",
+    "promptAr": "استمع لثلاثة أرقام: عدد الأعمال المنجزة، وساعات العمل الفردية، والمعدل الجديد. أي جزء من التجهيز دخل في عدد الساعات؟"
+  },
+  "speaking": [
+    "Explain the difference between completing more jobs and completing more jobs per hour. Give a new example.",
+    "Imagine you volunteer at the workshop. Which step would you try to improve first, and how would you check whether the change helped?"
+  ],
+  "summary": {
+    "prompt": "In 95–125 words, tell a friend why the workshop used both the finished-job count and jobs per hour. Describe one improvement and one reason to check quality.",
+    "checklist": [
+      "State the difference between total output and output per hour.",
+      "Explain how the tray changes the work.",
+      "Name a quality check or a change in the mix of jobs."
+    ]
+  }
+}

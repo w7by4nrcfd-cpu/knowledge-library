@@ -1,0 +1,285 @@
+{
+  "id": "kl-icecube-footprints-in-the-ice",
+  "category": "science",
+  "title": "Footprints in the Ice: Reading a Neutrino",
+  "titleAr": "آثار في الجليد: كيف يقرأ العلماء إشارة النيوترينو",
+  "description": "Follow a rare particle from its first faint flash in Antarctic ice to a possible source far beyond our galaxy.",
+  "descriptionAr": "تتبّع إشارة جسيم نادر من ومضة ضعيفة في جليد القطب الجنوبي إلى مصدر محتمل خارج مجرتنا.",
+  "level": "B2",
+  "kind": "article",
+  "sources": [
+    {
+      "label": "IceCube Collaboration — Detector, construction and Cherenkov detection",
+      "url": "https://icecube.wisc.edu/science/icecube/"
+    },
+    {
+      "label": "IceCube Collaboration — Measurement of South Pole ice transparency with LED calibration",
+      "url": "https://arxiv.org/abs/1301.5361"
+    },
+    {
+      "label": "IceCube Collaboration — Searching for neutrino sources with cascade events",
+      "url": "https://icecube.wisc.edu/news/research/2017/05/searching-for-neutrino-sources-with-icecube-cascade-events/"
+    },
+    {
+      "label": "IceCube Collaboration, Nature — Measuring interactions using Earth absorption",
+      "url": "https://www.nature.com/articles/nature24459"
+    },
+    {
+      "label": "IceCube Collaboration — Data and archival evidence for TXS 0506+056",
+      "url": "https://icecube.wisc.edu/data-releases/2018/07/icecube-data-from-2008-to-2017-related-to-analysis-of-txs-0506056/"
+    },
+    {
+      "label": "IceCube and partner collaborations, Science — Multi-messenger observations of a flaring blazar",
+      "url": "https://doi.org/10.1126/science.aat1378"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "A telescope that looks through ice",
+      "titleAr": "تلسكوب ينظر عبر الجليد",
+      "paragraphs": [
+        "Imagine opening a file from a telescope and finding no picture of the sky. Instead, you see a list of times, short pulses of light and the positions of instruments buried in Antarctic ice. One instrument registered light before another. A third reported a much brighter pulse. Somewhere behind those numbers is a physical event that lasted too briefly for a person to watch. The challenge is to decide whether the pattern came from a particle produced above the South Pole, something that crossed the planet, or an instrument behaving in an unexpected way. The opening scene is imagined; the measurements and the detector are real.",
+        "The IceCube Neutrino Observatory studies neutrinos, particles with no electric charge that rarely interact with matter. A neutrino can travel a long way before it meets anything it is likely to affect. That makes it difficult to detect, but useful as a messenger. Magnetic fields can bend the paths of electrically charged particles travelling through space. A neutrino's path is not bent in the same way. If scientists can work out the direction from which a cosmic neutrino arrived, they may be able to look for a source in that region of the sky. Finding the direction is one problem. Deciding what produced the particle is another.",
+        "Most neutrinos that pass through IceCube leave no signal. Occasionally, one interacts with matter in or near the detector. The interaction can produce electrically charged particles that travel through the ice faster than light travels through that material. They do not travel faster than light in a vacuum. An aircraft can move faster than sound in air without breaking a universal speed limit; similarly, the relevant comparison here is with the speed of light in ice. The charged particles emit Cherenkov light. IceCube detects that light rather than seeing the incoming neutrino itself.",
+        "A small detector would give scientists fewer chances to see a rare interaction or a useful light pattern. IceCube therefore uses roughly a cubic kilometre of Antarctic ice near the South Pole. Its original deep detector has 5,160 digital optical modules on 86 cables, commonly called strings. The modules are distributed between roughly 1,450 and 2,450 metres below the surface. The dark ice gives the sensors a place to look for faint flashes. It also gives light room to travel from the point where the charged particles produced it to more than one sensor. Counting sensors that lit up is only the beginning."
+      ],
+      "summaryAr": "يعتمد IceCube على رصد ضوء تشيرينكوف الصادر من جسيمات مشحونة تنتج عند تفاعل نيوترينو مع المادة. واستخدام حجم كبير من الجليد يزيد فرص التقاط هذه الإشارات النادرة."
+    },
+    {
+      "title": "Teaching the detector what clear means",
+      "titleAr": "كيف يتعلم المرصد خصائص الجليد",
+      "paragraphs": [
+        "Building the detector required making temporary holes in a material that had to remain part of the finished instrument. The construction teams melted deep holes with hot water, then lowered strings of sensors before the water froze again. Once the holes refroze, the sensors could no longer be reached in the ordinary way. A module was designed to record small amounts of light and send its observations to computers at the surface. The system gives the observations time stamps so that a flash reported by one module can be compared with reports from other modules. A time stamp turns a single flash into part of a sequence.",
+        "The ice itself is not equally transparent at every depth. Tiny particles suspended in it can scatter light, changing the direction in which it travels. Some light is absorbed before it reaches an instrument. A photon that takes a longer path after scattering can arrive later than a photon that reaches the same sensor more directly. If scientists ignored these differences, they might mistake a delay caused by the ice for evidence that a particle moved in a different direction. A change in brightness might also reflect the way the light travelled rather than a change in the event that produced it.",
+        "To measure those effects, IceCube can create its own flashes using LEDs in the optical modules. This is a calibration experiment. The scientists know which module emitted a pulse, so they know where and when the light started. Other modules record the light that reached them. The team compares readings from different locations and depths with the predictions of a model. By adjusting the model so that it better explains the recorded flashes, researchers can estimate how strongly different layers scatter or absorb light. The point is to learn the detector's response to a signal whose origin is known before interpreting one whose origin is not.",
+        "A helpful analogy is a message shouted across a valley. A listener who hears an echo late might think the speaker is farther away, unless the listener knows how sound travels between the cliffs. The ice is not literally an echo chamber, but the analogy captures a problem that the scientists must solve. Travel through a material changes a signal. If you cannot model some of those changes, you cannot confidently attribute every feature of the signal to its source. Calibrating the ice does not eliminate all uncertainty, but it can show which explanations are more consistent with the observations."
+      ],
+      "summaryAr": "تغيّر طبقات الجليد اتجاه بعض الضوء وتمتص جزءًا منه. ويطلق الباحثون ومضات معلومة المصدر والتوقيت لمقارنة ما تقيسه الحساسات بنموذج انتشار الضوء."
+    },
+    {
+      "title": "A line, a burst and a range of answers",
+      "titleAr": "مسار وومضة ومجموعة من الاحتمالات",
+      "paragraphs": [
+        "Now consider two hypothetical events. In the first, the earliest light is seen near one end of the detector and is followed by light at positions along a long, narrow route. In the second, many signals are concentrated around a much smaller region. IceCube researchers call these general shapes tracks and cascades. They are patterns reconstructed from measurements, not photographs of the particles. A long track can result from a muon, a charged particle that may travel a considerable distance through the ice. A cascade can result from a group of particles depositing energy in a more compact region, producing an outward burst of light.",
+        "A long track gives scientists a series of separated points to test against possible directions. In many cases, that makes the arrival direction easier to estimate than it is for a compact cascade. But a track alone does not identify the particle's origin. A muon can be produced in a neutrino interaction or by a shower of particles from the atmosphere. There is a trade-off in another measurement. If a muon enters the detector already in motion and leaves it still carrying energy, the light only reveals part of its energy loss. A cascade contained within the detector can offer a better estimate of the energy deposited in that region.",
+        "Reconstruction is the process of finding an event description that gives a good account of the recorded light. Researchers can compare predictions for different tracks or bursts with the locations, times and brightness of the signals. A description that fits well is still not an exact answer. The geometry of the event, how much of it the sensors caught and the behaviour of light in the ice all matter. When a collaboration reports an arrival direction, it can describe its uncertainty as an area on the sky. Different events can have different areas. There is no single precision that describes every reconstruction.",
+        "This distinction matters when another telescope is asked to help. If you hear that a signal points towards a certain galaxy, you might imagine a pointer placed directly on it. A more accurate picture is a region within which the direction is likely to lie. There might be several possible objects inside it or none that can be identified. Conversely, two signals whose best estimates point in slightly different directions may still be consistent with one source. It is the size and meaning of their uncertainties, not the apparent neatness of two points on a map, that helps you judge the connection."
+      ],
+      "summaryAr": "تمنح المسارات الطويلة معلومات أوضح عن الاتجاه غالبًا، بينما تستطيع الومضات المدمجة التي تقع داخل المرصد تقديم تقدير أفضل للطاقة المترسّبة. وتظل النتائج محاطة بهامش من عدم اليقين."
+    },
+    {
+      "title": "Below the horizon",
+      "titleAr": "تحت الأفق",
+      "paragraphs": [
+        "When a cosmic ray strikes the atmosphere, it can start a shower of secondary particles. The shower can produce muons that reach IceCube from above, as well as neutrinos. Such events are part of the background for a search for neutrinos from distant objects. A background event is not necessarily a mistake or a false trigger. It can be a real measurement of a different process. If you want to study the ocean, waves made by a boat are real waves, but they may not tell you about the tide. Likewise, the relevance of an event depends on the scientific question being asked.",
+        "One way to reduce the background from atmospheric muons is to study well-reconstructed tracks that come from below the horizon. A muon formed on the far side of the planet cannot travel through the Earth and emerge at IceCube with enough energy to make the track. A neutrino can travel that far and then interact close to the detector, producing a muon that leaves a visible signature. So an upward-going track can be strong evidence for a neutrino interaction, once scientists have checked that the direction has been reconstructed correctly. It does not tell them whether the neutrino came from a distant source. The atmosphere on the far side of Earth can also produce neutrinos.",
+        "Another useful clue is where the light first appears. An event that starts well inside the detector, with no earlier light in its outer region, is less likely to be an ordinary muon entering from outside. Researchers can use the outer sensors as a veto against some entering tracks. A veto is a reason to exclude an event from a particular analysis, not a declaration that the observation was worthless. Teams also study energy and direction across many events. A group whose energies and arrival directions differ from the expected background may tell a more convincing story than any one unusual flash.",
+        "Earth can screen out muons, but it is not completely transparent to neutrinos. At sufficiently high energies, neutrinos have a greater chance of interacting while crossing the planet. A longer path through Earth gives more opportunity for such interactions. In fact, IceCube scientists have used the change in the number of neutrinos arriving through different amounts of Earth to study how often they interact. For astronomy, the practical lesson is that a selection method has limits. The team has to model both the events it tries to reject and the signals it might miss."
+      ],
+      "summaryAr": "يساعد اتجاه المسار الصاعد وبداية الإشارة داخل المرصد في خفض بعض الخلفية. لكن النيوترينوات الجوية تظل ممكنة، وقد يمتصّ كوكب الأرض بعض النيوترينوات العالية الطاقة."
+    },
+    {
+      "title": "An alert to a sky full of possibilities",
+      "titleAr": "تنبيه إلى سماء مليئة بالاحتمالات",
+      "paragraphs": [
+        "On 22 September 2017, IceCube detected a high-energy event and issued an alert. The event's direction was consistent with a source called TXS 0506+056, which was also in an active period in gamma rays. The source is a blazar, a galaxy with a powerful jet pointing roughly towards Earth. The alert gave other instruments an opportunity to observe a particular area of the sky at a useful time. A telescope sensitive to light gathers different information from a detector buried in ice. The observations were most interesting when considered together: they linked an energetic particle with an active object in the same general direction.",
+        "Even with such a coincidence, scientists have to ask how often unrelated events would appear to match by chance. It is tempting to turn a striking story into a certainty: an unusual particle arrived, a galaxy was bright, so the galaxy must have created the particle. But a direction estimate covers a region, many sources vary in brightness, and detectors record numerous events over time. A careful study takes those facts into account. The researchers reported evidence for an association. This is a stronger statement than simply noting a visual resemblance and a more careful statement than claiming that a single coincidence proves the origin.",
+        "The collaboration did not stop with the alert. It looked back through earlier IceCube observations for extra activity in the same direction. That search found more high-energy events than the estimated atmospheric background in a period between September 2014 and March 2015. The earlier excess was a separate result from the 2017 alert. It was particularly valuable because it asked whether the same region of the sky had stood out at another time using neutrino observations themselves. The work illustrates multi-messenger astronomy, where different kinds of signals help scientists test accounts of the same event or source.",
+        "The story begins with light reaching sensors embedded in ice. It ends with an argument about a galaxy that no sensor could see directly. Several steps lie between the two: a rare interaction creates charged particles, their light spreads through the ice, the sensors record it, and researchers use a calibrated model to reconstruct what happened. They assess background and uncertainty before asking other observatories to join the search. Twist the story into a one-line discovery and those judgments disappear. Follow the whole chain and it becomes possible to see both what the evidence supports and where the next investigation must begin."
+      ],
+      "summaryAr": "تزامن تنبيه 2017 من اتجاه متّسق مع البلازار TXS 0506+056 مع نشاط لأشعة غاما. وقدّم الأرشيف دليلًا مستقلًا من فترة سابقة، من دون أن يجعل التزامن وحده إثباتًا قاطعًا."
+    }
+  ],
+  "glosses": [
+    {
+      "term": "buried in Antarctic ice",
+      "meaning": "مدفونة في جليد القارة القطبية الجنوبية",
+      "chapter": 0
+    },
+    {
+      "term": "rarely interact with matter",
+      "meaning": "نادرًا ما تتفاعل مع المادة التي تعبرها",
+      "chapter": 0
+    },
+    {
+      "term": "bend the paths",
+      "meaning": "تحرّف مسارات الجسيمات عن اتجاهها الأصلي",
+      "chapter": 0
+    },
+    {
+      "term": "leave no signal",
+      "meaning": "لا تخلّف إشارة يمكن لأجهزة المرصد رصدها",
+      "chapter": 0
+    },
+    {
+      "term": "roughly a cubic kilometre",
+      "meaning": "نحو كيلومتر مكعّب من الجليد",
+      "chapter": 0
+    },
+    {
+      "term": "before the water froze again",
+      "meaning": "قبل أن يتجمّد الماء مجددًا حول الحساسات",
+      "chapter": 1
+    },
+    {
+      "term": "time stamps",
+      "meaning": "وسوم زمنية تسجّل توقيت القياسات",
+      "chapter": 1
+    },
+    {
+      "term": "scatter light",
+      "meaning": "تشتّت الضوء بتغيير اتجاه سيره",
+      "chapter": 1
+    },
+    {
+      "term": "more directly",
+      "meaning": "عبر مسار أقرب إلى الخط المستقيم",
+      "chapter": 1
+    },
+    {
+      "term": "whose origin is known",
+      "meaning": "التي يُعرف مسبقًا موضع صدورها",
+      "chapter": 1
+    },
+    {
+      "term": "attribute every feature",
+      "meaning": "تنسب كل سمة من سمات الإشارة إلى سبب",
+      "chapter": 1
+    },
+    {
+      "term": "narrow route",
+      "meaning": "مسار ضيّق يمتد عبر نقاط متباعدة",
+      "chapter": 2
+    },
+    {
+      "term": "depositing energy",
+      "meaning": "إيداع الطاقة في الجليد المحيط بالجسيمات",
+      "chapter": 2
+    },
+    {
+      "term": "a better estimate",
+      "meaning": "تقدير أكثر دقة للطاقة المترسّبة",
+      "chapter": 2
+    },
+    {
+      "term": "consistent with one source",
+      "meaning": "متوافقة مع فرضية أن لها مصدرًا واحدًا",
+      "chapter": 2
+    },
+    {
+      "term": "background event",
+      "meaning": "حدث من الخلفية، أي من عملية غير التي يبحث عنها التحليل",
+      "chapter": 3
+    },
+    {
+      "term": "below the horizon",
+      "meaning": "من تحت خط الأفق كما يراه المرصد",
+      "chapter": 3
+    },
+    {
+      "term": "a veto",
+      "meaning": "معيار لاستبعاد حدث من تحليل بعينه",
+      "chapter": 3
+    },
+    {
+      "term": "screen out muons",
+      "meaning": "تحجب الميونات الآتية من الجهة المقابلة",
+      "chapter": 3
+    },
+    {
+      "term": "consistent with a source",
+      "meaning": "متوافقًا مع اتجاه مصدر محتمل",
+      "chapter": 4
+    },
+    {
+      "term": "by chance",
+      "meaning": "بالمصادفة ومن دون ارتباط فيزيائي",
+      "chapter": 4
+    },
+    {
+      "term": "looked back through",
+      "meaning": "راجع في الأرشيف القياسات السابقة",
+      "chapter": 4
+    },
+    {
+      "term": "what the evidence supports",
+      "meaning": "ما تسنده الأدلة المتاحة فعليًا",
+      "chapter": 4
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Why does a neutrino have to interact nearby before IceCube can detect it?",
+      "answer": "The interaction can produce charged particles that give off detectable light.",
+      "distractors": [
+        "A neutrino must lose its electric charge before a sensor can register it.",
+        "Passing neutrinos all produce light, but most of it is visible only above the ice."
+      ],
+      "explanationAr": "لا يرصد IceCube النيوترينو مباشرة؛ بل يرصد الضوء الناتج عن الجسيمات المشحونة التي يتكوّن بعضها في التفاعل."
+    },
+    {
+      "prompt": "What makes an LED calibration pulse easier to interpret than a naturally detected event?",
+      "answer": "Its starting position and time are already known.",
+      "distractors": [
+        "Its light is unaffected by the layers it crosses.",
+        "Every sensor receives it with identical brightness."
+      ],
+      "explanationAr": "يساعد معرفة مصدر الومضة وتوقيتها في اختبار أثر طبقات الجليد في انتشار الضوء."
+    },
+    {
+      "prompt": "Why may a long track be better than a compact cascade for estimating direction?",
+      "answer": "It gives the reconstruction several widely separated positions to compare.",
+      "distractors": [
+        "It guarantees that the first measured sensor is at the source of the particle.",
+        "It always comes from a neutrino that has crossed Earth."
+      ],
+      "explanationAr": "امتداد المسار يوفر نقاطًا متباعدة ترسم مساره بصورة أوضح، لكنه لا يحدد المنشأ وحده."
+    },
+    {
+      "prompt": "What remains possible after researchers identify a convincing upward-going neutrino event?",
+      "answer": "The neutrino could still have been produced in the atmosphere.",
+      "distractors": [
+        "The event had to come from a galaxy because Earth blocks atmospheric neutrinos.",
+        "Its original direction cannot be estimated even approximately."
+      ],
+      "explanationAr": "يستطيع النيوترينو الجوي المرور عبر الأرض، لذا يستبعد الاتجاه الصاعد الميونَ الجوي المباشر على نحو رئيسي ولا يثبت المنشأ الكوني."
+    },
+    {
+      "prompt": "How did the archival result add to the interpretation of the 2017 alert?",
+      "answer": "It showed an independent excess in the same direction during an earlier period.",
+      "distractors": [
+        "It showed that the gamma-ray and neutrino events began on exactly the same date.",
+        "It provided a photograph of a neutrino leaving the galaxy."
+      ],
+      "explanationAr": "عثر التحليل الأرشيفي على فائض من الأحداث في الاتجاه نفسه خلال فترة مختلفة، ما أضاف قرينة مستقلة عن تنبيه 2017."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "A colleague says the detector records the neutrino moving directly between sensors. Explain the missing steps and name the actual data recorded.",
+      "model": "The neutrino rarely interacts, but when it does, the interaction may produce charged particles. Those particles emit Cherenkov light as they move through the ice. The sensors record the light, including when it arrives and how strong it is. A model reconstructs the possible event."
+    },
+    {
+      "prompt": "Two estimates of arrival direction point to different positions on a sky map. Under what conditions could they still come from one source? What extra information would you want?",
+      "model": "The best estimates can differ while their uncertainty regions overlap. I would want to know the directional uncertainty of each measurement and whether the detection times and observations from other instruments also support a shared source."
+    }
+  ],
+  "listening": {
+    "chapter": 1,
+    "prompt": "Listen for two things that can happen to light in the ice. Then explain how knowing where and when a calibration flash began helps researchers interpret a later signal from an unknown event.",
+    "promptAr": "استمع لتحدد ما قد يحدث للضوء داخل الجليد. ثم اشرح كيف تساعد معرفة مكان بدء ومضة المعايرة وتوقيتها في تفسير إشارة حدثٍ مجهول المصدر لاحقًا.",
+    "model": "Light can scatter or be absorbed. Because the module and start time of a calibration flash are known, its measured brightness and arrival times can be used to check and adjust the model of how light travels at different depths."
+  },
+  "speaking": [
+    "Describe the chain from an incoming neutrino to a possible direction on a sky map. Pause wherever a scientist has to infer something rather than measure it directly.",
+    "One report says a neutrino and a bright galaxy were seen in the same direction. Explain to a friend why this is worth investigating and what additional evidence would make the association stronger."
+  ],
+  "summary": {
+    "prompt": "Write 130–170 words explaining how IceCube turns light in Antarctic ice into evidence about a possible distant source. Include either the Earth filter or the 2017 alert as a concrete example.",
+    "checklist": [
+      "Name the particle that emits the light and the quantities the sensors record.",
+      "Explain one step researchers take to check a track or reject part of the background.",
+      "Distinguish a measured signal from an inference about its origin."
+    ]
+  }
+}

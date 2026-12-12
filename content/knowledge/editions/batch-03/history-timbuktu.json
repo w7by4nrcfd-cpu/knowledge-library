@@ -1,0 +1,110 @@
+{
+  "id": "kl-timbuktu-the-books-that-travelled",
+  "category": "history",
+  "title": "Timbuktu: The Books That Travelled",
+  "titleAr": "تمبكتو: الكتب التي سافرت",
+  "description": "From a lesson about the stars to a library moved in a time of danger, follow the people who kept Timbuktu's handwritten books available.",
+  "descriptionAr": "من درس عن النجوم إلى مكتبة نُقلت في وقت الخطر، تعرّف إلى من حفظوا مخطوطات تمبكتو وأتاحوها للقرّاء.",
+  "level": "B1",
+  "kind": "article",
+  "sources": [
+    {"label": "UNESCO World Heritage Centre · Timbuktu", "url": "https://whc.unesco.org/en/list/119/"},
+    {"label": "Library of Congress · Ancient Manuscripts from the Desert Libraries of Timbuktu", "url": "https://www.loc.gov/exhibits/mali/mali-exhibit.html"},
+    {"label": "University of Cape Town · Tombouctou Manuscripts Project, Manuscript Libraries", "url": "https://tombouctoumanuscripts.uct.ac.za/manuscript-libraries"},
+    {"label": "UNESCO World Heritage Centre · Bamako conference urges emergency action to safeguard manuscripts", "url": "https://whc.unesco.org/en/news/1228/"},
+    {"label": "Hill Museum & Manuscript Library · Mali preservation and digitization projects", "url": "https://hmml.org/about/global-operations/mali/"},
+    {"label": "Hill Museum & Manuscript Library · Mamma Haidara Library", "url": "https://hmml.org/collections/repositories/mali/mamma-haidara-library/"}
+  ],
+  "chapters": [
+    {
+      "title": "A Picture of the Sky",
+      "titleAr": "صورة للسماء",
+      "summaryAr": "تنطلق طالبة متخيّلة من نسخة رقمية لمخطوط فلكي حقيقي نُسخ سنة 1733. وتنتبه إلى الفرق بين تاريخ نسخ المخطوط وتاريخ تأليف النص.",
+      "paragraphs": [
+        "In an imagined classroom, a girl called Mariam looks at a page on the screen. Her teacher has asked her to bring in something that shows what people read in West Africa several centuries ago. She expects to find a long page of words. Instead, she stops at a picture. Shapes and lines go across part of a handwritten page. The note beside the picture says that it shows a way of thinking about the sky. Mariam is fictional, but the page is real. It belongs to a manuscript preserved in Mali and shown in an online exhibition by the Library of Congress.",
+        "A manuscript is a text written out by hand. The material in the astronomy manuscript was copied in 1733. The word copied is important. A person can write down an existing text years after it was first written. The date of the copy tells us when a particular set of pages was made. It does not always tell us when the writer first had those ideas. The manuscript includes ways of using the movements of the stars to work out when seasons begin. It also includes beliefs about what stars might mean for human life. Both topics help us understand what readers of the time could find in a single work.",
+        "The teacher asks what made the picture possible in the first place. Someone prepared or bought paper. Someone wrote lines on it, and someone kept those pages after the person who made them was gone. A book that was copied by hand involved the time and skill of several people across its life. Someone might have made another copy to teach from, while the first copy stayed with its owner. If the two copies went to different places, the ideas could reach new readers. One accident would no longer be able to take away both copies.",
+        "Mariam saves the image and gives it a name. Then she goes back and adds the date of the copy and the name of the collection. Without that information, she could still look at the circle and the lines. Next week, however, she might have no idea where the file had come from. Learning to read a source begins with a simple step: keeping enough details to know which thing you are looking at."
+      ]
+    },
+    {
+      "title": "A City with More Than One Library",
+      "titleAr": "مدينة فيها أكثر من مكتبة",
+      "summaryAr": "ازدهرت تمبكتو مركزًا للتعلّم والتجارة، وحفظت أسر عديدة مجموعاتها الخاصة. وتدلّ كتب الفلك والحساب والتجارة على تنوّع موضوعات المخطوطات.",
+      "paragraphs": [
+        "Timbuktu is a city in Mali, south of the main stretch of the Sahara and near the Niger River. It was an important place for trade and learning in the fifteenth and sixteenth centuries. Routes brought people into contact with one another across long distances. Goods such as salt and grain were bought and sold, and books could be bought and sold too. The city was home to places of religious study, including Sankore. A person coming to Timbuktu might have been drawn by the chance to trade, by the wish to study or by both. A visit to the market could take place within the same city as a serious lesson.",
+        "There was no single room that held all of Timbuktu's manuscripts. Families kept libraries of their own. Some collections were large, while others were much smaller. Groups of books could grow over time as people copied or collected more texts. A collection could then pass from one generation to the next. The Mamma Haidara Library is one example of a family library built in this way. Later, modern institutions joined this older practice of collecting and caring for manuscripts. The Ahmed Baba Institute opened in 1973 under an earlier name and became a public centre for this kind of work.",
+        "A look through the pages on display shows how wide the interests of readers could be. One work about arithmetic uses examples to explain basic operations such as multiplication. A different work puts rules about buying and selling into verse. Lines of verse can be easier for a student to remember than a long explanation in ordinary speech. A text about inheritance deals with what might happen to property when a person dies. These works speak to everyday problems as well as to formal study. What does a buyer owe? How can a child learn to divide a number? A book can keep an answer available long after the person teaching the lesson has left the room.",
+        "Many of the manuscripts use Arabic, and collections also contain works in other languages. Letters and personal papers can appear beside works of study in a family collection. This makes the library useful in more than one way. It can help us learn what people tried to teach and what they had to deal with in daily life. A list of the books is therefore worth keeping. A short description beside each item may allow someone to find a piece of writing they did not even know to ask for."
+      ]
+    },
+    {
+      "title": "When the Books Had to Move",
+      "titleAr": "حين كان لا بد من نقل الكتب",
+      "summaryAr": "في أزمة سنة 2012 شاركت أسر ومؤسسات مالية محلية في إخفاء مخطوطات ونقل عدد كبير منها إلى باماكو. وبعد النقل برزت مشكلة حفظ الورق في ظروف تخزين ملائمة.",
+      "paragraphs": [
+        "In 2012 armed groups took control of Timbuktu during a wider crisis in Mali. Old places that mattered to residents came under threat. A book in a family library could be moved more easily than a mosque or a monument. Even so, moving a collection was a serious decision. The papers had to survive removal and travel. There had to be a place to keep them after they arrived. Most of all, the people who knew and owned the books had to decide what to do while also thinking about their own safety.",
+        "Many collections were taken from their usual rooms and hidden from view. A Malian group called SAVAMA-DCI helped organise the transfer of a large number of manuscripts to Bamako, the capital of Mali. Books in private libraries as well as manuscripts from the Ahmed Baba Institute were involved. Different collections were affected in different ways. Accounts of the rescue do not mean that every book left Timbuktu, or that every item in danger was saved. They do show that local families and organisations played a central part. They acted on knowledge of the collections that came from years of looking after them.",
+        "Safe arrival was only the first test. In 2015 a meeting held in Bamako brought attention to the risk of damage in storage. Paper can take in moisture from the air. A very damp place may encourage mould to grow, while unstable conditions can cause other problems over time. Reaching a place away from the fighting answered one urgent question. How to protect the paper for the following years was another. A move that was necessary for survival also created new work for the people caring for the books.",
+        "Mariam draws two boxes on a piece of paper. Above the first she writes, 'Get the books out of danger.' Above the second she writes, 'Keep the books usable.' The boxes are connected by an arrow. She has stopped thinking of the rescue as a story that ends when a box is delivered. The scene in the classroom is imagined, but the two problems on her page were real. Finding a place where a collection can survive is one stage in a longer process."
+      ]
+    },
+    {
+      "title": "A Page in Two Places",
+      "titleAr": "الصفحة نفسها في مكانين",
+      "summaryAr": "تساعد الصور الرقمية والفهارس على إتاحة قراءة المخطوط وتقليل الحاجة إلى مناولته. ويبقى حفظ الورق الأصلي ضروريًا لأنه يحمل أدلة مادية قد لا تظهر في الصورة.",
+      "paragraphs": [
+        "In the years that followed, Malian partners and the Hill Museum and Manuscript Library worked on making digital images of collections. They photographed pages from small and large family libraries, including the Mamma Haidara Library. Other partnerships reached books that had remained in Timbuktu. A digital image lets a reader examine a page without needing to handle the original. This can be useful to someone who lives far away. It can also reduce the need to take a fragile book out of its box whenever someone wants to check a few lines.",
+        "For a digital library to work, taking the photograph is not enough. Imagine opening a folder with six thousand pictures named only by number. You may see each picture clearly and still have difficulty finding a text about the stars. A catalogue connects pictures to information such as a title, a language, an author or a collection. Some names and dates are difficult to read, and pages may be missing. A careful entry can say when a detail is unknown. That is more useful to a later reader than a guess presented as a fact. Making images and describing them are two different kinds of work.",
+        "There are also things a picture does not keep. The thickness of the paper, the order of loose leaves, or a mark on the back that was missed when the book was photographed may help answer a future question. The paper and the picture therefore both have a job to do. People who keep the originals protect evidence that a new reader may need. People who make and describe the images help more readers see the page. A family library can share a text with people in other cities without giving up the object itself.",
+        "At the end of the class, Mariam explains how a page reached her desk. A copyist wrote it. People kept it, and a library lent it for an exhibition. Someone made an image and described what it showed. The page itself might not travel again, but Mariam can open it on the screen the next morning. The history of Timbuktu's manuscripts includes movements across roads and rooms. It also includes a quieter kind of movement, when knowledge comes within reach of a new reader."
+      ]
+    }
+  ],
+  "glosses": [
+    {"term": "by hand", "meaning": "يدويًا، من دون طباعة", "chapter": 0},
+    {"term": "the date of the copy", "meaning": "تاريخ نسخ هذه النسخة من المخطوط", "chapter": 0},
+    {"term": "work out", "meaning": "يحسب أو يتوصّل إلى تحديد موعد", "chapter": 0},
+    {"term": "come from", "meaning": "يأتي من مصدر معيّن", "chapter": 0},
+    {"term": "bought and sold", "meaning": "تُشترى وتُباع في السوق", "chapter": 1},
+    {"term": "pass from one generation to the next", "meaning": "ينتقل بين الأجيال", "chapter": 1},
+    {"term": "puts rules about buying and selling into verse", "meaning": "ينظم أحكام البيع والشراء شعرًا", "chapter": 1},
+    {"term": "inheritance", "meaning": "الميراث وأحكام انتقال الممتلكات بعد الوفاة", "chapter": 1},
+    {"term": "came under threat", "meaning": "أصبحت مهدّدة بالتعرّض للضرر", "chapter": 2},
+    {"term": "hidden from view", "meaning": "أُخفيت عن الأنظار", "chapter": 2},
+    {"term": "looking after them", "meaning": "العناية بالمخطوطات وحمايتها", "chapter": 2},
+    {"term": "damage in storage", "meaning": "التلف الذي يصيب المخطوطات أثناء تخزينها", "chapter": 2},
+    {"term": "handle the original", "meaning": "يمسك المخطوط الأصلي مباشرة", "chapter": 3},
+    {"term": "a catalogue", "meaning": "فهرس يربط صور المخطوطات ببياناتها", "chapter": 3},
+    {"term": "loose leaves", "meaning": "أوراق منفصلة عن تجليد الكتاب", "chapter": 3},
+    {"term": "comes within reach", "meaning": "يصبح في متناول القارئ", "chapter": 3}
+  ],
+  "questions": [
+    {"prompt": "Why does the article say that the astronomy manuscript was copied in 1733?", "answer": "The date tells us when those pages were written out and may differ from when the text was first written.", "distractors": ["The copy date identifies the year when scholars in Timbuktu first began studying the stars.", "The year is given because it marks the first time a book could be read in a family library."], "explanationAr": "تاريخ النسخ يؤرّخ للصفحات الباقية، وقد يكون تأليف النص أقدم من تلك النسخة."},
+    {"prompt": "How does the example of rules written in verse explain one use of books in Timbuktu?", "answer": "Verse gave students a way to remember rules for real activities like buying and selling.", "distractors": ["Verse allowed books on trade to be read without knowing the words.", "Verse made it possible to tell the age of a page without recording its date."], "explanationAr": "أُدرج مثال النظم ليبيّن كيف ساعد شكل النص، بالإضافة إلى مضمونه، على تعلّم قواعد نافعة وتذكّرها."},
+    {"prompt": "Why does Mariam draw two boxes after reading about the move to Bamako?", "answer": "Moving the books answered an immediate danger, while protecting them in storage was a separate task.", "distractors": ["Government and family collections were always transported in exactly two groups.", "Books in Bamako had already been photographed before they were moved there."], "explanationAr": "ترسم مربعًا للإبعاد عن الخطر ومربعًا للحفظ على المدى البعيد؛ فنجاح النقل لا يمنع تلف الورق لاحقًا."},
+    {"prompt": "A collection has sharp images but no record of what they show. Which first improvement best follows the article's argument?", "answer": "Add reliable descriptions to connect the images to texts and collections.", "distractors": ["Show the sharpest pages first and delete pictures of loose leaves.", "Give every image the same title so the whole collection is easier to name."], "explanationAr": "تشرح المقالة أهمية الفهرسة؛ فوضوح الصورة لا يمكّن القارئ من العثور على مخطوط معيّن من دون بياناته."}
+  ],
+  "recall": [
+    {"prompt": "Without looking back, give two different subjects people could study from books in Timbuktu and say how one of them could help in daily life.", "model": "They could study arithmetic and rules for buying and selling. Arithmetic could help someone calculate a number of items or divide a quantity, while knowledge of the rules could help a buyer or seller understand their responsibilities."},
+    {"prompt": "Name two people or groups whose work could stand between a handwritten page and a new reader, and say what each does.", "model": "A copyist makes a written copy so the text can reach readers. A family can keep the book safe. A photographer and a catalogue worker can help a new reader see a page and identify it."}
+  ],
+  "listening": {
+    "chapter": 2,
+    "prompt": "Listen for the move in 2012 and the meeting in 2015. Explain which problem each event dealt with.",
+    "promptAr": "استمع إلى ما حدث سنة 2012 وما نوقش في اجتماع 2015. اشرح المشكلة التي تعلّق بها كلّ منهما.",
+    "model": "In 2012 people hid or moved many books in response to immediate danger; many books were taken to Bamako. In 2015 a meeting drew attention to the risk of damage after the move, including the need for good storage."
+  },
+  "speaking": [
+    "You have an old book with family notes inside it. Would you rather share a digital picture, lend the book, or keep it private? Give two reasons and explain what information you would keep with the picture.",
+    "In one minute, explain the difference between the people who copied a manuscript, the people who kept it safe and the people who made it available online."
+  ],
+  "summary": {
+    "prompt": "In 90–130 words, tell a classmate how a handwritten book from a family library in Timbuktu could reach a reader in another country today.",
+    "checklist": [
+      "Mention family libraries or a specific manuscript to ground the story in Timbuktu.",
+      "Describe two different stages in keeping the book or sharing its text.",
+      "Include a clear reason why the original and a digital image are both useful."
+    ]
+  }
+}

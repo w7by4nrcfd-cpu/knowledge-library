@@ -1,0 +1,280 @@
+{
+  "id": "kl-the-container-that-arrived-twice",
+  "category": "economics",
+  "level": "B2",
+  "kind": "article",
+  "title": "The Container That Arrived Twice",
+  "titleAr": "الحاوية التي وصلت مرتين",
+  "description": "A shipment of lamp clips reaches the port before the shop. The gap reveals which delays and costs fall between a vessel, a terminal and a customer.",
+  "descriptionAr": "تصل شحنة قطع مصابيح إلى الميناء قبل المتجر، وتكشف المسافة بين التوقيتين كيف تتوزع التأخيرات والتكاليف من السفينة حتى العميل.",
+  "sources": [
+    {
+      "label": "World Bank — The Container Port Performance Index",
+      "url": "https://www.worldbank.org/en/topic/transport/publication/cppi"
+    },
+    {
+      "label": "World Bank and S&P Global Market Intelligence — CPPI Methodology Note",
+      "url": "https://thedocs.worldbank.org/en/doc/aac122f6df85534428d66a7b9af4b7f6-0400012026/original/CPPI-Methodology-Note.pdf"
+    },
+    {
+      "label": "UN Trade and Development — Review of Maritime Transport 2021, chapter 3",
+      "url": "https://unctad.org/system/files/official-document/rmt2021ch3_en.pdf"
+    },
+    {
+      "label": "UN Trade and Development — Review of Maritime Transport 2022",
+      "url": "https://unctad.org/system/files/official-document/rmt2022_en.pdf"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "The first arrival",
+      "titleAr": "الوصول الأول",
+      "summaryAr": "تظهر كلمة «وصلت» في تطبيق الشحن، بينما تظل قطع غيار متجر الإضاءة غائبة. تبدأ هدى وجواد بفصل أوقات السفينة والحاوية والتسليم.",
+      "paragraphs": [
+        "On Monday morning, Huda moved a row of restored lamps to the front of her repair shop. Each had a paper shade resting loosely on its frame. A small metal clip would hold the shade in place, and a carton of replacement clips was aboard a container vessel. Her supplier had sent a tracking link with a picture of a ship. The word arrived appeared above it at six that morning. A customer who had called twice the previous week could pick up her lamp on Tuesday, Huda thought. She took a photo of the lamp and began to write the message. Jawad, who collected deliveries for several shops on the street, asked her to read the line underneath the arrival notice first. It said the ship had reached the port area. Nothing said that the carton had reached the shop. There was not even a truck assigned. In this fictional shipment, the entry was accurate, but the waiting customer and the tracking system meant different things by arrival.",
+        "Jawad divided a page into three columns. He wrote ship, box and street across the top. The ship had arrived at six on Monday, but did not get to its berth until Tuesday. A berth is the place where the vessel is secured alongside the dock to be worked on. The container was unloaded on Tuesday afternoon. Meanwhile the same ship still had other containers to unload and new cargo to take on. It left on Wednesday. Huda's carton shared a container with other goods, and her delivery passed through a consolidation warehouse before it could be placed on a local vehicle. The scheduled pickup from the terminal was Friday, and the delivery vehicle arrived at her shop on Saturday. All of these times were examples, not observations from a real port. They showed how a single shipment could have milestones that belonged to different clocks.",
+        "A detail in the second column mattered to Jawad more than the departure time. Unloading meant lifting the container from the ship and placing it in the terminal's system. His delivery truck could not ask a crane to put his small carton directly onto the back seat. The cargo had to be released, the container had to move to its next point, and the individual shipment had to be separated from the other shipments inside. Those steps can differ for containers carried on for another vessel, containers whose entire load belongs to one importer, and shared loads like this one. Huda noted the difference between container and carton. Her business ordered a carton, but many public images of port congestion showed a vessel or a stack of containers. Treating the three objects as if they were interchangeable had made the arrival notice sound more complete than it was."
+      ]
+    },
+    {
+      "title": "The port’s clock",
+      "titleAr": "ساعة الميناء",
+      "summaryAr": "يفيد زمن بقاء السفينة في الميناء في مقارنة الأداء البحري، بينما يصف بقاء الحاوية في الساحة والتوقيت البري مراحل مختلفة من رحلة البضاعة.",
+      "paragraphs": [
+        "On Tuesday afternoon, Huda watched a short report that compared two ports. One sentence compared how long ships spent in port. It sounded like a guide to which city would deliver a box sooner, but the comparison measured a different part of the process. The World Bank and S&P Global Market Intelligence use vessel time in port in the Container Port Performance Index. Its methodology accounts for phases around the port call, including arrival-related waiting where applicable and time at berth. A vessel measure can show whether a ship spends more or less time on a call, using consistent event definitions. It cannot say when a particular carton reaches a shop. A fast port call can coexist with a slow delivery inland. The ship may leave while the container sits in a yard, or one shipment may move efficiently while another is still waiting for its next connection. Huda copied the label on the measure before she copied a number.",
+        "Another useful measure was container dwell time, the period a container spends at a terminal. It is worth asking which events define its start and end: an import container may be counted from discharge to gate exit, but a different report can use different definitions or combine different types of traffic. A higher dwell time can make terminal operations more difficult when containers occupy limited ground space. Retrieving a particular box from a closely packed yard may require extra movements, and a shortage of available truck appointments can keep boxes in place after a crane has done its work. Huda pictured the back room of her shop. If repaired lamps stayed on the floor because customers could not collect them, there would be less room for incoming work. The analogy helped her understand why a queue can grow on land while a ship, viewed on the tracking map, is already moving away.",
+        "A berth queue is also a system with limited space. If several ships arrive within a short period, one may have to wait even when another has left the port without problems. A later storm can change the order of arrivals at the next port. Delays can then carry forward through a schedule, rather than staying where they first appeared. This does not make every late box evidence of poor management at the last terminal. It does mean that a diagnosis should follow actual timestamps. Jawad showed Huda two nearly identical updates from different carriers. A note marked in port allowed her to infer that one phase of the journey had begun. It did not give her enough information to infer which phase was slow. To ask a better question, she needed the marker that had changed, its timestamp and the name of the party with the next handover."
+      ]
+    },
+    {
+      "title": "Where the cost goes",
+      "titleAr": "أين تذهب التكلفة؟",
+      "summaryAr": "قد ترفع الاختناقات وقت الرحلة وتكلفتها، لكن أثر التكلفة على سعر القطعة ومتجر التجزئة يعتمد على الحجم والعقود والخيارات المحلية.",
+      "paragraphs": [
+        "During the disruption of 2020 and 2021, UN Trade and Development documented higher container freight rates on many routes. Trade recovered unevenly while port congestion, container imbalances and disruptions to inland logistics reduced the effective ability of the network to move cargo. The period offers an example of several pressures operating together. It does not establish a constant relationship between one extra day and a particular fee, and a particular shop may pay under a contract whose rates were set earlier. A ship, a container and a delivery vehicle can each be scarce for different reasons. A carrier that spends longer completing each round trip may be able to offer fewer trips with the same ships. On land, a container that is still full at its destination cannot immediately return empty to an exporter who needs it. The capacity people thought they had and the capacity available on a given day can diverge.",
+        "At the lamp shop, the supplier listed a delivery charge separately from the price of the goods. In a simplified example, the cost of shipping a carton rose from sixty to ninety riyals. If there were one hundred identical clips in it and Huda allocated all thirty additional riyals across them equally, the extra freight cost would be thirty halalas per clip. Twenty clips in the same example would carry an extra one and a half riyals each. Those figures assume the same increase on each carton, which real freight quotations may not do. The exercise makes the link between a cargo charge and the unit economics visible. It does not predict the retail price. Huda could absorb the difference, change the purchase terms for a future order, adjust the quoted repair price or offer a different service. Customers might limit her ability to raise prices if other shops supplied suitable clips at an old price.",
+        "Price was only one way the delay could reach the customer. Suppose the shop gave a fixed quote before Huda learned that the delivery charge had risen. If she kept that quote, the extra expense would reduce what the shop kept from the job. If a later customer received a new quotation, the higher cost might be reflected there, although the shop would still have to judge what that customer was willing to pay. Delay could also reduce sales without changing a quoted price. A customer who needed a lamp immediately might take it to another repairer because Huda lacked one small part. A rival shop with clips already on the shelf might keep its old prices for a while. Huda underlined two different questions in her notebook. One asked whether a cost had increased. The other asked when that increase or shortage became visible to a customer. Both questions mattered to the shop, but one could not be answered simply by reading a shipping invoice."
+      ]
+    },
+    {
+      "title": "A date the customer can use",
+      "titleAr": "موعد يمكن للعميل الاعتماد عليه",
+      "summaryAr": "تراقب هدى كمية المخزون ومدة إعادة التوريد، ثم تضع موعدًا مشروطًا بنقطة تسليم ذات معنى بدل الاعتماد على وصول السفينة.",
+      "paragraphs": [
+        "Huda bought ninety replacement clips at a time because each model needed its own size. She had thirty of the useful size in stock when she last placed the order. At six clips a day on average, thirty would cover five days of demand. It was a planning estimate and actual repairs did not arrive evenly. Once the delivery window had moved from five days to something between five and eight, the same reserve could run short. A buffer stock can help cover uncertainty, but cash tied up in parts and space on the shelf both have a cost. A carton of the wrong size would give Huda a large inventory without solving the shortage. She wrote a short note for the supplier asking about a smaller order that could be filled locally. She wanted a choice she could use if the main shipment missed a checkpoint, rather than assuming every order should be kept larger all year.",
+        "On Thursday, the customer came in to look at her lamp. Huda pulled out the timeline instead of pointing to the Tuesday pickup she had almost promised. The terminal pickup was booked for Friday, and Huda would send a firm collection time when the carton was on the local truck or a local supplier had confirmed an alternative. It was useful to explain what had happened and what had not yet happened. The customer took a smaller lamp home for the weekend and asked Huda to keep her updated. When the box finally arrived on Saturday, Jawad carried it inside. Driver and customer used the same word that had appeared on Monday, but here there was a box to put on the repair bench. The next time Huda saw a port ranking or a tracking notification, she looked for where its clock started, where it stopped, and whether either point matched the decision in front of her."
+      ]
+    }
+  ],
+  "glosses": [
+    {
+      "term": "was aboard a container vessel",
+      "meaning": "كان على متن سفينة حاويات",
+      "chapter": 0
+    },
+    {
+      "term": "read the line underneath",
+      "meaning": "اقرأ السطر المكتوب أدناه",
+      "chapter": 0
+    },
+    {
+      "term": "get to its berth",
+      "meaning": "يصل إلى مكان رسوّه",
+      "chapter": 0
+    },
+    {
+      "term": "take on",
+      "meaning": "يحمّل على متنه",
+      "chapter": 0
+    },
+    {
+      "term": "shared a container",
+      "meaning": "اشترك مع بضائع أخرى في حاوية",
+      "chapter": 0
+    },
+    {
+      "term": "consolidation warehouse",
+      "meaning": "مستودع لتجميع الشحنات أو فرز الشحنة المجمّعة",
+      "chapter": 0
+    },
+    {
+      "term": "scheduled pickup",
+      "meaning": "موعد الاستلام المجدول",
+      "chapter": 0
+    },
+    {
+      "term": "cargo had to be released",
+      "meaning": "كان لا بد من الإفراج عن البضاعة",
+      "chapter": 0
+    },
+    {
+      "term": "had made the arrival notice sound more complete",
+      "meaning": "أوحى بأن إشعار الوصول يدل على اكتمال مراحل أكثر مما حدث",
+      "chapter": 0
+    },
+    {
+      "term": "vessel time in port",
+      "meaning": "المدة التي تقضيها السفينة في الميناء",
+      "chapter": 1
+    },
+    {
+      "term": "time at berth",
+      "meaning": "الوقت الذي تقضيه السفينة راسية عند الرصيف",
+      "chapter": 1
+    },
+    {
+      "term": "container dwell time",
+      "meaning": "مدة بقاء الحاوية في المحطة",
+      "chapter": 1
+    },
+    {
+      "term": "from discharge to gate exit",
+      "meaning": "من تفريغ الحاوية من السفينة حتى خروجها من بوابة المحطة",
+      "chapter": 1
+    },
+    {
+      "term": "extra movements",
+      "meaning": "عمليات مناولة إضافية",
+      "chapter": 1
+    },
+    {
+      "term": "a berth queue",
+      "meaning": "طابور السفن المنتظرة مكانًا للرسوّ",
+      "chapter": 1
+    },
+    {
+      "term": "carry forward through a schedule",
+      "meaning": "يمتد أثرها إلى مواعيد لاحقة في الجدول",
+      "chapter": 1
+    },
+    {
+      "term": "container imbalances",
+      "meaning": "اختلال توزيع الحاويات بين الأسواق",
+      "chapter": 2
+    },
+    {
+      "term": "round trip",
+      "meaning": "دورة رحلة ذهاب وعودة",
+      "chapter": 2
+    },
+    {
+      "term": "delivery charge",
+      "meaning": "رسوم التوصيل",
+      "chapter": 2
+    },
+    {
+      "term": "allocated all thirty additional riyals",
+      "meaning": "وزّعت الريالات الثلاثين الإضافية كلها",
+      "chapter": 2
+    },
+    {
+      "term": "unit economics",
+      "meaning": "حساب الإيراد والتكلفة على مستوى القطعة الواحدة",
+      "chapter": 2
+    },
+    {
+      "term": "absorb the difference",
+      "meaning": "تتحمل فرق التكلفة دون تمريره إلى العميل",
+      "chapter": 2
+    },
+    {
+      "term": "buffer stock",
+      "meaning": "مخزون احتياطي لمواجهة تقلب الطلب أو تأخر التوريد",
+      "chapter": 3
+    },
+    {
+      "term": "cash tied up in parts",
+      "meaning": "نقد لا يمكن استخدامه الآن لأنه مُستثمَر في قطع الغيار",
+      "chapter": 3
+    },
+    {
+      "term": "could be filled locally",
+      "meaning": "يمكن توفيرها من مورد محلي",
+      "chapter": 3
+    },
+    {
+      "term": "missed a checkpoint",
+      "meaning": "لم تبلغ محطة المتابعة في الموعد",
+      "chapter": 3
+    },
+    {
+      "term": "a firm collection time",
+      "meaning": "موعد استلام مؤكّد",
+      "chapter": 3
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Why could the Monday arrival notice be accurate even though Huda had not received her carton?",
+      "answer": "It recorded a vessel milestone rather than the shop delivery.",
+      "distractors": [
+        "It had recorded a different shipment at Huda’s shop.",
+        "It was waiting for the driver to confirm an earlier local delivery."
+      ],
+      "explanationAr": "كان الإشعار يصف وصول السفينة إلى منطقة الميناء، بينما لا يزال التسليم مرحلة لاحقة."
+    },
+    {
+      "prompt": "Which result could follow a faster port call without shortening the shop’s delivery time?",
+      "answer": "The ship leaves sooner while the container still waits for pickup in the terminal.",
+      "distractors": [
+        "The container leaves the terminal sooner and the driver immediately delivers the carton.",
+        "The shop moves a carton it received earlier to a smaller stockroom."
+      ],
+      "explanationAr": "انتهاء عمل السفينة لا يعني خروج الحاوية. قد يكون التأخير في الانتظار البري."
+    },
+    {
+      "prompt": "Why did the same extra freight charge add a larger amount per clip to the carton of twenty?",
+      "answer": "The fixed additional cost was spread over fewer pieces.",
+      "distractors": [
+        "The clips in the smaller carton must have weighed more.",
+        "The shop sold more of the clips from the carton of twenty."
+      ],
+      "explanationAr": "في المثال، تقسيم 30 ريالًا على 20 قطعة يعطي زيادة أكبر لكل قطعة من تقسيم المبلغ على 100."
+    },
+    {
+      "prompt": "What was the main reason for checking whether a local supplier could fill a small order?",
+      "answer": "It gave the shop a backup for a delay without increasing every order throughout the year.",
+      "distractors": [
+        "It made the ship’s time at berth shorter.",
+        "It ensured the shop could buy an equal number of every clip size."
+      ],
+      "explanationAr": "كان الخيار المحلي وسيلة لمواجهة التأخير عند الحاجة دون تجميد مبلغ أكبر في المخزون دائمًا."
+    },
+    {
+      "prompt": "What is Huda’s strongest reason for waiting before offering a firm pickup date?",
+      "answer": "The tracking information must confirm a milestone that reflects final delivery to the shop.",
+      "distractors": [
+        "Vessel departure is the only tracking event that can ever be verified.",
+        "She plans to replace all the lamps rather than waiting for the clips."
+      ],
+      "explanationAr": "اختارت نقطة قريبة من التسليم الفعلي لأنها تتعلق بالموعد الذي يمكن للعميل استخدامه."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "A container ship saves a full day at its berth, but the container leaves the terminal on the same date as before. Give one plausible explanation and name the timestamps you would compare.",
+      "model": "The vessel might finish its call earlier while the container waits for the same truck appointment. I would compare vessel milestones, the discharge timestamp and the terminal gate exit."
+    },
+    {
+      "prompt": "A store has 36 pieces in usable stock and demand averages 4 pieces per day. How many days does that cover at the expected rate? What uncertainty should the store add to its plan?",
+      "model": "It covers nine days at that average. Real demand or delivery times may be higher than expected, so an extra margin or an alternative supplier could matter."
+    }
+  ],
+  "listening": {
+    "chapter": 0,
+    "prompt": "Listen to Jawad’s three-column timeline. Identify the ship-arrival day, the unloading day and the day on which Huda actually got the carton.",
+    "promptAr": "استمع إلى جدول جواد ذي الأعمدة الثلاثة. حدّد يوم وصول السفينة ويوم التفريغ واليوم الذي استلمت فيه هدى الصندوق."
+  },
+  "speaking": [
+    "Explain to a customer why “arrived at port” and “ready to collect” are both useful but describe different events.",
+    "You own a small repair shop. Describe two ways to deal with uncertain deliveries, and give a cost or drawback of each."
+  ],
+  "summary": {
+    "prompt": "In 130–165 words, explain how an apparently successful port call can coexist with a late shop delivery. Connect one measurement problem with one financial or stock decision.",
+    "checklist": [
+      "Distinguish vessel time, container dwell and the shop’s delivery date.",
+      "Use one accurate fact or calculation from Huda’s experience.",
+      "Explain one trade-off between availability and cash or storage costs."
+    ]
+  }
+}

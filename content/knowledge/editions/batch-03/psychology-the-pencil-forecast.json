@@ -1,0 +1,235 @@
+{
+  "id": "kl-the-pencil-forecast",
+  "category": "psychology",
+  "title": "The Pencil Forecast",
+  "titleAr": "التوقّع المكتوب بالرصاص",
+  "description": "A school weather club learns why being sure and being right are two different things, and how to find out when they match.",
+  "descriptionAr": "يتعلّم نادٍ مدرسي للطقس الفرق بين الثقة وصحّة الإجابة، وكيف يختبر تطابقهما.",
+  "level": "B1",
+  "kind": "article",
+  "sources": [
+    {
+      "label": "Lichtenstein and Fischhoff (1977), Do those who know more also know more about how much they know?",
+      "url": "https://doi.org/10.1016/0030-5073(77)90001-0"
+    },
+    {
+      "label": "Brier (1950), Verification of forecasts expressed in terms of probability, Monthly Weather Review",
+      "url": "https://doi.org/10.1175/1520-0493%281950%29078%3C0001%3AVOFEIT%3E2.0.CO%3B2"
+    },
+    {
+      "label": "NOAA National Weather Service, Probability of Precipitation glossary",
+      "url": "https://forecast.weather.gov/glossary.php?word=probability+of+precipitation"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "The dry window",
+      "titleAr": "النافذة الجافة",
+      "summaryAr": "تبدأ قصة نادٍ خيالي للطقس بسؤال: هل يوم واحد بلا مطر يكفي للحكم على توقّع احتمالي؟",
+      "paragraphs": [
+        "The weather club had an old pencil tied to a notebook with string. Every Thursday, someone used it to write whether they thought rain would fall in the school yard before four. On the first page Noor had drawn clouds around the date. She had also written “eighty percent” beside her guess. By the end of the afternoon, she could see the yard clearly from the window. It had stayed dry. Her friend Daniel held up the notebook and said, “Look. That number was wrong.”",
+        "Noor did not know how to answer at first. She had expected rain more than she had expected a dry afternoon. Still, eighty percent had left some room for a dry result. A person who says rain is certain makes a different claim from a person who gives rain a high chance. The dry yard went against Noor’s most likely outcome. Could it show that she should never have written such a high number? That would depend on more than this one afternoon.",
+        "Noor and Daniel are fictional. Their question reflects a real problem in measuring judgments made under uncertainty. When an event has a chance of happening, two different things can be checked. You can record what happened this time, and you can compare a large set of similar predictions with the outcomes. The first check supplies the material for the second. A single dry result is still useful information, even when it cannot show whether a group of eighty percent predictions was too high."
+      ]
+    },
+    {
+      "title": "The question on the page",
+      "titleAr": "السؤال المكتوب على الصفحة",
+      "summaryAr": "تحدّد القصة ما ينبغي تثبيته قبل المقارنة: الموقع والوقت وما سيُحسب مطرًا. تبقى الأرقام الأصلية في السجل حتى بعد ظهور النتيجة.",
+      "paragraphs": [
+        "Before the club could compare forecasts, it had to agree on the event. Daniel once marked rain because he saw wet cars on a road across town. Noor marked no rain because she had watched the school yard. They could both be describing what they saw. They were answering different questions. In its glossary, the United States National Weather Service defines a chance of precipitation for a location and a time period. Those two details make it possible to compare a claim with a particular result.",
+        "For their own exercise, the club decided to use one rain gauge in the yard. A reading at or above a small agreed mark during the club’s stated hours counted as rain. If the gauge was broken, they would leave that day out and give the reason. If the morning had been rainy but the stated hours stayed dry, the answer for their afternoon was still dry. They wrote the question at the top of each page because they wanted to keep the same rules after seeing the weather. Changing the rule could make yesterday’s prediction look better without improving it.",
+        "On a day with a forty percent chance, the club might still decide to move equipment indoors. A forecast and a decision answer different questions. The forecast says how likely rain is in a particular place and during certain hours. The decision also depends on what rain would cost and how easy it is to move the equipment. The same forecast might leave a football team outside but send a borrowed camera into a dry room. Bringing the camera indoors does not change the prediction to one hundred percent. It means the team was willing to take a small action to avoid a larger loss. In the notebook, the students kept those decisions apart from the forecast numbers.",
+        "The notebook had four columns: the date, the prediction, the reason, and the result. Noor liked the reason column because it gave her something to learn from later. She could record that the sky had been dark or that an earlier report expected rain. However, it was the original number that went into the comparison. The pencil was useful when she made a spelling error. It was less useful when she wanted to turn an eight into a six after the gauge had been checked."
+      ]
+    },
+    {
+      "title": "Ten chances at eighty percent",
+      "titleAr": "عشر فرص عند ثمانين في المئة",
+      "summaryAr": "في المثال، أمطرت في ثمانية أيام من عشر توقّعات عند ٨٠٪، وفي يومين من عشر توقّعات عند ٣٠٪؛ والمجموعات الصغيرة تعطي فكرة أولى فقط.",
+      "paragraphs": [
+        "At the end of a fictional round of the exercise, Daniel picked out ten days on which the club had given rain an eighty percent chance. On eight of them, the gauge reached the mark. On two of them, it did not. Eight out of ten is eighty percent, so on those ten days the group’s predictions and results matched well. The two dry days were part of that result. If Daniel had removed each dry day because it felt like a failure, he could no longer have checked whether eighty percent was a reasonable figure.",
+        "On ten other days, the club had written thirty percent. It rained on only two. Here the number expected over many such days would be three out of ten, while the number observed was two out of ten. The small set was a little below the stated chance. Noor was careful: one more rainy afternoon in that group would have made the two numbers match. A small set can change shape quickly, so it gives a first look rather than a final answer. They also decided to group forecasts from the same part of the year when they could. Comparing fairly is harder if a change in the seasons gives the club a very different set of days.",
+        "Weather researchers have long worked on formal ways to check probability forecasts. In 1950 Glenn Brier proposed a score that compares the stated probabilities with the observed results. The school club’s little comparison table is not a calculation of his score. What the two approaches have in common is the decision to keep the numbers. Turning every forecast into only “rain” or “dry” would throw away information. A forecast of fifty-one percent and a forecast of ninety-nine percent both put rain first, but a dry result should give us more reason to question the much stronger prediction."
+      ]
+    },
+    {
+      "title": "Guessing an answer in class",
+      "titleAr": "تقدير الثقة في إجابة دراسية",
+      "summaryAr": "تنتقل الفكرة من الطقس إلى الإجابات الدراسية. فرقٌ بين معايرة الثقة ومدى القدرة على تمييز الأسئلة السهلة من الصعبة.",
+      "paragraphs": [
+        "The club wanted to know if the same idea applied to a quiz. Imagine Noor answers ten vocabulary questions and writes how sure she is after each answer but before seeing the key. She might say fifty percent when choosing between two words, or ninety percent when a meaning is clear to her. If she gives ninety percent on a large set of answers and is right on about nine out of ten, that group is well calibrated. Her confidence and her accuracy match fairly well at that level.",
+        "Sarah Lichtenstein and Baruch Fischhoff studied how people judge the chance that their answers are correct. They separated calibration from another part of performance called resolution. Calibration asks whether the confidence number fits the share of correct answers. Resolution asks whether people give higher chances to answers that are more likely to be correct. Someone who always writes sixty percent might match their overall score of six out of ten, but they have given no clue about which questions they knew better. The two kinds of information are related, but they answer different questions.",
+        "In class, Noor found that confidence had a practical use. When she used “probably” because she was unsure about a word, she also marked what she needed to check. A very confident wrong answer became interesting too. It might show where she had learned the wrong meaning or applied a rule to a new situation badly. She could compare the sentence with examples after the quiz. The chance number did not tell her what the right answer was. It changed which mistakes she wanted to understand first."
+      ]
+    },
+    {
+      "title": "A record you can learn from",
+      "titleAr": "سجلّ يمكنك التعلّم منه",
+      "summaryAr": "تنتهي القصة بتسجيل الأحكام قبل ظهور النتائج ومراجعة الأنماط، دون تحميل نسبة واحدة معنى أكبر من حجم العينة.",
+      "paragraphs": [
+        "On their last meeting before the school break, Daniel asked Noor what she would do with the very first page. She copied it onto a larger sheet that held the whole round of forecasts and left the dry result exactly where it was. All the club could say about that day was that their higher-chance outcome had not happened. The full page gave them a better question: did they have a habit of giving strong numbers to days on which rain rarely came? They needed more pages to answer it.",
+        "You can try a similar exercise while reading. Choose a short question and write your answer with a rough chance of being right. Do this before reading the feedback. Later, gather the answers in a few useful groups, such as unsure, fairly sure, and very sure. Compare what was right within each group, rather than changing every earlier number in light of what you now know. You might find that your strongest judgments are usually solid but fail in one type of question. That pattern can give you a reason to change how you practise.",
+        "There is no need to produce a perfect percentage for a short classroom exercise. Five very sure answers are too few to say much about how your confidence normally works. Reasonable comparisons also depend on what counts as an answer and how the questions were chosen. A record of short grammar questions may say little about confidence in a long reading passage. A useful goal is simply to make the judgment visible before the outcome. The pencil helped Noor keep an honest record of changing weather and changing minds. That was a better use for it than making yesterday look right."
+      ]
+    }
+  ],
+  "glosses": [
+    {
+      "term": "tied to a notebook",
+      "meaning": "مربوط بدفتر التسجيل بخيط",
+      "chapter": 0
+    },
+    {
+      "term": "left some room for a dry result",
+      "meaning": "ترك احتمالًا لبقاء المكان جافًا",
+      "chapter": 0
+    },
+    {
+      "term": "most likely outcome",
+      "meaning": "النتيجة التي منحها أعلى احتمال",
+      "chapter": 0
+    },
+    {
+      "term": "under uncertainty",
+      "meaning": "في حالة لا يمكن الجزم فيها بالنتيجة مسبقًا",
+      "chapter": 0
+    },
+    {
+      "term": "one rain gauge",
+      "meaning": "مقياس كمية المطر المتساقط",
+      "chapter": 1
+    },
+    {
+      "term": "at or above",
+      "meaning": "مساوية للحد المتفق عليه أو أعلى منه",
+      "chapter": 1
+    },
+    {
+      "term": "leave that day out",
+      "meaning": "استبعاد ذلك اليوم من المقارنة",
+      "chapter": 1
+    },
+    {
+      "term": "went into the comparison",
+      "meaning": "أُدرج فعليًا في بيانات المقارنة",
+      "chapter": 1
+    },
+    {
+      "term": "picked out ten days",
+      "meaning": "فرز عشرة أيام لها التوقّع نفسه",
+      "chapter": 2
+    },
+    {
+      "term": "the number observed",
+      "meaning": "عدد الأيام الممطرة فعليًا في العينة",
+      "chapter": 2
+    },
+    {
+      "term": "check probability forecasts",
+      "meaning": "تقويم مدى ملاءمة التوقّعات الاحتمالية للنتائج",
+      "chapter": 2
+    },
+    {
+      "term": "throw away information",
+      "meaning": "يفقد معلومات مفيدة عند اختزال النتائج",
+      "chapter": 2
+    },
+    {
+      "term": "before seeing the key",
+      "meaning": "قبل الاطلاع على مفتاح الإجابة",
+      "chapter": 3
+    },
+    {
+      "term": "well calibrated",
+      "meaning": "تتوافق فيه درجات الثقة مع نسبة الإجابات الصحيحة",
+      "chapter": 3
+    },
+    {
+      "term": "share of correct answers",
+      "meaning": "نسبة الإجابات الصحيحة من الإجمالي",
+      "chapter": 3
+    },
+    {
+      "term": "fits the share",
+      "meaning": "تلائم النسبة المحسوبة",
+      "chapter": 3
+    },
+    {
+      "term": "left the dry result exactly where it was",
+      "meaning": "أبقى تسجيل اليوم الجاف دون تغيير",
+      "chapter": 4
+    },
+    {
+      "term": "in light of what you now know",
+      "meaning": "بعد معرفة النتيجة الآن وبناءً عليها",
+      "chapter": 4
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Why does one dry afternoon not show that an eighty percent forecast was poorly calibrated?",
+      "answer": "A dry afternoon is possible even when rain has a high chance.",
+      "distractors": [
+        "The club meant the amount of rain when it wrote eighty percent.",
+        "A forecast can be judged only when the most likely outcome happens."
+      ],
+      "explanationAr": "نسبة ٨٠٪ لا تستبعد النتيجة الجافة، ومعايرة الاحتمال تتطلب مجموعة من التوقعات القابلة للمقارنة."
+    },
+    {
+      "prompt": "Why does the club define the place and hours before recording each result?",
+      "answer": "People must agree on which event counts as the result of that forecast.",
+      "distractors": [
+        "A stated time range removes uncertainty about the likelihood of rain.",
+        "The rain gauge produces the same result in every part of town."
+      ],
+      "explanationAr": "تحديد المكان والزمن يمنع مقارنة التوقّع بحدث مختلف عنه."
+    },
+    {
+      "prompt": "What can Noor conclude from two rainy days in ten thirty percent forecasts?",
+      "answer": "The observed share was below thirty percent in this small group.",
+      "distractors": [
+        "The correct number for her next forecast must be twenty percent.",
+        "The forecasts were well calibrated at thirty percent because rain was possible."
+      ],
+      "explanationAr": "النسبة الفعلية في العينة ٢٠٪. صغرها لا يسمح باشتقاق احتمال محدد للتوقّع التالي."
+    },
+    {
+      "prompt": "A student gives the same sixty percent chance to each answer and scores six out of ten. What is missing from that record?",
+      "answer": "The confidence numbers do not distinguish the answers the student knew better.",
+      "distractors": [
+        "The overall confidence and overall score cannot be compared.",
+        "The student has shown that a high chance always produces a right answer."
+      ],
+      "explanationAr": "متوسط الثقة يوافق الدقة الإجمالية، لكن ثقة الطالب لا تميّز سؤالًا من آخر، فلا تساعد في قياس التمييز."
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "Make a rain forecast question that defines one place, one time range, and what will count as rain.",
+      "model": "Will the gauge in the school yard record at least one millimetre between twelve and four this afternoon? I would write the probability before looking at the gauge."
+    },
+    {
+      "prompt": "Why is a very confident wrong answer worth revisiting? Give one possible explanation and one way to check it.",
+      "model": "I may have learned the wrong meaning of the word. I can compare the original sentence with two clear examples and see what meaning fits them."
+    }
+  ],
+  "listening": {
+    "chapter": 2,
+    "prompt": "Listen without the text. Find the two prediction levels and the number of rainy afternoons in each group. Why was Noor careful about the second group?",
+    "promptAr": "استمع دون قراءة. حدّد مستويي الاحتمال وعدد الأيام الممطرة في كل مجموعة. لماذا تحفّظت نور على استنتاجها من المجموعة الثانية؟",
+    "model": "كانت المجموعة الأولى عند ٨٠٪ وقد أمطرت في ثمانية أيام من عشرة. والثانية عند ٣٠٪ وقد أمطرت في يومين من عشرة. كانت نور حذرة لأن يومًا ممطرًا واحدًا إضافيًا كان سيغيّر النتيجة بما يكفي لتوافق التوقّع في تلك العينة الصغيرة."
+  },
+  "speaking": [
+    "Your friend says that a forecast failed because it did not rain once after a high-chance prediction. Explain what you would check next.",
+    "Tell a partner which two types of mistakes you would review in your next English quiz. How can confidence change your choice?"
+  ],
+  "summary": {
+    "prompt": "Write a 90–120 word summary of what Noor learned from the forecast notebook. Include one example of a fair comparison and one warning about small groups.",
+    "checklist": [
+      "Explain why one event cannot measure calibration.",
+      "Say what information is written before the outcome and what is recorded after it.",
+      "Distinguish the agreement of the numbers from knowing which individual judgments were better."
+    ]
+  }
+}
