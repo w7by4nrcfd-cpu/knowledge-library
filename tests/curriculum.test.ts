@@ -3,7 +3,7 @@ import {test} from 'node:test';
 import {statSync} from 'node:fs';
 import {lessons,questions,questionById,units,vocabulary} from '../content/curriculum';
 import {levels} from '../content/types';
-import {chooseExam,skills,type ExamMode} from '../lib/learning';
+import {chooseExam,skills,type ActiveExamMode} from '../lib/learning';
 
 test('requested curriculum counts, no duplicate headwords, IDs or question stems',()=>{
   assert.ok(lessons.length>=60);
@@ -68,14 +68,14 @@ test('original productive prompts and prerecorded listening assets for every uni
 });
 
 test('exam forms have duration-appropriate content, skill coverage and rotating forms',()=>{
-  const expect:Record<ExamMode,number>={placement:8,step:30,ielts:16,promotion:20,comprehensive:24};
+  const expect:Record<ActiveExamMode,number>={placement:8,promotion:20,comprehensive:24};
   for(const level of levels) for(const [name,size] of Object.entries(expect)) {
-    const mode=name as ExamMode;
+    const mode=name as ActiveExamMode;
     const form=chooseExam(mode,level);
     assert.equal(form.length,size);
     assert.equal(new Set(form.map(x=>x.id)).size,size);
     assert.ok(form.every(x=>x.level===level));
     assert.notDeepEqual(form.map(x=>x.id),chooseExam(mode,level,1).map(x=>x.id));
-    assert.ok((mode==='ielts'?['reading','listening']:skills).every(skill=>form.some(x=>x.skill===skill)));
+    assert.ok(skills.every(skill=>form.some(x=>x.skill===skill)));
   }
 });

@@ -1,14 +1,15 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
-import {Check,Clock3,FileCheck,Flag,GraduationCap,X} from 'lucide-react';
+import {BookOpen,Check,Clock3,FileCheck,Flag,GraduationCap,X} from 'lucide-react';
 import {questionById} from '../content/curriculum';
+import {stepSummaries} from '../content/step-summaries';
 import {levels,type Level} from '../content/types';
-import {chooseExam,examScore,nextLevel,placementDecision,practicalUnits,promote,skills,type ExamMode,type NewEntry,type Progress,type Result} from '../lib/learning';
+import {chooseExam,examScore,nextLevel,placementDecision,practicalUnits,promote,skills,type ActiveExamMode,type ExamMode,type NewEntry,type Progress,type Result} from '../lib/learning';
 import {countWords} from '../lib/writing';
 import {Checklist,Voice} from './productive';
 import {Context,Options,type Translate} from './quiz';
 
-const durations={placement:0,step:40,ielts:50,promotion:45,comprehensive:35};
+const durations={placement:0,promotion:45,comprehensive:35};
 export function examLabel(mode:ExamMode,t:Translate) {
   return ({
     placement:t('تحديد المستوى','Placement test'),step:t('تدريب STEP','STEP practice'),ielts:t('تدريب IELTS Academic','IELTS Academic practice'),
@@ -16,7 +17,7 @@ export function examLabel(mode:ExamMode,t:Translate) {
   })[mode];
 }
 
-export function Exam({mode,level,variant,t,add,exit}:{mode:ExamMode;level:Level;variant:number;t:Translate;add:(e:NewEntry)=>void;exit:()=>void}) {
+export function Exam({mode,level,variant,t,add,exit}:{mode:ActiveExamMode;level:Level;variant:number;t:Translate;add:(e:NewEntry)=>void;exit:()=>void}) {
   const [tier,setTier]=useState(mode==='placement'?0:levels.indexOf(level));
   const actual=levels[tier];
   const [picks,setPicks]=useState<Record<string,number>>({});
@@ -35,7 +36,7 @@ export function Exam({mode,level,variant,t,add,exit}:{mode:ExamMode;level:Level;
   const full=items.every(item=>picks[item.id]!==undefined);
   const minutes=durations[mode];
   const remaining=Math.max(0,minutes*60-Math.floor((now-started)/1000));
-  const production=mode==='promotion'||mode==='ielts';
+  const production=mode==='promotion';
   const chosenUnits=practicalUnits(actual);
   const practiceUnit=chosenUnits[variant%chosenUnits.length];
   const productive=countWords(text)>=25&&countWords(speech)>=12&&writingChecks.filter(Boolean).length===3&&speakingChecks.filter(Boolean).length===3;
@@ -119,12 +120,10 @@ export function Exam({mode,level,variant,t,add,exit}:{mode:ExamMode;level:Level;
   </section>;
 }
 
-export function ExamMenu({progress,level,t,open}:{progress:Progress;level:Level;t:Translate;open:(mode:ExamMode,level:Level)=>void}) {
+export function ExamMenu({progress,level,t,open}:{progress:Progress;level:Level;t:Translate;open:(mode:ActiveExamMode,level:Level)=>void}) {
   const target=nextLevel(progress.ceFR);
-  const modes:[ExamMode,string,string][]=[
+  const modes:[ActiveExamMode,string,string][]=[
     ['comprehensive','24 سؤالًا في القواعد والمفردات والقراءة والاستماع.','24 questions across grammar, vocabulary, reading and listening.'],
-    ['step','30 سؤالًا في القراءة والاستماع والتراكيب والمفردات بتوقيت تدريبي.','30 timed questions across reading, listening, structures and vocabulary.'],
-    ['ielts','تدريب مختصر على القراءة والاستماع مع مهمة كتابة ومحادثة.','Short-form reading and listening practice with a writing and speaking task.'],
     ['promotion',target?`20 سؤالًا على مستوى ${target} مع مراجعة ذاتية للكتابة والمحادثة.`:'اكتمل المسار اللغوي في هذه النسخة.',
       target?`20 questions at ${target}, with writing and speaking self-review.`:'You have reached the final track in this edition.'],
   ];
@@ -136,6 +135,11 @@ export function ExamMenu({progress,level,t,open}:{progress:Progress;level:Level;
           <button className="btn secondary" disabled={mode==='promotion'&&!target} onClick={()=>open(mode,mode==='promotion'?target!:level)}>{t('ابدأ الاختبار','Start test')}</button></div>
       </section>)}
     </div>
+    <section className="panel step-summaries"><div className="button-row"><span className="icon-bubble"><BookOpen/></span><h2>{t('ملخصات STEP','STEP summaries')}</h2></div>
+      {stepSummaries.length?stepSummaries.map(s=><details key={s.id} className="model"><summary dir="auto">{s.title}{s.topic&&<span className="tag">{s.topic}</span>}</summary>
+        <div className="passage" dir="auto" style={{whiteSpace:'pre-line'}}>{s.body}</div></details>):
+        <p className="muted">{t('ستُضاف ملخصات STEP هنا قريبًا.','STEP summaries will be added here soon.')}</p>}
+    </section>
     <section className="panel"><h2>{t('نتائج الاختبارات','Assessment history')}</h2>
       {progress.exams.length?<div className="history">{[...progress.exams].reverse().map(event=><div className="spread" key={event.id}>
         <div className="button-row"><Check size={17}/><strong>{examLabel(event.result.mode,t)}</strong><span className="tag">{event.result.level}</span></div>

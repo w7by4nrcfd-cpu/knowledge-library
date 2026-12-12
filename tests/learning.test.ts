@@ -2,14 +2,14 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {lessons,questionById,questions,practiceQuestions,vocabulary} from '../content/curriculum';
 import type {Level} from '../content/types';
-import {adaptive,chooseExam,derive,dueWords,examScore,merge,placementDecision,promote,rank,todayKey,type Entry,type History,type NewEntry,type Result} from '../lib/learning';
+import {adaptive,chooseExam,derive,dueWords,examScore,merge,placementDecision,promote,rank,todayKey,type ActiveExamMode,type Entry,type History,type NewEntry,type Result} from '../lib/learning';
 import {historyKey,pack,unpack,validEntry} from '../lib/persistence';
 import {countWords,reviewWriting} from '../lib/writing';
 
 const now=new Date(2026,11,8,12).getTime();
 let serial=0;
 const entry=(data:NewEntry,at=now):Entry=>({...data,at,id:'event-'+(++serial)} as Entry);
-const fact=(level:Level,mode:Result['mode']='promotion'):Result=>{
+const fact=(level:Level,mode:ActiveExamMode='promotion'):Result=>{
   const items=chooseExam(mode,level);
   return {mode,level,ids:items.map(x=>x.id),picks:items.map(x=>x.answer),productive:true,minutes:20};
 };
@@ -97,11 +97,11 @@ test('placement score is progressively determined with two questions per skill',
 });
 
 test('exam answers enter the skill ledger and missed items remain in the queue',()=>{
-  const result=fact('B1','step');
+  const result=fact('B1','comprehensive');
   result.picks[0]=-1;
   result.picks[1]=(questionById[result.ids[1]].answer+1)%3;
   const progress=derive([entry({kind:'exam',result})],now);
-  assert.equal(progress.attempts,29);assert.equal(progress.correct,28);
+  assert.equal(progress.attempts,23);assert.equal(progress.correct,22);
   assert.deepEqual(progress.mistakes,[result.ids[1]]);
 });
 
