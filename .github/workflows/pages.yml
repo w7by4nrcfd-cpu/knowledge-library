@@ -1,0 +1,58 @@
+name: Knowledge Library
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: pages
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack original V6 files once
+        run: |
+          if test -f source.partaa; then
+            cat source.parta? > "$RUNNER_TEMP/site.tar.gz"
+            echo "60726686e1b258a12a62bb0e7214c8e184babc8bd78321e098e47a2107ed1fc0  $RUNNER_TEMP/site.tar.gz" | sha256sum -c -
+            tar xzf "$RUNNER_TEMP/site.tar.gz"
+            git rm source.parta?
+            git add -f -- . ':!.github'
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Restore verified Knowledge Library V6 source and media'
+            git push origin HEAD:main
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+        id: source
+    outputs:
+      sha: ${{ steps.source.outputs.sha }}
+  build:
+    needs: import
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.import.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: github-pages
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/deploy-pages@v4
