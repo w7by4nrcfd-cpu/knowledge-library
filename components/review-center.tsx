@@ -56,14 +56,16 @@ export function ReviewCenter({progress,t,add,source,back}:{progress:Progress;t:T
     onAnswer={(question,pick)=>add({kind:'mistake-review',q:attempt.original,variant:question.id,pick})} onExit={()=>setAttempt(undefined)}/>;
   if(queue.length)return <section className="panel flash-panel">
     <div className="spread"><h2>{t('جلسة المراجعة','Review session')}</h2><button className="btn text-button" onClick={()=>setQueue([])}>{t('العودة للمراجعة','Back to review')}</button></div>
-    {card?<><p className="muted small"><bdi>{index+1} / {queue.length}</bdi></p>
+    {card?<><div className="flash-progress"><div className="quiz-progress" role="progressbar" aria-label={t('تقدّم الجلسة','Session progress')}
+        aria-valuemin={0} aria-valuemax={queue.length} aria-valuenow={index}><span style={{width:index*100/queue.length+'%'}}/></div>
+      <bdi className="flash-count">{index+1} / {queue.length}</bdi></div>
       <button type="button" className="flashcard" aria-expanded={revealed} onClick={()=>setRevealed(!revealed)}>
         <strong lang="en" dir="ltr">{card.term}</strong>
         {revealed?<span dir="rtl" lang="ar">{card.meaning}</span>:<span>{t('استرجع المعنى ثم اضغط لإظهاره','Recall the meaning, then tap to reveal')}</span>}
         {card.example&&<small dir="ltr" lang="en">{card.example}</small>}
       </button>
-      {revealed&&<div className="button-row"><button className="btn secondary" onClick={()=>rate(false)}>{t('أعدها قريبًا','Review soon')}</button>
-        <button className="btn primary" onClick={()=>rate(true)}>{t('استرجعت المعنى','I recalled it')}</button></div>}
+      {revealed&&<div className="rate-row"><button className="rate-btn rate-again" onClick={()=>rate(false)}>{t('أعدها قريبًا','Review soon')}</button>
+        <button className="rate-btn rate-good" onClick={()=>rate(true)}>{t('استرجعت المعنى','I recalled it')}</button></div>}
     </>:<div className="empty"><Check/><p>{t('انتهت الجلسة. ستظهر الكلمات مجددًا عند حلول موعدها.','Session complete. Words return when they are due.')}</p>
       <button className="btn primary" onClick={()=>setQueue([])}>{t('تم','Done')}</button></div>}
   </section>;
