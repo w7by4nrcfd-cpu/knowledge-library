@@ -4,7 +4,7 @@ import {BookOpenText,Check,Clock3,FileCheck,PenLine,RotateCcw,X} from 'lucide-re
 import type {Translate} from './quiz';
 
 type Kind='grammar'|'reading';
-type Item={id:string;q:string;options:string[];answer:number;topic?:string|null;passage?:string|null;recalled?:boolean};
+type Item={id:string;q:string;options:string[];answer:number;topic?:string|null;passage?:string|null;recalled?:boolean;solved?:boolean};
 type ModelInfo={model:number;count:number};
 type Index={grammar:ModelInfo[];reading:ModelInfo[]};
 type Score={best:number;last:number;at:number};
@@ -122,7 +122,8 @@ function StepTest({kind,model,mode,t,exit}:{kind:Kind;model:number;mode:Mode;t:T
           const pick=picks[item.id];const ok=pick===item.answer;
           return <li key={item.id} className={'panel '+(ok?'is-right':'is-wrong')}>
             <div className="step-review-head"><span className="step-q-num"><bdi>{i+1}</bdi></span>{ok?<Check size={18}/>:<X size={18}/>}
-              {item.topic&&<span className="tag">{item.topic}</span>}</div>
+              {item.topic&&<span className="tag">{item.topic}</span>}
+              {item.solved&&<span className="tag" title={t('الملف لا يحدد إجابة لهذا السؤال، فاستُنتجت من القطعة.','The source marks no answer; it was worked out from the passage.')}>{t('إجابة مستنتجة من القطعة','Answer worked out from the passage')}</span>}</div>
             <p className="step-question" dir="ltr" lang="en">{item.q}</p>
             <p className="step-answer-line wrong-line" hidden={ok}><span>{t('إجابتك','Your answer')}</span><bdi dir="ltr">{pick===undefined?t('لم تُجب','Unanswered'):item.options[pick]}</bdi></p>
             <p className="step-answer-line right-line"><span>{t('الصحيحة','Correct')}</span><bdi dir="ltr">{item.options[item.answer]}</bdi></p>
