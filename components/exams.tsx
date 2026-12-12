@@ -3,6 +3,7 @@ import {useEffect,useRef,useState} from 'react';
 import {BookOpen,Check,Clock3,FileCheck,Flag,GraduationCap,X} from 'lucide-react';
 import {questionById} from '../content/curriculum';
 import {stepSummaries} from '../content/step-summaries';
+import {StepCenter} from './step';
 import {levels,type Level} from '../content/types';
 import {chooseExam,examScore,nextLevel,placementDecision,practicalUnits,promote,skills,type ActiveExamMode,type ExamMode,type NewEntry,type Progress,type Result} from '../lib/learning';
 import {countWords} from '../lib/writing';
@@ -127,7 +128,10 @@ export function ExamMenu({progress,level,t,open}:{progress:Progress;level:Level;
     ['promotion',target?`20 سؤالًا على مستوى ${target} مع مراجعة ذاتية للكتابة والمحادثة.`:'اكتمل المسار اللغوي في هذه النسخة.',
       target?`20 questions at ${target}, with writing and speaking self-review.`:'You have reached the final track in this edition.'],
   ];
+  const [stepActive,setStepActive]=useState(false);
   return <>
+    <StepCenter t={t} onActive={setStepActive}/>
+    {!stepActive&&<>
     <div className="item-grid">
       {modes.map(([mode,ar,en])=><section className="panel exam-tile" key={mode}><span className="icon-bubble">{mode==='promotion'?<GraduationCap/>:<Flag/>}</span>
         <h3>{examLabel(mode,t)}</h3><p className="muted">{t(ar,en)}</p>
@@ -135,16 +139,16 @@ export function ExamMenu({progress,level,t,open}:{progress:Progress;level:Level;
           <button className="btn secondary" disabled={mode==='promotion'&&!target} onClick={()=>open(mode,mode==='promotion'?target!:level)}>{t('ابدأ الاختبار','Start test')}</button></div>
       </section>)}
     </div>
-    <section className="panel step-summaries"><div className="button-row"><span className="icon-bubble"><BookOpen/></span><h2>{t('ملخصات STEP','STEP summaries')}</h2></div>
-      {stepSummaries.length?stepSummaries.map(s=><details key={s.id} className="model"><summary dir="auto">{s.title}{s.topic&&<span className="tag">{s.topic}</span>}</summary>
-        <div className="passage" dir="auto" style={{whiteSpace:'pre-line'}}>{s.body}</div></details>):
-        <p className="muted">{t('ستُضاف ملخصات STEP هنا قريبًا.','STEP summaries will be added here soon.')}</p>}
-    </section>
+    {stepSummaries.length>0&&<section className="panel step-summaries"><div className="button-row"><span className="icon-bubble"><BookOpen/></span><h2>{t('ملخصات STEP','STEP summaries')}</h2></div>
+      {stepSummaries.map(s=><details key={s.id} className="model"><summary dir="auto">{s.title}{s.topic&&<span className="tag">{s.topic}</span>}</summary>
+        <div className="passage" dir="auto" style={{whiteSpace:'pre-line'}}>{s.body}</div></details>)}
+    </section>}
     <section className="panel"><h2>{t('نتائج الاختبارات','Assessment history')}</h2>
       {progress.exams.length?<div className="history">{[...progress.exams].reverse().map(event=><div className="spread" key={event.id}>
         <div className="button-row"><Check size={17}/><strong>{examLabel(event.result.mode,t)}</strong><span className="tag">{event.result.level}</span></div>
         <span dir="ltr">{examScore(event.result).percent}%</span>
       </div>)}</div>:<p className="muted">{t('ستظهر هنا نتائج الاختبارات بعد تسليمها.','Submitted assessment results will appear here.')}</p>}
     </section>
+  </>}
   </>;
 }

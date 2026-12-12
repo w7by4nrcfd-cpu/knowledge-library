@@ -633,3 +633,48 @@ body { font-family:var(--font-ui); background:var(--bg); }
 .home-shelf-row { align-items:start; }
 .reader-title [lang=en],.journey-header [lang=en] { font-family:var(--font-read); }
 [data-theme=dark] .bottom-nav { border:1px solid #ffffff1a; }
+
+/* STEP practice tests */
+.step-center { display:grid; gap:14px; }
+.step-head { display:flex; gap:12px; align-items:flex-start; }
+.step-head h2 { font-size:1.2rem; }
+.step-controls { display:flex; flex-wrap:wrap; gap:8px; }
+.step-controls .segment button { display:flex; align-items:center; gap:5px; min-height:40px; padding-inline:13px; }
+.step-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:9px; }
+.step-model { position:relative; display:flex; align-items:center; gap:10px; min-height:62px; padding:10px 12px; border:1px solid var(--border); border-radius:16px; background:var(--soft); color:var(--ink); text-align:start; transition:border-color .18s,transform .18s,background .18s; }
+.step-model:hover { border-color:var(--accent); background:var(--surface); transform:translateY(-1px); }
+.step-model-num { display:grid; place-items:center; width:38px; height:38px; flex-shrink:0; border-radius:12px; background:var(--wash); color:var(--accent-ink); font-family:var(--font-read); font-weight:600; font-size:1.05rem; }
+.step-model-copy { display:flex; flex-direction:column; min-width:0; line-height:1.4; }
+.step-model-copy strong { font-size:.9rem; font-weight:700; }
+.step-model-copy small { color:var(--muted); font-size:.75rem; }
+.step-model-score { position:absolute; top:7px; inset-inline-end:8px; font-size:.7rem; font-weight:700; color:var(--gold-ink); background:var(--gold); border-radius:999px; padding:1px 7px; }
+.step-model-score.high { color:#fff; background:var(--accent); }
+[data-theme=dark] .step-model-score.high { color:#0d1d1b; }
+.step-test { display:grid; gap:14px; width:min(100%,820px); }
+.step-topic { display:flex; align-items:center; gap:7px; color:var(--accent-ink); font-weight:600; font-size:.9rem; }
+.step-topic span { font-family:var(--font-read); }
+.step-passage { border:1px solid var(--border); border-radius:14px; padding:10px 14px; background:var(--soft); }
+.step-passage>div { display:grid; gap:10px; margin-top:10px; max-height:46vh; overflow-y:auto; font-family:var(--font-read); font-size:1.02rem; line-height:1.75; text-align:left; }
+.step-question { font-family:var(--font-read); font-weight:500; font-size:clamp(1.12rem,4.2vw,1.32rem); line-height:1.6; text-align:left; white-space:pre-line; }
+.step-test .option { min-height:54px; }
+.step-test .option>span:nth-child(2) { font-family:var(--font-read); font-size:1.02rem; text-align:left; }
+.timer-low { color:var(--bad-ink); }
+.step-nav .btn { min-width:110px; }
+.step-result { display:grid; gap:14px; width:min(100%,820px); }
+.step-result-bar { width:min(100%,320px); height:8px; border-radius:99px; background:var(--canvas); overflow:hidden; }
+.step-result-bar span { display:block; height:100%; background:var(--accent); border-radius:99px; }
+.step-filter { display:flex; align-items:center; gap:6px; font-size:.88rem; min-height:44px; }
+.step-review { list-style:none; padding:0; margin:0; display:grid; gap:9px; }
+.step-review li { display:grid; gap:7px; border-inline-start:4px solid var(--border); }
+.step-review li.is-right { border-inline-start-color:var(--accent); }
+.step-review li.is-wrong { border-inline-start-color:#c2553a; }
+.step-review-head { display:flex; align-items:center; gap:8px; color:var(--muted); }
+.step-review li.is-right .step-review-head svg { color:var(--accent-ink); }
+.step-review li.is-wrong .step-review-head svg { color:var(--bad-ink); }
+.step-q-num { font-weight:700; color:var(--ink); }
+.step-review .step-question { font-size:1.05rem; }
+.step-answer-line { display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; padding:7px 11px; border-radius:11px; font-size:.95rem; }
+.step-answer-line>span { font-size:.78rem; font-weight:700; }
+.step-answer-line bdi { font-family:var(--font-read); }
+.wrong-line { background:var(--bad-bg); color:var(--bad-ink); }
+.right-line { background:var(--wash); color:var(--accent-ink); }
